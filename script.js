@@ -29,14 +29,14 @@ if (registerForm && registerForm.tagName === "FORM") {
     registerForm.addEventListener("submit", function (event) {
         event.preventDefault();
 
-        const name = document.getElementById("registerName")?.value;
+        const name = document.getElementById("fullName")?.value;
         const email = document.getElementById("registerEmail")?.value;
-
-        alert("Registration form submitted! This is a front-end prototype.");
 
         if (name && email) {
             localStorage.setItem("userName", name);
             localStorage.setItem("userEmail", email);
+
+            alert("Registration form submitted! This is a front-end prototype.");
         }
     });
 }
@@ -61,25 +61,36 @@ if (profileForm) {
     const savedName = localStorage.getItem("userName");
     const savedEmail = localStorage.getItem("userEmail");
 
-    const nameField = document.getElementById("profileName");
-    const emailField = document.getElementById("profileEmail");
+    const nameField = document.getElementById("userName");
+    const emailField = document.getElementById("userEmail");
+
+    const displayName = document.getElementById("profileName");
+    const displayEmail = document.getElementById("profileEmail");
 
     if (nameField && savedName) nameField.value = savedName;
     if (emailField && savedEmail) emailField.value = savedEmail;
 
-    const displayName = document.getElementById("userName");
-    const displayEmail = document.getElementById("userEmail");
-
     if (displayName && savedName) displayName.textContent = savedName;
     if (displayEmail && savedEmail) displayEmail.textContent = savedEmail;
+
+    const phoneField = document.getElementById("userPhone");
+    const addressField = document.getElementById("userAddress");
+
+    if (phoneField) {
+        phoneField.value = localStorage.getItem("userPhone") || "";
+    }
+
+    if (addressField) {
+        addressField.value = localStorage.getItem("userAddress") || "";
+    }
 
     profileForm.addEventListener("submit", function (event) {
         event.preventDefault();
 
-        const name = document.getElementById("profileName")?.value;
-        const email = document.getElementById("profileEmail")?.value;
-        const phone = document.getElementById("userPhone")?.value;
-        const address = document.getElementById("userAddress")?.value;
+        const name = nameField?.value;
+        const email = emailField?.value;
+        const phone = phoneField?.value;
+        const address = addressField?.value;
 
         if (name) localStorage.setItem("userName", name);
         if (email) localStorage.setItem("userEmail", email);
