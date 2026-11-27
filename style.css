@@ -404,3 +404,10 @@ footer p {
         align-items: center;
     }
 }
+.hotel-image {
+    width: 200px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
