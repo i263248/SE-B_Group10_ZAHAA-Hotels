@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculate your ZAHAA Hotels stay budget across Pakistan with instant, transparent PKR estimates for rooms, guests, meal plans, and promo codes.">
+  <title>Trip Budget Calculator | ZAHAA Hotels</title>
+
+  <!-- Google Fonts (with graceful serif/sans system fallbacks in css/style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- ZAHAA Hotels Custom Stylesheet -->
+  <link rel="stylesheet" href="../css/style.css">
+
+  <style>
+    .calculator-section {
+      padding: 3rem 0 4.5rem;
+    }
+
+    .calculator-card {
+      background-color: #FAF8F5;
+      border: 1px solid var(--zahaa-border-soft);
+      border-radius: var(--zahaa-radius-lg);
+      box-shadow: var(--zahaa-shadow-md);
+      padding: 2.5rem;
+    }
+
+    .calculator-header {
+      border-bottom: 1px solid var(--zahaa-border-soft);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .calculator-title {
+      font-size: clamp(1.9rem, 3.6vw, 2.65rem);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .calculator-subtitle {
+      color: var(--zahaa-text-muted);
+      font-size: 1.05rem;
+      margin-bottom: 0;
+    }
+
+    .zahaa-form-label {
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--zahaa-text);
+      margin-bottom: 0.45rem;
+    }
+
+    .zahaa-input,
+    .zahaa-select {
+      background-color: #FFFFFF;
+      border: 1px solid var(--zahaa-border);
+      border-radius: var(--zahaa-radius-sm);
+      color: var(--zahaa-text);
+      padding: 0.7rem 0.95rem;
+      font-size: 0.95rem;
+      transition: var(--zahaa-transition);
+    }
+
+    .zahaa-input:focus,
+    .zahaa-select:focus {
+      border-color: var(--zahaa-olive);
+      box-shadow: 0 0 0 0.2rem rgba(74, 83, 53, 0.18);
+      background-color: #FFFFFF;
+      color: var(--zahaa-text);
+    }
+
+    .zahaa-input.is-invalid,
+    .zahaa-select.is-invalid {
+      border-color: #B43C2E;
+      box-shadow: none;
+    }
+
+    .zahaa-input.is-invalid:focus,
+    .zahaa-select.is-invalid:focus {
+      border-color: #B43C2E;
+      box-shadow: 0 0 0 0.2rem rgba(180, 60, 46, 0.16);
+    }
+
+    .zahaa-field-hint {
+      font-size: 0.8rem;
+      color: var(--zahaa-text-muted);
+      margin-top: 0.35rem;
+    }
+
+    .zahaa-error-text {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: #B43C2E;
+      margin-top: 0.35rem;
+      display: none;
+    }
+
+    .zahaa-error-text.visible {
+      display: block;
+    }
+
+    .btn-zahaa-apply {
+      background-color: var(--zahaa-olive);
+      border-color: var(--zahaa-olive);
+      color: #FAF8F5;
+      font-weight: 600;
+      padding: 0.7rem 1.35rem;
+      border-radius: var(--zahaa-radius-sm);
+      transition: var(--zahaa-transition);
+    }
+
+    .btn-zahaa-apply:hover,
+    .btn-zahaa-apply:focus {
+      background-color: var(--zahaa-olive-hover);
+      border-color: var(--zahaa-olive-hover);
+      color: #FFFFFF;
+    }
+
+    .btn-zahaa-calculate {
+      background-color: #4A5335;
+      border: 1px solid #4A5335;
+      color: #FAF8F5;
+      font-weight: 600;
+      font-size: 1.02rem;
+      letter-spacing: 0.01em;
+      padding: 0.9rem 1.5rem;
+      border-radius: 999px;
+      transition: var(--zahaa-transition);
+    }
+
+    .btn-zahaa-calculate:hover,
+    .btn-zahaa-calculate:focus {
+      background-color: var(--zahaa-olive-hover);
+      border-color: var(--zahaa-olive-hover);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(74, 83, 53, 0.24);
+    }
+
+    .promo-feedback {
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-top: 0.5rem;
+      padding: 0.55rem 0.85rem;
+      border-radius: var(--zahaa-radius-sm);
+      display: none;
+    }
+
+    .promo-feedback.is-success {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      background-color: rgba(74, 83, 53, 0.1);
+      border: 1px solid rgba(74, 83, 53, 0.28);
+      color: #2C3022;
+    }
+
+    .promo-feedback.is-error {
+      display: block;
+      background-color: rgba(180, 60, 46, 0.08);
+      border: 1px solid rgba(180, 60, 46, 0.28);
+      color: #962E22;
+    }
+
+    .claimed-chips-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin-top: 0.6rem;
+    }
+
+    .claimed-chip-btn {
+      background-color: var(--zahaa-bg);
+      border: 1px dashed var(--zahaa-olive);
+      color: var(--zahaa-olive);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      padding: 0.22rem 0.65rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: var(--zahaa-transition);
+    }
+
+    .claimed-chip-btn:hover,
+    .claimed-chip-btn.active {
+      background-color: var(--zahaa-olive);
+      color: #FAF8F5;
+    }
+
+    .breakdown-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--zahaa-border);
+      border-radius: var(--zahaa-radius-md);
+      box-shadow: var(--zahaa-shadow-sm);
+      margin-top: 2rem;
+      overflow: hidden;
+      animation: fadeSlideIn 0.25s ease-out;
+    }
+
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .breakdown-card-header {
+      background-color: rgba(74, 83, 53, 0.08);
+      border-bottom: 1px solid var(--zahaa-border-soft);
+      padding: 1.1rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .breakdown-card-title {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--zahaa-text);
+      margin: 0;
+    }
+
+    .breakdown-nights-badge {
+      background-color: var(--zahaa-olive);
+      color: #FAF8F5;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.32rem 0.85rem;
+      border-radius: 999px;
+    }
+
+    .breakdown-card-body {
+      padding: 1.5rem;
+    }
+
+    .breakdown-meta-strip {
+      background-color: #FAF8F5;
+      border: 1px solid var(--zahaa-border-soft);
+      border-radius: var(--zahaa-radius-sm);
+      padding: 0.85rem 1rem;
+      font-size: 0.88rem;
+      color: var(--zahaa-text-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .breakdown-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 0.65rem 0;
+      border-bottom: 1px dashed var(--zahaa-border-soft);
+      font-size: 0.95rem;
+    }
+
+    .breakdown-row:last-of-type {
+      border-bottom: none;
+    }
+
+    .breakdown-label {
+      color: var(--zahaa-text);
+      font-weight: 500;
+    }
+
+    .breakdown-sublabel {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--zahaa-text-muted);
+      font-weight: 400;
+      margin-top: 0.15rem;
+    }
+
+    .breakdown-value {
+      font-weight: 600;
+      color: var(--zahaa-text);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .breakdown-discount-row .breakdown-label,
+    .breakdown-discount-row .breakdown-value {
+      color: #3B5B2B;
+    }
+
+    .breakdown-total-bar {
+      background-color: #FAF8F5;
+      border-top: 2px solid var(--zahaa-olive);
+      padding: 1.15rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .breakdown-total-label {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--zahaa-text);
+    }
+
+    .breakdown-total-amount {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--zahaa-olive);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .validation-banner {
+      background-color: rgba(180, 60, 46, 0.08);
+      border: 1px solid rgba(180, 60, 46, 0.28);
+      color: #962E22;
+      border-radius: var(--zahaa-radius-sm);
+      padding: 0.85rem 1rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-top: 1.25rem;
+    }
+
+    @media (max-width: 575.98px) {
+      .calculator-section {
+        padding: 2rem 0 3.25rem;
+      }
+
+      .calculator-card {
+        padding: 1.5rem 1.25rem;
+      }
+
+      .breakdown-card-body,
+      .breakdown-card-header,
+      .breakdown-total-bar {
+        padding-left: 1.15rem;
+        padding-right: 1.15rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =====================================================================
+       Top Navigation Bar
+       ===================================================================== -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg zahaa-navbar" aria-label="Primary Navigation">
+      <div class="container">
+        <!-- Brand Logo -->
+        <a class="zahaa-brand" href="../index.html" aria-label="ZAHAA Hotels Home">
+          <img src="../images/logo.jpeg" alt="ZAHAA Hotels emblem" class="zahaa-navbar-logo">
+          <span class="zahaa-brand-text">
+            <span class="zahaa-brand-title">ZAHAA</span>
+            <span class="zahaa-brand-sub">HOTELS</span>
+          </span>
+        </a>
+
+        <!-- Mobile Profile & Hamburger Controls -->
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+          <a href="#guest-profile" class="zahaa-profile-btn" aria-label="Guest Profile" title="Guest Profile">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </a>
+          <button class="navbar-toggler zahaa-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#zahaaMainNav" aria-controls="zahaaMainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Collapsible Navigation Links -->
+        <div class="collapse navbar-collapse" id="zahaaMainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="hotels.html">Stays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="packages.html">Deals</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="reviews.html">Reviews</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link active" aria-current="page" href="calculator.html">Calculator</a>
+            </li>
+          </ul>
+
+          <!-- Desktop User Profile Icon -->
+          <div class="d-none d-lg-flex align-items-center">
+            <a href="#guest-profile" class="zahaa-profile-btn" aria-label="Guest Profile" title="Guest Profile">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         Centered Trip Budget Calculator Section
+         =================================================================== -->
+    <section class="calculator-section" aria-labelledby="calculatorHeading">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-9 col-xl-8">
+            <div class="calculator-card">
+              <div class="calculator-header text-center">
+                <h1 id="calculatorHeading" class="calculator-title">Trip Budget Calculator</h1>
+                <p class="calculator-subtitle">Plan your perfect stay with instant transparent estimates.</p>
+              </div>
+
+              <form id="budgetCalculatorForm" novalidate>
+                <div class="row g-3 g-md-4">
+                  <!-- 1. Destination Dropdown -->
+                  <div class="col-12 col-md-7">
+                    <label for="destinationSelect" class="form-label zahaa-form-label">Destination</label>
+                    <select id="destinationSelect" class="form-select zahaa-select" required aria-describedby="destinationError">
+                      <option value="Islamabad">Islamabad &ndash; PKR 18,000/night</option>
+                      <option value="Lahore">Lahore &ndash; PKR 16,000/night</option>
+                      <option value="Murree">Murree &ndash; PKR 14,000/night</option>
+                      <option value="Hunza">Hunza &ndash; PKR 22,000/night</option>
+                      <option value="Skardu">Skardu &ndash; PKR 24,000/night</option>
+                    </select>
+                    <div id="destinationError" class="zahaa-error-text" role="alert"></div>
+                  </div>
+
+                  <!-- 3. Number of Guests Selector -->
+                  <div class="col-12 col-md-5">
+                    <label for="guestsSelect" class="form-label zahaa-form-label">Number of Guests</label>
+                    <select id="guestsSelect" class="form-select zahaa-select" required aria-describedby="guestsHint guestsError">
+                      <option value="1">1 Guest</option>
+                      <option value="2" selected>2 Guests</option>
+                      <option value="3">3 Guests (+PKR 3,000/night)</option>
+                      <option value="4">4 Guests (+PKR 6,000/night)</option>
+                      <option value="5">5 Guests (+PKR 9,000/night)</option>
+                      <option value="6">6 Guests (+PKR 12,000/night)</option>
+                    </select>
+                    <div id="guestsHint" class="zahaa-field-hint">2 guests included; PKR 3,000/night per extra guest.</div>
+                    <div id="guestsError" class="zahaa-error-text" role="alert"></div>
+                  </div>
+
+                  <!-- 2. Check-in & Check-out Dates -->
+                  <div class="col-12 col-md-6">
+                    <label for="checkInDate" class="form-label zahaa-form-label">Check-in Date</label>
+                    <input type="date" id="checkInDate" class="form-control zahaa-input" required aria-describedby="checkInError">
+                    <div id="checkInError" class="zahaa-error-text" role="alert"></div>
+                  </div>
+
+                  <div class="col-12 col-md-6">
+                    <label for="checkOutDate" class="form-label zahaa-form-label">Check-out Date</label>
+                    <input type="date" id="checkOutDate" class="form-control zahaa-input" required aria-describedby="checkOutError">
+                    <div id="checkOutError" class="zahaa-error-text" role="alert"></div>
+                  </div>
+
+                  <!-- 4. Room Tier & Meal Plan Selectors -->
+                  <div class="col-12 col-md-6">
+                    <label for="roomTierSelect" class="form-label zahaa-form-label">Room Tier</label>
+                    <select id="roomTierSelect" class="form-select zahaa-select" required aria-describedby="roomTierError">
+                      <option value="standard" selected>Standard &ndash; 1x base rate</option>
+                      <option value="deluxe">Deluxe &ndash; +PKR 5,000/night</option>
+                      <option value="royal">Royal Suite &ndash; +PKR 12,000/night</option>
+                    </select>
+                    <div id="roomTierError" class="zahaa-error-text" role="alert"></div>
+                  </div>
+
+                  <div class="col-12 col-md-6">
+                    <label for="mealPlanSelect" class="form-label zahaa-form-label">Meal Plan</label>
+                    <select id="mealPlanSelect" class="form-select zahaa-select" required aria-describedby="mealPlanError">
+                      <option value="room-only" selected>Room Only &ndash; PKR 0</option>
+                      <option value="breakfast">Breakfast Included &ndash; +PKR 2,000/guest/night</option>
+                      <option value="all-inclusive">All-Inclusive &ndash; +PKR 5,500/guest/night</option>
+                    </select>
+                    <div id="mealPlanError" class="zahaa-error-text" role="alert"></div>
+                  </div>
+
+                  <!-- 5. Promo Code Input & Apply Button -->
+                  <div class="col-12">
+                    <label for="promoCodeInput" class="form-label zahaa-form-label">Promo Code</label>
+                    <div class="input-group">
+                      <input
+                        type="text"
+                        id="promoCodeInput"
+                        class="form-control zahaa-input text-uppercase"
+                        placeholder="Enter promo code (e.g. WEEKEND20, FAMILY15, HONEYMOON25)"
+                        autocomplete="off"
+                        aria-describedby="promoFeedback"
+                      >
+                      <button type="button" id="applyPromoBtn" class="btn btn-zahaa-apply">Apply</button>
+                    </div>
+                    <div id="promoFeedback" class="promo-feedback" aria-live="polite"></div>
+                    <div id="claimedPromoChips" class="claimed-chips-wrap d-none" aria-label="Claimed promo codes"></div>
+                  </div>
+
+                  <!-- 6. Full-width Olive Green Calculate Budget Button -->
+                  <div class="col-12 pt-2">
+                    <button type="submit" id="calculateBudgetBtn" class="btn btn-zahaa-calculate w-100">
+                      Calculate Budget
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+              <!-- Inline Form Validation Banner -->
+              <div id="formValidationBanner" class="validation-banner d-none" role="alert"></div>
+
+              <!-- 6. Dynamic Estimated Cost Breakdown Card -->
+              <section id="costBreakdownCard" class="breakdown-card d-none" aria-live="polite" aria-labelledby="breakdownHeading">
+                <div class="breakdown-card-header">
+                  <h2 id="breakdownHeading" class="breakdown-card-title">Estimated Cost Breakdown</h2>
+                  <span id="breakdownNightsBadge" class="breakdown-nights-badge">0 Nights</span>
+                </div>
+
+                <div class="breakdown-card-body">
+                  <div id="breakdownStaySummary" class="breakdown-meta-strip"></div>
+
+                  <div class="breakdown-row">
+                    <div class="breakdown-label">
+                      Total Nights
+                      <span id="breakdownDatesSub" class="breakdown-sublabel"></span>
+                    </div>
+                    <div id="breakdownNightsValue" class="breakdown-value">0 Nights</div>
+                  </div>
+
+                  <div class="breakdown-row">
+                    <div class="breakdown-label">
+                      Room Charges
+                      <span id="breakdownRoomSub" class="breakdown-sublabel"></span>
+                    </div>
+                    <div id="breakdownRoomAmount" class="breakdown-value">PKR 0</div>
+                  </div>
+
+                  <div class="breakdown-row">
+                    <div class="breakdown-label">
+                      Guest &amp; Meal Add-ons
+                      <span id="breakdownAddonsSub" class="breakdown-sublabel"></span>
+                    </div>
+                    <div id="breakdownAddonsAmount" class="breakdown-value">PKR 0</div>
+                  </div>
+
+                  <div class="breakdown-row">
+                    <div class="breakdown-label">Subtotal</div>
+                    <div id="breakdownSubtotalAmount" class="breakdown-value">PKR 0</div>
+                  </div>
+
+                  <div id="breakdownPromoRow" class="breakdown-row breakdown-discount-row">
+                    <div class="breakdown-label">
+                      Promo Discount
+                      <span id="breakdownPromoSub" class="breakdown-sublabel">No promo code applied</span>
+                    </div>
+                    <div id="breakdownPromoAmount" class="breakdown-value">PKR 0</div>
+                  </div>
+                </div>
+
+                <div class="breakdown-total-bar">
+                  <div>
+                    <div class="breakdown-total-label">Estimated Final Total</div>
+                    <div class="small text-muted">Inclusive of selected room tier, guests, meals &amp; active promo</div>
+                  </div>
+                  <div id="breakdownFinalTotal" class="breakdown-total-amount">PKR 0</div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       Consistent Footer
+       ===================================================================== -->
+  <footer class="zahaa-footer">
+    <div class="container">
+      <div class="row g-4 justify-content-between">
+        <div class="col-12 col-lg-4">
+          <a href="../index.html" class="zahaa-footer-brand mb-3" aria-label="ZAHAA Hotels Home">
+            <img src="../images/logo.jpeg" alt="ZAHAA Hotels emblem" class="zahaa-footer-logo">
+            <span class="zahaa-brand-text">
+              <span class="zahaa-brand-title">ZAHAA</span>
+              <span class="zahaa-brand-sub">HOTELS</span>
+            </span>
+          </a>
+          <p class="zahaa-footer-desc mb-0">Thoughtfully curated stays across Pakistan blending warm hospitality, serene interiors, and transparent seasonal value.</p>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="zahaa-footer-heading">Explore</h4>
+          <ul class="zahaa-footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="hotels.html">Stays</a></li>
+            <li><a href="packages.html">Deals</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="calculator.html">Calculator</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h4 class="zahaa-footer-heading">Destinations</h4>
+          <ul class="zahaa-footer-links">
+            <li><a href="hotels.html">Islamabad &amp; Margalla</a></li>
+            <li><a href="hotels.html">Lahore Heritage District</a></li>
+            <li><a href="hotels.html">Murree Pine Ridge</a></li>
+            <li><a href="hotels.html">Karachi Clifton Coast</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-4 col-lg-3">
+          <h4 class="zahaa-footer-heading">Guest Support</h4>
+          <ul class="zahaa-footer-links">
+            <li>reservations@zahaahotels.pk</li>
+            <li>+92 (51) 111-924-22</li>
+            <li>24/7 Concierge &amp; Booking Desk</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="zahaa-footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <span>&copy; 2026 ZAHAA Hotels. All rights reserved.</span>
+        <span>Save more. Stay better.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- ZAHAA Hotels Trip Budget Calculator Script -->
+  <script src="../js/calculator.js"></script>
+</body>
+</html>
