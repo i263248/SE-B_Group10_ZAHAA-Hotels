@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reserve your luxury stay across Pakistan with ZAHAA Hotels. Select your suite, dates, and add-ons with live PKR pricing.">
+  <title>Book Your Stay | ZAHAA Hotels</title>
+
+  <!-- Google Fonts (with graceful serif/sans system fallbacks in css/style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- ZAHAA Hotels Custom Stylesheet & Booking Stylesheet -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/booking.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       Top Navigation Bar
+       ===================================================================== -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg zahaa-navbar" aria-label="Primary Navigation">
+      <div class="container">
+        <!-- Brand Logo -->
+        <a class="zahaa-brand" href="../index.html" aria-label="ZAHAA Hotels Home">
+          <img src="../images/logo.jpeg" alt="ZAHAA Hotels emblem" class="zahaa-navbar-logo">
+          <span class="zahaa-brand-text">
+            <span class="zahaa-brand-title">ZAHAA</span>
+            <span class="zahaa-brand-sub">HOTELS</span>
+          </span>
+        </a>
+
+        <!-- Mobile Profile & Hamburger Controls -->
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+          <a href="#guest-profile" class="zahaa-profile-btn" aria-label="Guest Profile" title="Guest Profile">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </a>
+          <button class="navbar-toggler zahaa-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#zahaaMainNav" aria-controls="zahaaMainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Collapsible Navigation Links -->
+        <div class="collapse navbar-collapse" id="zahaaMainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="hotels.html">Stays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="packages.html">Deals</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="reviews.html">Reviews</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="calculator.html">Calculator</a>
+            </li>
+          </ul>
+
+          <!-- Desktop User Profile Icon -->
+          <div class="d-none d-lg-flex align-items-center">
+            <a href="#guest-profile" class="zahaa-profile-btn" aria-label="Guest Profile" title="Guest Profile">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pb-5">
+    <!-- Centered Page Header -->
+    <section class="page-hero-header text-center">
+      <div class="container">
+        <h1 class="page-hero-title">Book Your Stay</h1>
+        <p class="page-hero-subtitle">Reserve your curated stay across Pakistan with transparent PKR pricing.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- Horizontal Step Indicator -->
+      <nav class="step-indicator" aria-label="Booking progress">
+        <span class="step-pill active" aria-current="step">1. Booking</span>
+        <span class="step-arrow" aria-hidden="true">&rarr;</span>
+        <span class="step-pill">2. Checkout</span>
+        <span class="step-arrow" aria-hidden="true">&rarr;</span>
+        <span class="step-pill">3. Confirmation</span>
+      </nav>
+
+      <!-- Centered Booking Card -->
+      <section class="zahaa-card booking-card mx-auto" aria-labelledby="bookingFormHeading">
+        <h2 id="bookingFormHeading" class="booking-card-title text-center mb-4">Reservation Details</h2>
+
+        <form id="bookingForm" novalidate>
+          <!-- 1. Suite / Room Selector Dropdown (All 6 Suites from js/packages.js) -->
+          <div class="mb-4">
+            <label for="roomTypeSelect" class="form-label zahaa-label">Suite / Room Selection</label>
+            <select
+              id="roomTypeSelect"
+              name="roomType"
+              class="form-select zahaa-input"
+              aria-describedby="roomTypeError"
+              required
+            >
+              <option value="islamabad-margalla-weekend" data-city="Islamabad" data-rate="45000">Margalla View Weekend Suite (Islamabad) — PKR 45,000 / night</option>
+              <option value="murree-pine-family" data-city="Murree" data-rate="52000">Pine Ridge Family Retreat (Murree) — PKR 52,000 / night</option>
+              <option value="lahore-heritage-weekend" data-city="Lahore" data-rate="38000">Gulberg Courtyard Weekend Stay (Lahore) — PKR 38,000 / night</option>
+              <option value="hunza-karimabad-honeymoon" data-city="Hunza" data-rate="68000">Karimabad Golden Hour Villa (Hunza) — PKR 68,000 / night</option>
+              <option value="swat-malam-family" data-city="Swat" data-rate="48000">Malam Jabba Valley Family Chalet (Swat) — PKR 48,000 / night</option>
+              <option value="naran-kunhar-honeymoon" data-city="Naran" data-rate="56000">Kunhar Riverside Honeymoon Escape (Naran) — PKR 56,000 / night</option>
+            </select>
+            <div class="suite-meta-banner" aria-live="polite">
+              <span>Destination: <span id="selectedSuiteCity" class="suite-meta-destination">Islamabad</span></span>
+              <span>Nightly Rate: <span id="selectedSuiteRate" class="suite-meta-rate">PKR 45,000 / night</span></span>
+            </div>
+            <div id="roomTypeError" class="error-message" aria-live="polite"></div>
+          </div>
+
+          <!-- 2. Check-in Date & Check-out Date side-by-side -->
+          <div class="row g-3 mb-3">
+            <div class="col-12 col-md-6">
+              <label for="checkInDate" class="form-label zahaa-label">Check-in Date</label>
+              <input
+                type="date"
+                id="checkInDate"
+                name="checkInDate"
+                class="form-control zahaa-input"
+                aria-describedby="checkInError"
+                required
+              >
+              <div id="checkInError" class="error-message" aria-live="polite"></div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="checkOutDate" class="form-label zahaa-label">Check-out Date</label>
+              <input
+                type="date"
+                id="checkOutDate"
+                name="checkOutDate"
+                class="form-control zahaa-input"
+                aria-describedby="checkOutError"
+                required
+              >
+              <div id="checkOutError" class="error-message" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <!-- 3. Number of Guests Dropdown (1 to 6 Guests) -->
+          <div class="mb-4">
+            <label for="guestsSelect" class="form-label zahaa-label">Number of Guests</label>
+            <select id="guestsSelect" name="guests" class="form-select zahaa-input">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+            </select>
+          </div>
+
+          <div class="booking-section-divider"></div>
+
+          <!-- 4. Guest Details -->
+          <h3 class="booking-subsection-title">Guest Details</h3>
+          <div class="mb-3">
+            <label for="guestName" class="form-label zahaa-label">Full Name</label>
+            <input
+              type="text"
+              id="guestName"
+              name="guestName"
+              class="form-control zahaa-input"
+              placeholder="e.g., Ayesha Khan"
+              aria-describedby="guestNameError"
+              required
+            >
+            <div id="guestNameError" class="error-message" aria-live="polite"></div>
+          </div>
+
+          <div class="row g-3 mb-4">
+            <div class="col-12 col-md-6">
+              <label for="guestEmail" class="form-label zahaa-label">Email Address</label>
+              <input
+                type="email"
+                id="guestEmail"
+                name="guestEmail"
+                class="form-control zahaa-input"
+                placeholder="name@example.com"
+                aria-describedby="guestEmailError"
+                required
+              >
+              <div id="guestEmailError" class="error-message" aria-live="polite"></div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="guestPhone" class="form-label zahaa-label">Phone Number</label>
+              <input
+                type="tel"
+                id="guestPhone"
+                name="guestPhone"
+                class="form-control zahaa-input"
+                placeholder="+92 300 1234567"
+                aria-describedby="guestPhoneError"
+                required
+              >
+              <div id="guestPhoneError" class="error-message" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <!-- 5. Optional Add-ons -->
+          <h3 class="booking-subsection-title">Optional Stay Add-ons</h3>
+          <div class="d-grid gap-2 mb-4">
+            <div class="addon-switch-row">
+              <label for="breakfastToggle" class="addon-switch-label">
+                Organic Breakfast <span class="addon-switch-price">(+PKR 2,500 / night)</span>
+              </label>
+              <div class="form-check form-switch zahaa-pill-switch m-0">
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  role="switch"
+                  id="breakfastToggle"
+                >
+              </div>
+            </div>
+
+            <div class="addon-switch-row">
+              <label for="airportPickupToggle" class="addon-switch-label">
+                Private Airport Pickup <span class="addon-switch-price">(+PKR 4,000 one-way)</span>
+              </label>
+              <div class="form-check form-switch zahaa-pill-switch m-0">
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  role="switch"
+                  id="airportPickupToggle"
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. Live Estimated Stay Summary in PKR -->
+          <div class="stay-summary-box mb-4" aria-live="polite">
+            <div class="stay-summary-heading">Live Stay Cost Breakdown</div>
+            <div class="stay-summary-row">
+              <span>Nights</span>
+              <span id="summaryNights">0 nights</span>
+            </div>
+            <div class="stay-summary-row">
+              <span>Suite Rent</span>
+              <span id="summaryRoomTotal">PKR 0</span>
+            </div>
+            <div class="stay-summary-row">
+              <span>Add-ons</span>
+              <span id="summaryAddonsTotal">PKR 0</span>
+            </div>
+            <div class="stay-summary-row">
+              <span>Subtotal</span>
+              <span id="summarySubtotal">PKR 0</span>
+            </div>
+            <div class="stay-summary-row">
+              <span>Tax (10%)</span>
+              <span id="summaryTax">PKR 0</span>
+            </div>
+            <div class="stay-summary-divider"></div>
+            <div class="stay-summary-row">
+              <span class="stay-summary-total-label">Estimated Total</span>
+              <span id="summaryEstimatedTotal" class="stay-summary-total-value">PKR 0</span>
+            </div>
+          </div>
+
+          <!-- 7. Form Actions -->
+          <div class="d-flex flex-column flex-sm-row gap-3">
+            <a href="packages.html" class="btn btn-filter text-center">Browse Deals</a>
+            <button type="submit" class="btn btn-zahaa-primary flex-grow-1">Proceed to Checkout</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <!-- =====================================================================
+       Consistent Footer
+       ===================================================================== -->
+  <footer class="zahaa-footer">
+    <div class="container">
+      <div class="row g-4 justify-content-between">
+        <div class="col-12 col-lg-4">
+          <a href="../index.html" class="zahaa-footer-brand mb-3" aria-label="ZAHAA Hotels Home">
+            <img src="../images/logo.jpeg" alt="ZAHAA Hotels emblem" class="zahaa-footer-logo">
+            <span class="zahaa-brand-text">
+              <span class="zahaa-brand-title">ZAHAA</span>
+              <span class="zahaa-brand-sub">HOTELS</span>
+            </span>
+          </a>
+          <p class="zahaa-footer-desc mb-0">Thoughtfully curated stays across Pakistan blending warm hospitality, serene interiors, and transparent seasonal value.</p>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="zahaa-footer-heading">Explore</h4>
+          <ul class="zahaa-footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="hotels.html">Stays</a></li>
+            <li><a href="packages.html">Deals</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="calculator.html">Calculator</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h4 class="zahaa-footer-heading">Destinations</h4>
+          <ul class="zahaa-footer-links">
+            <li><a href="hotels.html">Islamabad &amp; Margalla</a></li>
+            <li><a href="hotels.html">Lahore Heritage District</a></li>
+            <li><a href="hotels.html">Murree Pine Ridge</a></li>
+            <li><a href="hotels.html">Karachi Clifton Coast</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-4 col-lg-3">
+          <h4 class="zahaa-footer-heading">Guest Support</h4>
+          <ul class="zahaa-footer-links">
+            <li>reservations@zahaahotels.pk</li>
+            <li>+92 (51) 111-924-22</li>
+            <li>24/7 Concierge &amp; Booking Desk</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="zahaa-footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <span>&copy; 2026 ZAHAA Hotels. All rights reserved.</span>
+        <span>Save more. Stay better.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- ZAHAA Hotels Booking Script -->
+  <script src="../js/booking.js"></script>
+</body>
+</html>

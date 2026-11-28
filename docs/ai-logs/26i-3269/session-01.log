@@ -1,0 +1,1255 @@
+I1127 18:28:53.140585      29 server.go:2787] Starting language server process with pid 25940
+I1127 18:28:53.154961      29 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1127 18:28:53.164822      29 server.go:2846] Language server version: 1.5.18
+I1127 18:28:53.164822      29 server.go:1328] Language server will attempt to listen on host localhost
+I1127 18:28:53.193370      29 server.go:1343] Language server listening on random port at 63790 for HTTPS (gRPC)
+I1127 18:28:53.193898      29 server.go:1351] Language server listening on random port at 63791 for HTTP
+I1127 18:28:53.206584      60 model_configs.go:234] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1127 18:28:53.219062      30 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1127 18:28:53.220341      30 cache.go:169] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1127 18:28:53.223173      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1127 18:28:53.257128      82 store_client.go:714] summary store: starting background reconciliation (trigger=startup)
+I1127 18:28:53.262509      82 store_client.go:764] summary store: reconciliation complete, synced 1 records
+W1127 18:28:53.280142      96 cache.go:169] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:28:53.280142      96 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1127 18:28:53.288713      29 defaults.go:712] failed to get cs path: cs path /usr/bin/cs invalid
+I1127 18:28:53.289253      29 manager.go:162] Creating trajectory store manager with proto store and SQLite store
+I1127 18:28:53.301318     145 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1127 18:28:53.303563     145 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1127 18:28:53.303563     145 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1127 18:28:53.304239     145 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1127 18:28:53.304239     145 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1127 18:28:53.304239     145 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1127 18:28:53.304239     145 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1127 18:28:53.304239     145 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1127 18:28:53.304239     145 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1127 18:28:53.304239     145 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1127 18:28:53.304810     145 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1127 18:28:53.304810     145 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1127 18:28:53.392252      29 server.go:4243] initialized server successfully in 240.3846ms
+I1127 18:28:53.393319     148 server.go:5202] Auth succeeded, refreshing features and managers
+W1127 18:28:53.396092     117 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:28:53.396092     117 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:28:53.396636     148 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1127 18:28:53.394971     116 rpcs_plugin_auth.go:110] Not reloading plugin MCP servers: cannot get the signed-in user: error getting token source: You are not logged into Antigravity.
+I1127 18:28:53.396636     148 server.go:5221] State refresh took 2ms
+I1127 18:28:53.397199     148 server.go:5237] [RemoteControl] Subscription callback triggered.
+I1127 18:28:53.397732     148 server.go:5240] [RemoteControl] RemoteControlEnabled value: false
+I1127 18:28:53.397732     148 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:28:53.397732     148 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:28:53.400390      76 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1127 18:28:53.399325      70 reconcile_summaries.go:94] [Summaries] reconcile checked 1 conversations, restored 0, cached 1, skipped 0, dropped 0, cancelled false in 0ms (resident: 0 -> 0)
+I1127 18:28:53.400923      76 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1127 18:28:53.400923      76 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1127 18:28:53.400390     148 profiler.go:231] Continuous pprof profiling is disabled.
+I1127 18:28:53.401486      76 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1127 18:28:53.401486      76 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1127 18:28:53.401486      76 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1127 18:28:53.401486      76 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1127 18:28:53.402045      76 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1127 18:28:53.402045      76 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1127 18:28:53.402045      76 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1127 18:28:53.402585      76 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1127 18:28:53.402585      76 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1127 18:28:53.418619       1 auto_updater.go:372] Spawned background update process with PID 25948
+I1127 18:28:53.419769       1 common.go:194] Launching CLI mode
+E1127 18:28:53.420365       1 launchsteps.go:108] Failed to resolve GeminiDir ".gemini": .gemini must be an absolute path: path is not absolute, falling back to default
+I1127 18:28:53.420365       1 common.go:215] CLI app data directory: C:\Users\dell\.gemini\antigravity-cli
+I1127 18:28:53.420903       1 server.go:315] Creating CLI server backend: product=antigravity workspaceDirs=[C:\Users\dell\Desktop\SE-B_Group10_ZAHAA-Hotels] appDataDir=C:\Users\dell\.gemini\antigravity-cli languageServer=true codeAssist=true
+I1127 18:28:53.424555       1 auth_provider.go:1146] [AuthProvider] SetEnableBusinessLogin called with enable: true
+I1127 18:28:53.432223       1 server.go:2366] Backend project ID updated dynamically to: default-cli-project
+I1127 18:28:53.432791       1 manager.go:610] Initializing CLI store manager for workspace C:\Users\dell\Desktop\SE-B_Group10_ZAHAA-Hotels
+E1127 18:28:53.439880     184 server.go:3378] Failed to read conversations directory C:\Users\dell\.gemini\antigravity\conversations: open C:/Users/dell/.gemini/antigravity/conversations: The system cannot find the path specified.
+I1127 18:28:53.440966     184 server.go:3243] ListConversations: cache miss for 1 conversations, loading 1 in parallel, deferring 0
+I1127 18:28:53.447464       1 cli_setting_manager.go:98] CLI settings initialized: permissions=<nil>, toolPermission=request-review
+I1127 18:28:53.509122       1 hooks_manager.go:54] loaded 0 named hooks from 0 hooks.json file(s)
+I1127 18:28:53.509664       1 manager.go:794] CLI store manager initialized successfully
+I1127 18:28:53.510230       1 common.go:349] CLI store manager created successfully
+I1127 18:28:53.510230       1 cli_setting_manager.go:228] ApplyProjectPermissionGrants: no grants for project "CLI Project", cleared project permissions
+I1127 18:28:53.571257     184 server.go:3264] ListConversations returning 1 summaries
+I1127 18:28:53.569969       1 terminal_info_manager.go:384] Terminal detection: TERM="" termName="conhost" altScreen=true ssh=false osc8=false osc52=true appleTerminalSSH=false
+I1127 18:28:53.572265       1 common.go:562] Starting CLI program
+CLI ready for user input
+I1127 18:28:53.598002       8 gemini_extensions.go:29] Detecting Gemini extensions in C:\Users\dell\.gemini\extensions
+I1127 18:28:53.599068       8 gemini_extensions.go:50] No extensions found
+I1127 18:28:53.598525      16 manager.go:1745] Reloading system slash commands and skills
+I1127 18:28:53.599068      16 manager.go:1701] Reloading system slash commands
+I1127 18:28:53.599859      16 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:28:53.605107      15 hooks_manager.go:54] loaded 0 named hooks from 0 hooks.json file(s)
+I1127 18:28:53.606655       1 analytics.go:249] CLI startup completed (took 480.3627ms, phases [main_entered=3ms ls_start=12ms ls_ready=267ms launch_cli=294ms backend_created=302ms project_resolved=306ms manager_created=383ms program_run=446ms tui_init_start=455ms tui_init_done=460ms])
+I1127 18:28:53.606655     170 keyring.go:64] keyringAuth: loaded token, expiry=2026-11-27 19:09:33.5903114 +0500 PKT expired=false
+I1127 18:28:53.608522     169 auth.go:157] ChainedAuth: authenticated via keyring (effective: keyring)
+I1127 18:28:53.611136     169 server_oauth.go:221] applyAuthResult: email=zainab.uz.zuha@gmail.com, authMethod=consumer, quotaProject=
+I1127 18:28:53.612163     169 server_oauth.go:226] OAuth: authenticated successfully as zainab.uz.zuha@gmail.com
+I1127 18:28:53.612163     169 server_oauth.go:235] b.codeAssistClient.AuthProvider (0x8c1480c0690) is same as b.cliAuth (0x8c1480c0690)
+W1127 18:28:53.614137     203 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+W1127 18:28:53.614137     373 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+I1127 18:28:53.619149     354 manager.go:1190] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 6ms
+I1127 18:28:53.644380     320 manager.go:1190] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+I1127 18:28:55.391346     198 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe89ed98fe5f72a59
+I1127 18:28:56.057298     204 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_error_message": "Verify your account to continue.",
+          "validation_url_link_text": "Verify your account",
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbsZbWYQ5nfcgwdUXm9H1yUoU5lr7rDR__4Seq4GrERuR80nQRKL3r5Li2f34oYH-py3rjgkhMJdCdLR3whetYfz-WNvB0p63M7jTDNh7Hl9lJYjChjbrAg8nIX12EbN9eKZojNU&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+          "validation_learn_more_link_text": "Learn more",
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbsZbWYQ5nfcgwdUXm9H1yUoU5lr7rDR__4Seq4GrERuR80nQRKL3r5Li2f34oYH-py3rjgkhMJdCdLR3whetYfz-WNvB0p63M7jTDNh7Hl9lJYjChjbrAg8nIX12EbN9eKZojNU&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:28:56.058357     204 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:28:56.058357     204 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:28:56.058357     204 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:28:56.058357     374 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:28:56.096065     199 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xb1219056ebd2d279
+I1127 18:28:56.225670     169 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:28:56.226202     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:28:56.226202     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:28:56.643173     189 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_error_message": "Verify your account to continue.",
+          "validation_url_link_text": "Verify your account",
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbueJJOtTsqIoXE3MQqH5u33an2maey21ZHmeyWnD43IHn-Bicrl9E6FxjPTJTfkz-VMCY3QtzWxEYOQuk4zDbALEd3WZpivn7cooFPaTrfz9_qVEe60xhYo2LPYleZUXhUeNKU1&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+          "validation_learn_more_link_text": "Learn more",
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbueJJOtTsqIoXE3MQqH5u33an2maey21ZHmeyWnD43IHn-Bicrl9E6FxjPTJTfkz-VMCY3QtzWxEYOQuk4zDbALEd3WZpivn7cooFPaTrfz9_qVEe60xhYo2LPYleZUXhUeNKU1&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:28:56.643173     189 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:28:56.643173     189 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:28:56.643173     189 quota_manager.go:80] Failed to retrieve user quota summary: failed to retrieve user quota summary: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:28:56.643173     431 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:28:56.673190     450 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x22198a99bbf24fe
+W1127 18:28:56.676477     450 server_oauth.go:133] Account ineligible: Your current account is not eligible for Antigravity. Verify your account to continue.
+
+Alternatively, try signing in with another personal Google account.
+I1127 18:28:56.678128     450 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:28:56.678128     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:28:57.045074     189 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbsV0i1zfwEd00h9k_Qtw6cyzxj8Kz6T54krT5423HiEJVwO9TfVzpvTSN1H-W54C2pz_rBCwk2-239jErHoFjaG7aPmuhggYLhiF3C-Vj0PA2huVyFPeCjvXKbkrajS3FzAZAs0&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+          "validation_learn_more_link_text": "Learn more",
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert",
+          "validation_error_message": "Verify your account to continue.",
+          "validation_url_link_text": "Verify your account"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbsV0i1zfwEd00h9k_Qtw6cyzxj8Kz6T54krT5423HiEJVwO9TfVzpvTSN1H-W54C2pz_rBCwk2-239jErHoFjaG7aPmuhggYLhiF3C-Vj0PA2huVyFPeCjvXKbkrajS3FzAZAs0&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:28:57.045074     189 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:28:57.045074     189 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:28:57.045074     189 quota_manager.go:80] Failed to retrieve user quota summary: failed to retrieve user quota summary: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:28:57.045074     451 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:28:57.057320     379 code_assist_client.go:602] CCPA routed this account to AICode; serving AICode FetchConfig flags after 830.645ms
+I1127 18:28:57.057854     190 http_helpers.go:108] UseAICodeMendel routing switch changed: false -> true
+I1127 18:28:57.060126     190 server.go:5910] [RemoteControl] Mendel flags changed (remote-control-setting-enabled=true, remote-control-proxy-server-url="jetski-webchannel.googleapis.com:443", enable-desktop-remote-control-federation=false, remote-control-webrtc-mesh=false), re-evaluating the connection
+I1127 18:28:57.060636     454 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:28:57.060636     454 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:28:57.060636     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:28:57.060636     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:28:57.060636     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:28:57.061168     468 manager.go:1701] Reloading system slash commands
+I1127 18:28:57.061168     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:28:57.061168     193 manager.go:1796] SetCycleMode called: auto
+I1127 18:28:57.063928     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:28:57.063928     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:28:57.063928     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:28:57.063928     475 manager.go:1701] Reloading system slash commands
+I1127 18:28:57.180862     475 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:29:18.658610     606 auth_manager.go:314] Logging out current user
+I1127 18:29:18.662966     606 server_oauth.go:192] Logging out current user
+I1127 18:29:18.697115     704 model_configs.go:234] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1127 18:29:18.697115     756 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+W1127 18:29:18.697115     705 cache.go:169] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1127 18:29:18.697115     703 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:29:18.697476     705 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:29:18.697476     703 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1127 18:29:18.697476     705 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+I1127 18:29:18.697115     606 manager.go:1796] SetCycleMode called: 
+W1127 18:29:18.698675     703 cache.go:169] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1127 18:29:18.698675     703 errorreport.go:282] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:29:18.698675     754 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+W1127 18:29:18.698675     703 cache.go:201] Failed to refresh cache in background: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:29:18.698675     757 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1127 18:29:18.698675     757 errorreport.go:282] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:29:18.698675     757 cache.go:201] Failed to refresh cache in background: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1127 18:29:22.634948     772 auth_manager.go:207] Starting OAuth authentication flow
+I1127 18:29:22.634948     772 browser.go:56] consumerOAuth: starting OAuth flow
+W1127 18:29:53.207041     820 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:29:53.210015     820 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:29:53.212018      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1127 18:30:53.206281     883 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:30:53.209224     883 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:30:53.209224      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1127 18:31:53.206429     946 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:31:53.209041     946 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:31:53.209704      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1127 18:32:53.206950    1000 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:32:53.208025    1000 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:32:53.209736      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1127 18:33:53.207328    1033 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:33:53.207328    1033 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:33:53.208020      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1127 18:33:53.226909    1034 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1127 18:33:53.228552    1034 cache.go:169] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:34:53.215972     781 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:34:53.216427     781 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:34:53.226539      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1127 18:34:53.232124     782 model_configs.go:234] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1127 18:35:53.207472    1266 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:35:53.208119    1266 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:35:53.209387      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1127 18:35:55.386542    1276 browser.go:145] consumerOAuth: token acquired, expiry=2026-11-27 19:35:54.3677274 +0500 PKT m=+4022.754795301
+I1127 18:35:55.389405    1276 browser.go:152] consumerOAuth: authentication completed successfully
+I1127 18:35:55.390675    1276 browser.go:167] consumerOAuth: authenticated successfully as zainab.uz.zuha@gmail.com
+I1127 18:35:55.390675    1276 auth.go:174] ChainedAuth: interactive auth completed via consumer
+I1127 18:35:55.391219    1276 server_oauth.go:221] applyAuthResult: email=zainab.uz.zuha@gmail.com, authMethod=consumer, quotaProject=
+I1127 18:35:55.395748    1276 server_oauth.go:226] OAuth: authenticated successfully as zainab.uz.zuha@gmail.com
+I1127 18:35:55.395748    1276 server_oauth.go:235] b.codeAssistClient.AuthProvider (0x8c1480c0690) is same as b.cliAuth (0x8c1480c0690)
+W1127 18:35:55.398108    1315 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+W1127 18:35:55.398108    1305 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+I1127 18:35:56.157618    1314 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xaea3f7453c05e1c2
+I1127 18:35:56.757594    1316 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_learn_more_link_text": "Learn more",
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert",
+          "validation_error_message": "Verify your account to continue.",
+          "validation_url_link_text": "Verify your account",
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbsMBdMBkmXoOSotHtuKu7oDEE2-VgsyJ2i4Xf3Vh1YAYlVaeivksqBGBTJO1ui5aOMrzlT55Uk2T7wniWTW0rUWCx1hZDNqOVCyrb1L3hUcokJ42ZwH2lvZ5nx5AL_p9g4iuKem&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbsMBdMBkmXoOSotHtuKu7oDEE2-VgsyJ2i4Xf3Vh1YAYlVaeivksqBGBTJO1ui5aOMrzlT55Uk2T7wniWTW0rUWCx1hZDNqOVCyrb1L3hUcokJ42ZwH2lvZ5nx5AL_p9g4iuKem&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:35:56.765387    1316 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:35:56.766088    1316 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:35:56.766088    1316 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:35:56.766088    1306 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:35:57.005253    1301 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf0afa30e11b0e15b
+I1127 18:35:57.239226    1276 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:35:57.239226     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:35:57.245093     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:35:57.619589    1369 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x23f5720505ce2383
+W1127 18:35:57.622774    1369 server_oauth.go:133] Account ineligible: Your current account is not eligible for Antigravity. Verify your account to continue.
+
+Alternatively, try signing in with another personal Google account.
+I1127 18:35:57.629689     189 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_url_link_text": "Verify your account",
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbu3RsW5uGIVzzGLnog02w5dcIFwH3zrgQyGp24EDbSqqrFjYLo6DkYxCvLsbqdrXz_QD5Y6fm5wnscZ-3ixPqnsKTelRlDW9RT8ZJqq8Mw0hW-W4dt64LejhLYkVZECDCS3s00E&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+          "validation_learn_more_link_text": "Learn more",
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert",
+          "validation_error_message": "Verify your account to continue."
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbu3RsW5uGIVzzGLnog02w5dcIFwH3zrgQyGp24EDbSqqrFjYLo6DkYxCvLsbqdrXz_QD5Y6fm5wnscZ-3ixPqnsKTelRlDW9RT8ZJqq8Mw0hW-W4dt64LejhLYkVZECDCS3s00E&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:35:57.630259     189 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:35:57.630868     189 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:35:57.631339     189 quota_manager.go:80] Failed to retrieve user quota summary: failed to retrieve user quota summary: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:35:57.631339    1341 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:35:57.633614    1369 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:35:57.633614     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:35:57.845772     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:35:57.853831     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:35:57.855541     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:35:57.856099    1182 manager.go:1701] Reloading system slash commands
+I1127 18:35:57.856667     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:35:57.866756     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:35:57.866756     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:35:57.867366     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:35:57.867366    1395 manager.go:1701] Reloading system slash commands
+I1127 18:35:58.038560    1395 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:35:58.038560    1182 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:35:58.064149     189 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_url_link_text": "Verify your account",
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbt1viG6MrK5MkmqbQE5VeRkO7-s8cct-EjZlNjNB1lhlY2d0t2OVvoWH8_SuR8zAeLgt2kSzuy-EfBWqqcrbQxXumnOUSkrxrwHkRSeBQfdT3F8TXqPc1V_R-lbeB6oZLwTKTGV&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+          "validation_learn_more_link_text": "Learn more",
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert",
+          "validation_error_message": "Verify your account to continue."
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbt1viG6MrK5MkmqbQE5VeRkO7-s8cct-EjZlNjNB1lhlY2d0t2OVvoWH8_SuR8zAeLgt2kSzuy-EfBWqqcrbQxXumnOUSkrxrwHkRSeBQfdT3F8TXqPc1V_R-lbeB6oZLwTKTGV&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:35:58.064672     189 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:35:58.064672     189 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:35:58.064672     189 quota_manager.go:80] Failed to retrieve user quota summary: failed to retrieve user quota summary: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:35:58.064672    1287 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:36:17.329762    1501 auth_manager.go:314] Logging out current user
+I1127 18:36:17.330900    1501 server_oauth.go:192] Logging out current user
+W1127 18:36:17.343801    1605 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+I1127 18:36:17.343801    1505 model_configs.go:234] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1127 18:36:17.343801    1602 cache.go:169] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1127 18:36:17.343801    1603 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:36:17.343801    1603 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:36:17.343801    1602 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1127 18:36:17.343801    1602 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+W1127 18:36:17.343801    1603 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+W1127 18:36:17.343801    1504 cache.go:169] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1127 18:36:17.343801    1504 errorreport.go:282] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:36:17.343801    1606 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1127 18:36:17.343801    1606 errorreport.go:282] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:36:17.344332    1504 cache.go:201] Failed to refresh cache in background: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:36:17.344332    1606 cache.go:201] Failed to refresh cache in background: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1127 18:36:18.521382    1537 auth_manager.go:207] Starting OAuth authentication flow
+I1127 18:36:18.523257    1537 browser.go:56] consumerOAuth: starting OAuth flow
+W1127 18:36:53.207708    1648 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:36:53.207708    1648 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:36:53.208272      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1127 18:37:49.765518    1750 browser.go:145] consumerOAuth: token acquired, expiry=2026-11-27 19:37:48.7586798 +0500 PKT m=+4137.145696101
+I1127 18:37:49.765518    1750 browser.go:152] consumerOAuth: authentication completed successfully
+I1127 18:37:49.765518    1750 browser.go:167] consumerOAuth: authenticated successfully as sidra2007faiz@gmail.com
+I1127 18:37:49.765518    1750 auth.go:174] ChainedAuth: interactive auth completed via consumer
+I1127 18:37:49.765518    1750 server_oauth.go:221] applyAuthResult: email=sidra2007faiz@gmail.com, authMethod=consumer, quotaProject=
+I1127 18:37:49.765518    1750 server_oauth.go:226] OAuth: authenticated successfully as sidra2007faiz@gmail.com
+I1127 18:37:49.765518    1750 server_oauth.go:235] b.codeAssistClient.AuthProvider (0x8c1480c0690) is same as b.cliAuth (0x8c1480c0690)
+W1127 18:37:49.766110    1779 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+W1127 18:37:49.766110    1767 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+I1127 18:37:51.244556    1763 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe8b61e7f036b1834
+I1127 18:37:51.793239    1763 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x774ce4e24c5354fb
+I1127 18:37:52.036443    1768 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_error_message": "Verify your account to continue.",
+          "validation_url_link_text": "Verify your account",
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbsztL5GM5Lh3vQVmc9tSHrg0UsD_3HnjBSXw0K_PkciCL4Jajd3Pef_E6cVV8wXO4gx-4f-VzUmk1OTnky-BGxwIkl646jmH5siHbI2Tu3OpiS1Adfw7BMksMgRTl6UW9DJ263a&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+          "validation_learn_more_link_text": "Learn more",
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbsztL5GM5Lh3vQVmc9tSHrg0UsD_3HnjBSXw0K_PkciCL4Jajd3Pef_E6cVV8wXO4gx-4f-VzUmk1OTnky-BGxwIkl646jmH5siHbI2Tu3OpiS1Adfw7BMksMgRTl6UW9DJ263a&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:37:52.038073    1768 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:37:52.039437    1768 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:37:52.040085    1768 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:37:52.040085    1780 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:37:52.084354    1750 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:37:52.085054     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:37:52.085054     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:37:52.440727     189 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert",
+          "validation_error_message": "Verify your account to continue.",
+          "validation_url_link_text": "Verify your account",
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbsQyB6MiW3JMfOUgpKZWpF_VT1cMPJB3_0p0UciF2B0fPt_UL954jUZQhaNlH3I706uH9a7eMsBYHyN4irQe8nxyi-OlZiV7BoDph6V7pacuYZT_AmmuFQ3jJNAEp1EBqh4J9r5&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+          "validation_learn_more_link_text": "Learn more"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbsQyB6MiW3JMfOUgpKZWpF_VT1cMPJB3_0p0UciF2B0fPt_UL954jUZQhaNlH3I706uH9a7eMsBYHyN4irQe8nxyi-OlZiV7BoDph6V7pacuYZT_AmmuFQ3jJNAEp1EBqh4J9r5&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:37:52.440727     189 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:37:52.441722     189 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:37:52.441722     189 quota_manager.go:80] Failed to retrieve user quota summary: failed to retrieve user quota summary: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:37:52.441722    1832 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:37:52.550592    1727 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xcab116db497bdb83
+W1127 18:37:52.551340    1727 server_oauth.go:133] Account ineligible: Your current account is not eligible for Antigravity. Verify your account to continue.
+
+Alternatively, try signing in with another personal Google account.
+I1127 18:37:52.552968    1727 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:37:52.552968     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:37:52.744681     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:37:52.744681     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:37:52.744681     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:37:52.745351    1577 manager.go:1701] Reloading system slash commands
+I1127 18:37:52.745351     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:37:52.748194     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:37:52.748194     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:37:52.748194     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:37:52.748194    1859 manager.go:1701] Reloading system slash commands
+I1127 18:37:52.795890    1577 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:37:52.806350    1859 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:37:52.976705     189 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_url_link_text": "Verify your account",
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbtyxXYQh30SO2L-DJ_JjP_4bZwLHQEs8bHz59thaOrEoTpwn3kDH_VJEXHQm4Ri73hdQ2zcTZGjWTSKLFo5r4kW2q5N99dU4kM6AWDQXNwE1ooGQK4jux4T23Rjb3ftP5Y_86VH&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+          "validation_learn_more_link_text": "Learn more",
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert",
+          "validation_error_message": "Verify your account to continue."
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbtyxXYQh30SO2L-DJ_JjP_4bZwLHQEs8bHz59thaOrEoTpwn3kDH_VJEXHQm4Ri73hdQ2zcTZGjWTSKLFo5r4kW2q5N99dU4kM6AWDQXNwE1ooGQK4jux4T23Rjb3ftP5Y_86VH&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:37:52.976705     189 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:37:52.977268     189 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:37:52.977830     189 quota_manager.go:80] Failed to retrieve user quota summary: failed to retrieve user quota summary: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:37:52.977830    1837 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:38:06.630974       1 manager.go:1796] SetCycleMode called: accept-edits
+I1127 18:38:32.687485    1950 input_loop.go:104] HandleUserInput called with text: "Update pages/booking.html, pages/checkout.html, and create/update pages/confirmation.html (along with css/booking.css, css/checkout.css, css/confirmation.css, js/booking.js, js/checkout.js, js/confirmation.js) so they match pages/packages.html and js/packages.js 100%:\n1. Copy the exact <head>, <header> (with <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-navbar-logo\">), and 4-column <footer> (with <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-footer-logo\">) directly from pages/packages.html into booking.html, checkout.html, and confirmation.html. Remove any SVG logos.\n2. Include ALL 6 exact suites/packages and prices from js/packages.js in the booking.html room selector dropdown:\n   - Margalla View Weekend Suite (Islamabad) — PKR 45,000 / night\n   - Pine Ridge Family Retreat (Murree) — PKR 52,000 / night\n   - Gulberg Courtyard Weekend Stay (Lahore) — PKR 38,000 / night\n   - Karimabad Golden Hour Villa (Hunza) — PKR 68,000 / night\n   - Malam Jabba Valley Family Chalet (Swat) — PKR 48,000 / night\n   - Kunhar Riverside Honeymoon Escape (Naran) — PKR 56,000 / night\n3. In js/booking.js, calculate nights, subtotal, 10% tax, and total live on both \"input\" and \"change\" events, validate dates and guest details, and save to localStorage (\"zahaaBooking\") before navigating to checkout.html.\n4. In checkout.html and js/checkout.js, load \"zahaaBooking\", support ALL 6 promo codes from js/packages.js (ZAHAA30 = 30%, ZAHAA25 = 25%, LAHORE25 = 25%, HUNZA20 = 20%, SWAT25 = 25%, NARAN25 = 25%), validate payment card fields, and save confirmed data to localStorage (\"zahaaConfirmedBooking\") with a ZH-XXXX reference before navigating to confirmation.html.\n5. In pages/confirmation.html and js/confirmation.js, display the Booking Reference (ZH-XXXX), Guest Name, Suite Name, Destination, Check-in/Check-out dates, Total Paid in PKR, a \"Paid\" status badge, and a Print Receipt button."
+I1127 18:38:37.940649    2010 input_loop.go:104] HandleUserInput called with text: "Update pages/booking.html, pages/checkout.html, and create/update pages/confirmation.html (along with css/booking.css, css/checkout.css, css/confirmation.css, js/booking.js, js/checkout.js, js/confirmation.js) so they match pages/packages.html and js/packages.js 100%:\n1. Copy the exact <head>, <header> (with <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-navbar-logo\">), and 4-column <footer> (with <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-footer-logo\">) directly from pages/packages.html into booking.html, checkout.html, and confirmation.html. Remove any SVG logos.\n2. Include ALL 6 exact suites/packages and prices from js/packages.js in the booking.html room selector dropdown:\n   - Margalla View Weekend Suite (Islamabad) — PKR 45,000 / night\n   - Pine Ridge Family Retreat (Murree) — PKR 52,000 / night\n   - Gulberg Courtyard Weekend Stay (Lahore) — PKR 38,000 / night\n   - Karimabad Golden Hour Villa (Hunza) — PKR 68,000 / night\n   - Malam Jabba Valley Family Chalet (Swat) — PKR 48,000 / night\n   - Kunhar Riverside Honeymoon Escape (Naran) — PKR 56,000 / night\n3. In js/booking.js, calculate nights, subtotal, 10% tax, and total live on both \"input\" and \"change\" events, validate dates and guest details, and save to localStorage (\"zahaaBooking\") before navigating to checkout.html.\n4. In checkout.html and js/checkout.js, load \"zahaaBooking\", support ALL 6 promo codes from js/packages.js (ZAHAA30 = 30%, ZAHAA25 = 25%, LAHORE25 = 25%, HUNZA20 = 20%, SWAT25 = 25%, NARAN25 = 25%), validate payment card fields, and save confirmed data to localStorage (\"zahaaConfirmedBooking\") with a ZH-XXXX reference before navigating to confirmation.html.\n5. In pages/confirmation.html and js/confirmation.js, display the Booking Reference (ZH-XXXX), Guest Name, Suite Name, Destination, Check-in/Check-out dates, Total Paid in PKR, a \"Paid\" status badge, and a Print Receipt button."
+I1127 18:38:49.842280    2087 input_loop.go:104] HandleUserInput called with text: "Update pages/booking.html, pages/checkout.html, and create/update pages/confirmation.html (along with css/booking.css, css/checkout.css, css/confirmation.css, js/booking.js, js/checkout.js, js/confirmation.js) so they match pages/packages.html and js/packages.js 100%:\n1. Copy the exact <head>, <header> (with <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-navbar-logo\">), and 4-column <footer> (with <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-footer-logo\">) directly from pages/packages.html into booking.html, checkout.html, and confirmation.html. Remove any SVG logos.\n2. Include ALL 6 exact suites/packages and prices from js/packages.js in the booking.html room selector dropdown:\n   - Margalla View Weekend Suite (Islamabad) — PKR 45,000 / night\n   - Pine Ridge Family Retreat (Murree) — PKR 52,000 / night\n   - Gulberg Courtyard Weekend Stay (Lahore) — PKR 38,000 / night\n   - Karimabad Golden Hour Villa (Hunza) — PKR 68,000 / night\n   - Malam Jabba Valley Family Chalet (Swat) — PKR 48,000 / night\n   - Kunhar Riverside Honeymoon Escape (Naran) — PKR 56,000 / night\n3. In js/booking.js, calculate nights, subtotal, 10% tax, and total live on both \"input\" and \"change\" events, validate dates and guest details, and save to localStorage (\"zahaaBooking\") before navigating to checkout.html.\n4. In checkout.html and js/checkout.js, load \"zahaaBooking\", support ALL 6 promo codes from js/packages.js (ZAHAA30 = 30%, ZAHAA25 = 25%, LAHORE25 = 25%, HUNZA20 = 20%, SWAT25 = 25%, NARAN25 = 25%), validate payment card fields, and save confirmed data to localStorage (\"zahaaConfirmedBooking\") with a ZH-XXXX reference before navigating to confirmation.html.\n5. In pages/confirmation.html and js/confirmation.js, display the Booking Reference (ZH-XXXX), Guest Name, Suite Name, Destination, Check-in/Check-out dates, Total Paid in PKR, a \"Paid\" status badge, and a Print Receipt button."
+I1127 18:42:54.002152    2374 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x53fd88b87497efe0
+I1127 18:42:54.048573    2373 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf558c4eed11b5e7d
+I1127 18:44:25.814674    2425 input_loop.go:104] HandleUserInput called with text: "Update pages/booking.html, pages/checkout.html, and create/update pages/confirmation.html (along with css/booking.css, css/checkout.css, css/confirmation.css, js/booking.js, js/checkout.js, js/confirmation.js) so they have 100% parity with pages/packages.html and js/packages.js:\n\n1. Exact Header, Logo & Footer: Copy the exact <head>, <header> (using <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-navbar-logo\">), and 4-column <footer> (using <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-footer-logo\">) from pages/packages.html into booking.html, checkout.html, and confirmation.html. Remove all inline SVG logos.\n2. All 6 Suites & Exact Rates from js/packages.js: Populate the suite/room selector dropdown in pages/booking.html with all 6 exact suites and PKR nightly rates from js/packages.js:\n   - Margalla View Weekend Suite (Islamabad) — PKR 45,000 / night\n   - Pine Ridge Family Retreat (Murree) — PKR 52,000 / night\n   - Gulberg Courtyard Weekend Stay (Lahore) — PKR 38,000 / night\n   - Karimabad Golden Hour Villa (Hunza) — PKR 68,000 / night\n   - Malam Jabba Valley Family Chalet (Swat) — PKR 48,000 / night\n   - Kunhar Riverside Honeymoon Escape (Naran) — PKR 56,000 / night\n3. Live Booking Flow (js/booking.js): Calculate nights, subtotal, 10% tax, and total dynamically on both \"input\" and \"change\" events, validate dates and guest info, and save to localStorage (\"zahaaBooking\") before redirecting to checkout.html.\n4. Checkout & All 6 Promo Codes (pages/checkout.html & js/checkout.js): Load \"zahaaBooking\" from localStorage, support all 6 promo codes from js/packages.js (ZAHAA30 = 30%, ZAHAA25 = 25%, LAHORE25 = 25%, HUNZA20 = 20%, SWAT25 = 25%, NARAN25 = 25%), validate payment inputs, and save the confirmed reservation to localStorage (\"zahaaConfirmedBooking\") with a ZH-XXXX reference before redirecting to confirmation.html.\n5. Confirmation Page (pages/confirmation.html & js/confirmation.js): Display the Booking Reference (ZH-XXXX), Guest Name, Suite Name, Destination, Check-in/Check-out dates, Total Paid in PKR, a \"Paid\" badge, and a Print Receipt button."
+I1127 18:44:36.294455    2517 auth_manager.go:314] Logging out current user
+I1127 18:44:36.296792    2517 server_oauth.go:192] Logging out current user
+W1127 18:44:36.321558    2525 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+I1127 18:44:36.320868    2521 model_configs.go:234] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1127 18:44:36.326610    2522 cache.go:169] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1127 18:44:36.327219    2523 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:44:36.327778    2522 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:44:36.327778    2523 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1127 18:44:36.329403    2523 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+W1127 18:44:36.329403    2522 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+W1127 18:44:36.329403    2526 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1127 18:44:36.329403    2526 errorreport.go:282] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:44:36.329967    2526 cache.go:201] Failed to refresh cache in background: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1127 18:44:37.931038    2332 auth_manager.go:207] Starting OAuth authentication flow
+I1127 18:44:37.932985    2332 browser.go:56] consumerOAuth: starting OAuth flow
+W1127 18:44:53.207267    2563 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:44:53.207267    2563 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:44:53.208933      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1127 18:45:50.686797    2621 browser.go:145] consumerOAuth: token acquired, expiry=2026-11-27 19:45:49.6788693 +0500 PKT m=+4618.066002201
+I1127 18:45:50.689057    2621 browser.go:152] consumerOAuth: authentication completed successfully
+I1127 18:45:50.690080    2621 browser.go:167] consumerOAuth: authenticated successfully as i263269@isb.nu.edu.pk
+I1127 18:45:50.690080    2621 auth.go:174] ChainedAuth: interactive auth completed via consumer
+I1127 18:45:50.690080    2621 server_oauth.go:221] applyAuthResult: email=i263269@isb.nu.edu.pk, authMethod=consumer, quotaProject=
+I1127 18:45:50.690683    2621 server_oauth.go:226] OAuth: authenticated successfully as i263269@isb.nu.edu.pk
+I1127 18:45:50.690683    2621 server_oauth.go:235] b.codeAssistClient.AuthProvider (0x8c1480c0690) is same as b.cliAuth (0x8c1480c0690)
+W1127 18:45:50.691791    2678 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+W1127 18:45:50.691791    2668 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+I1127 18:45:51.197838    2663 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8d6cf255a59dfdf5
+I1127 18:45:52.395397    2664 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x8f071c96b30ed789
+I1127 18:45:52.946920    2621 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:45:52.949351     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:45:52.949935     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:45:53.301010    2709 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xdcdb75069830d8c5
+I1127 18:45:54.363480    2709 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x2227248cde576656
+I1127 18:45:54.731779     190 http_helpers.go:108] UseAICodeMendel routing switch changed: true -> false
+I1127 18:45:54.753705     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:45:54.756215     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:45:54.758957     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:45:54.761969    2755 manager.go:1701] Reloading system slash commands
+I1127 18:45:54.809732    2709 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:45:54.809732     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:45:54.809732     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:45:54.809732    2711 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:45:54.887862    2755 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:45:55.083581     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:45:55.083581     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:45:55.084096     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:45:55.084096     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:45:55.084096    2716 manager.go:1701] Reloading system slash commands
+I1127 18:45:55.117096    2716 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:45:55.216113    2710 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x47583bbf8c66d444
+I1127 18:45:55.283013     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:45:55.358918     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:45:55.358918     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:45:55.358918     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:45:55.358918    2964 manager.go:1701] Reloading system slash commands
+I1127 18:45:55.399746    2964 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:46:21.419372    3059 input_loop.go:104] HandleUserInput called with text: "Update pages/booking.html, pages/checkout.html, and create/update pages/confirmation.html (along with css/booking.css, css/checkout.css, css/confirmation.css, js/booking.js, js/checkout.js, js/confirmation.js) so they have 100% parity with pages/packages.html and js/packages.js:\n\n1. Exact Header, Logo & Footer: Copy the exact <head>, <header> (using <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-navbar-logo\">), and 4-column <footer> (using <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-footer-logo\">) from pages/packages.html into booking.html, checkout.html, and confirmation.html. Remove all inline SVG logos.\n2. All 6 Suites & Exact Rates from js/packages.js: Populate the suite/room selector dropdown in pages/booking.html with all 6 exact suites and PKR nightly rates from js/packages.js:\n   - Margalla View Weekend Suite (Islamabad) — PKR 45,000 / night\n   - Pine Ridge Family Retreat (Murree) — PKR 52,000 / night\n   - Gulberg Courtyard Weekend Stay (Lahore) — PKR 38,000 / night\n   - Karimabad Golden Hour Villa (Hunza) — PKR 68,000 / night\n   - Malam Jabba Valley Family Chalet (Swat) — PKR 48,000 / night\n   - Kunhar Riverside Honeymoon Escape (Naran) — PKR 56,000 / night\n3. Live Booking Flow (js/booking.js): Calculate nights, subtotal, 10% tax, and total dynamically on both \"input\" and \"change\" events, validate dates and guest info, and save to localStorage (\"zahaaBooking\") before redirecting to checkout.html.\n4. Checkout & All 6 Promo Codes (pages/checkout.html & js/checkout.js): Load \"zahaaBooking\" from localStorage, support all 6 promo codes from js/packages.js (ZAHAA30 = 30%, ZAHAA25 = 25%, LAHORE25 = 25%, HUNZA20 = 20%, SWAT25 = 25%, NARAN25 = 25%), validate payment inputs, and save the confirmed reservation to localStorage (\"zahaaConfirmedBooking\") with a ZH-XXXX reference before redirecting to confirmation.html.\n5. Confirmation Page (pages/confirmation.html & js/confirmation.js): Display the Booking Reference (ZH-XXXX), Guest Name, Suite Name, Destination, Check-in/Check-out dates, Total Paid in PKR, a \"Paid\" badge, and a Print Receipt button."
+I1127 18:46:21.421518    3061 conversation_manager.go:836] Starting new conversation (agent=false)
+I1127 18:46:21.424368    3061 server.go:1225] Creating new cascade trajectory (agentScript=false)
+I1127 18:46:21.425519    3061 server.go:1252] Conversation using project ID: default-cli-project
+I1127 18:46:21.626302    3061 server.go:1269] Created conversation 2a2334c5-b7cf-44e7-9355-3b6ec722dc29 (backend=BACKEND_TYPE_UNSPECIFIED)
+I1127 18:46:21.634852    3061 server.go:3577] GetConversationDetail: found conversation 2a2334c5-b7cf-44e7-9355-3b6ec722dc29 (active=true)
+I1127 18:46:21.637203    3061 server.go:3577] GetConversationDetail: found conversation 2a2334c5-b7cf-44e7-9355-3b6ec722dc29 (active=true)
+I1127 18:46:21.637203    3061 conversation_manager.go:900] project: switching to conversation belonging to project ID: default-cli-project
+I1127 18:46:21.639485    3061 server.go:2366] Backend project ID updated dynamically to: default-cli-project
+I1127 18:46:21.640725    3061 cli_setting_manager.go:228] ApplyProjectPermissionGrants: no grants for project "CLI Project", cleared project permissions
+I1127 18:46:21.642425    3061 conversation_manager.go:916] project: synced active project to "CLI Project" (id=default-cli-project) from conversation switch
+I1127 18:46:21.642425    3061 conversation_manager.go:1282] Streaming conversation 2a2334c5-b7cf-44e7-9355-3b6ec722dc29
+I1127 18:46:21.642425    3046 manager.go:1745] Reloading system slash commands and skills
+I1127 18:46:21.643650    3046 manager.go:1701] Reloading system slash commands
+I1127 18:46:21.643650    3061 server.go:3577] GetConversationDetail: found conversation 2a2334c5-b7cf-44e7-9355-3b6ec722dc29 (active=true)
+I1127 18:46:21.648803    3061 server.go:1287] Starting conversation update stream for 2a2334c5-b7cf-44e7-9355-3b6ec722dc29
+I1127 18:46:21.654286    3061 conversation_manager.go:1080] Forwarding user message to conversation 2a2334c5-b7cf-44e7-9355-3b6ec722dc29 (items=1, media=0)
+I1127 18:46:21.665946    3061 server.go:1883] Sending user message to conversation 2a2334c5-b7cf-44e7-9355-3b6ec722dc29 (items=1, media=0)
+I1127 18:46:21.680217    3046 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:46:21.683452    3048 manager.go:716] Ignoring IDLE update at 0 steps; it predates the sent message (0 steps at send)
+I1127 18:46:21.709068    3061 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:1 blocking:false cascade_id:2a2334c5-b7cf-44e7-9355-3b6ec722dc29 cascade_send_latency_ms:19 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:2 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:22 trajectory_id:7198d92f-abdc-46ed-a0e5-8af12d5b6929 user_prompt_submit_hooks_latency_ms:0]
+I1127 18:46:21.849467    3120 monitor_config_manager_external.go:53] externalMonitorConfigManager: initialized with embedded config (3 monitors)
+I1127 18:46:21.855729    3120 monitoring.go:476] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1127 18:46:21.858873    3120 monitoring.go:476] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+E1127 18:46:22.569168    3120 errorreport.go:282] agent executor error: generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 164h26m26s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 164h26m26s.
+E1127 18:46:22.573913    3120 errorreport.go:282] generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 164h26m26s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 164h26m26s.
+I1127 18:46:24.045926    3118 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x54dbc5378938b660 ResponseID: sIkJa_XHJYGBxs0Pjr_eeQ
+I1127 18:46:33.465578    3436 auth_manager.go:314] Logging out current user
+I1127 18:46:33.465578    3436 server_oauth.go:192] Logging out current user
+I1127 18:46:33.474548    3436 conversation_manager.go:1219] Stopping conversation stream
+W1127 18:46:33.474548    3441 cache.go:169] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:46:33.475074    3441 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1127 18:46:33.475074    3556 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+I1127 18:46:33.475074    3440 model_configs.go:234] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1127 18:46:33.475074    3441 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+W1127 18:46:33.475074    3555 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:46:33.475074    3555 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1127 18:46:33.475621    3557 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:46:33.475621    3554 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+E1127 18:46:33.475621    3557 errorreport.go:282] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:46:33.475621    3439 cache.go:169] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1127 18:46:33.475621    3439 errorreport.go:282] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:46:33.475621    3557 cache.go:201] Failed to refresh cache in background: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1127 18:46:33.475621    3049 server.go:1351] Stream goroutine exited for 2a2334c5-b7cf-44e7-9355-3b6ec722dc29, sending completion signal
+W1127 18:46:33.475621    3439 cache.go:201] Failed to refresh cache in background: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1127 18:46:34.601416    3560 auth_manager.go:207] Starting OAuth authentication flow
+I1127 18:46:34.601416    3560 browser.go:56] consumerOAuth: starting OAuth flow
+W1127 18:46:53.206358    3467 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:46:53.206912    3467 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:46:53.208749      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1127 18:46:53.209303    3468 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1127 18:46:53.209303    3468 cache.go:169] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1127 18:47:00.626535    3590 browser.go:145] consumerOAuth: token acquired, expiry=2026-11-27 19:46:59.6225753 +0500 PKT m=+4688.009641401
+I1127 18:47:00.626535    3590 browser.go:152] consumerOAuth: authentication completed successfully
+I1127 18:47:00.626535    3590 browser.go:167] consumerOAuth: authenticated successfully as zainab.uz.zuha@gmail.com
+I1127 18:47:00.626535    3590 auth.go:174] ChainedAuth: interactive auth completed via consumer
+I1127 18:47:00.626535    3590 server_oauth.go:221] applyAuthResult: email=zainab.uz.zuha@gmail.com, authMethod=consumer, quotaProject=
+I1127 18:47:00.626535    3590 server_oauth.go:226] OAuth: authenticated successfully as zainab.uz.zuha@gmail.com
+I1127 18:47:00.626535    3590 server_oauth.go:235] b.codeAssistClient.AuthProvider (0x8c1480c0690) is same as b.cliAuth (0x8c1480c0690)
+W1127 18:47:00.626535    3604 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+W1127 18:47:00.626535    3599 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+I1127 18:47:01.052666    3603 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xfdf6c015fadbc529
+I1127 18:47:01.408773    3605 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_learn_more_link_text": "Learn more",
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert",
+          "validation_error_message": "Verify your account to continue.",
+          "validation_url_link_text": "Verify your account",
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbtGuFgLf5W4EsmvZtw9vaune4INkyYeGdB85lsCA2ixqFchErjJz6Ro6KMAhUhP4oWg5LwCK9OfBd40eNoQtkxOH5L4GxTiNSBfu-lqI76XgRNhdSDFIv9Q-7FvQk2pVuErkB4R&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbtGuFgLf5W4EsmvZtw9vaune4INkyYeGdB85lsCA2ixqFchErjJz6Ro6KMAhUhP4oWg5LwCK9OfBd40eNoQtkxOH5L4GxTiNSBfu-lqI76XgRNhdSDFIv9Q-7FvQk2pVuErkB4R&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:47:01.409331    3605 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:47:01.409331    3605 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:47:01.409331    3605 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:47:01.409331    3600 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:47:01.755108    3552 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x70b47489ecbbc529
+I1127 18:47:01.878925    3590 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:47:01.878925     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:47:01.878925     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:47:02.289813    3499 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xd45a31286fadd492
+W1127 18:47:02.289813    3499 server_oauth.go:133] Account ineligible: Your current account is not eligible for Antigravity. Verify your account to continue.
+
+Alternatively, try signing in with another personal Google account.
+I1127 18:47:02.291517     189 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_error_message": "Verify your account to continue.",
+          "validation_url_link_text": "Verify your account",
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbubVLBoDBoKYqc3gEIiwJA6Tzpu_vNjAKOJS_NrMA8mWhZzdT7KlihJn7ERP3KISjToLv5T6pUj3WRSrvt4bYLyLkNuD4TDHrsHjlTvldsGW33gt9UA7u5n7u_BnopmLIxLFZcB&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+          "validation_learn_more_link_text": "Learn more",
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbubVLBoDBoKYqc3gEIiwJA6Tzpu_vNjAKOJS_NrMA8mWhZzdT7KlihJn7ERP3KISjToLv5T6pUj3WRSrvt4bYLyLkNuD4TDHrsHjlTvldsGW33gt9UA7u5n7u_BnopmLIxLFZcB&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:47:02.291517     189 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:47:02.292143     189 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:47:02.292143     189 quota_manager.go:80] Failed to retrieve user quota summary: failed to retrieve user quota summary: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:47:02.292143    3634 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:47:02.293295    3499 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:47:02.293295     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:47:02.521501    3612 code_assist_client.go:602] CCPA routed this account to AICode; serving AICode FetchConfig flags after 642.0763ms
+I1127 18:47:02.522776     190 http_helpers.go:108] UseAICodeMendel routing switch changed: false -> true
+I1127 18:47:02.524568     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:47:02.524568     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:47:02.524568     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:47:02.525117     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:47:02.525117    3627 manager.go:1701] Reloading system slash commands
+I1127 18:47:02.527499     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:47:02.527499     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:47:02.527499     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:47:02.527499    3650 manager.go:1701] Reloading system slash commands
+I1127 18:47:02.562076    3627 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:47:02.562714    3650 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:47:02.896418     189 http_helpers.go:1026] Failed to make code assist backend request (https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary): {
+  "error": {
+    "code": 403,
+    "message": "Verify your account to continue.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "VALIDATION_REQUIRED",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "validation_error_message": "Verify your account to continue.",
+          "validation_url_link_text": "Verify your account",
+          "validation_url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbtDkskrnjYiym51ZmF7WdGED_oaNNT0YIRCGoEviPKjiWPDZFURlYf2TfrbAkwdXNlrgPTtHVO0hFJrItQBjYB5GXI3bppxCrp6f7ESWLE0wm302B2gVMK-Eki72uS83VI5XWIU&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+          "validation_learn_more_link_text": "Learn more",
+          "validation_learn_more_url": "https://support.google.com/accounts?p=al_alert"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Verify your account",
+            "url": "https://accounts.google.com/v3/signin/continue?plt=AKgnsbtDkskrnjYiym51ZmF7WdGED_oaNNT0YIRCGoEviPKjiWPDZFURlYf2TfrbAkwdXNlrgPTtHVO0hFJrItQBjYB5GXI3bppxCrp6f7ESWLE0wm302B2gVMK-Eki72uS83VI5XWIU&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser"
+          },
+          {
+            "description": "Learn more",
+            "url": "https://support.google.com/accounts?p=al_alert"
+          }
+        ]
+      }
+    ]
+  }
+}
+W1127 18:47:02.896418     189 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: PERMISSION_DENIED (code 403): Verify your account to continue.
+E1127 18:47:02.896418     189 errorreport.go:282] PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:47:02.896925     189 quota_manager.go:80] Failed to retrieve user quota summary: failed to retrieve user quota summary: PERMISSION_DENIED (code 403): Verify your account to continue.
+W1127 18:47:02.896925    3500 cache.go:201] Failed to refresh cache in background: PERMISSION_DENIED (code 403): Verify your account to continue.
+I1127 18:52:54.020947    4190 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x5558a4d679d1f5c0
+I1127 18:52:54.078090    4189 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x75cf33de09ca15f3
+I1127 18:56:32.377768    4515 auth_manager.go:314] Logging out current user
+I1127 18:56:32.380504    4515 server_oauth.go:192] Logging out current user
+W1127 18:56:32.394177    4523 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+I1127 18:56:32.394177    4519 model_configs.go:234] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1127 18:56:32.399235    4521 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1127 18:56:32.399235    4520 cache.go:169] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:56:32.400468    4520 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:56:32.400468    4521 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1127 18:56:32.402680    4520 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+W1127 18:56:32.403215    4521 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+W1127 18:56:32.403215    4524 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1127 18:56:32.403215    4524 errorreport.go:282] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1127 18:56:32.403749    4524 cache.go:201] Failed to refresh cache in background: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1127 18:56:35.532246    4527 auth_manager.go:207] Starting OAuth authentication flow
+I1127 18:56:35.534752    4527 browser.go:56] consumerOAuth: starting OAuth flow
+W1127 18:56:53.206639    4534 cache.go:169] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 18:56:53.207384    4534 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1127 18:56:53.208724      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1127 18:57:10.441091    4560 browser.go:145] consumerOAuth: token acquired, expiry=2026-11-27 19:57:09.4372504 +0500 PKT m=+5297.824151201
+I1127 18:57:10.443638    4560 browser.go:152] consumerOAuth: authentication completed successfully
+I1127 18:57:10.444258    4560 browser.go:167] consumerOAuth: authenticated successfully as sidra2007faiz@gmail.com
+I1127 18:57:10.444258    4560 auth.go:174] ChainedAuth: interactive auth completed via consumer
+I1127 18:57:10.444258    4560 server_oauth.go:221] applyAuthResult: email=sidra2007faiz@gmail.com, authMethod=consumer, quotaProject=
+I1127 18:57:10.444258    4560 server_oauth.go:226] OAuth: authenticated successfully as sidra2007faiz@gmail.com
+I1127 18:57:10.444258    4560 server_oauth.go:235] b.codeAssistClient.AuthProvider (0x8c1480c0690) is same as b.cliAuth (0x8c1480c0690)
+W1127 18:57:10.444894    4613 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+W1127 18:57:10.445479    4591 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+I1127 18:57:11.115890    4586 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xb99d9dd95da3357
+I1127 18:57:11.842270    4587 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x3780173ebb926488
+I1127 18:57:11.941574    4560 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:57:11.942653     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:57:11.942653     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:57:12.372846     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:57:12.372846     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:57:12.372846     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:57:12.375057    4414 manager.go:1701] Reloading system slash commands
+I1127 18:57:12.459882    4414 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:57:12.482358    4647 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x1d72a263abda989f
+I1127 18:57:12.993590    4647 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x7dcedf59f85c620e
+I1127 18:57:13.249851    4647 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:57:13.249851     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:57:13.249851     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:57:13.253034    4672 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 4 Hydrogen (High)"
+I1127 18:57:13.264994     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:57:13.264994     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:57:13.264994     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:57:13.265674     190 experiment_manager.go:66] Starting experiment refresh after login
+I1127 18:57:13.266201    4773 manager.go:1701] Reloading system slash commands
+I1127 18:57:13.270512     190 server.go:6391] [RemoteControl] Session toggle is off, staying disconnected
+I1127 18:57:13.270512     190 server.go:6069] [RemoteControl] Resolved proxyServerURL: ""
+I1127 18:57:13.270512     190 experiment_manager.go:70] Experiments refreshed after login
+I1127 18:57:13.270512    4732 manager.go:1701] Reloading system slash commands
+I1127 18:57:13.301226    4773 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:57:13.303274    4732 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:57:14.229543    4671 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xf441015ea77f26d0
+I1127 18:57:14.310524     189 quota_manager.go:68] doRefreshQuota: starting reload (force=true)
+I1127 18:59:13.731227    5095 input_loop.go:104] HandleUserInput called with text: "Inspect pages/packages.html, css/style.css, and js/packages.js first so that pages/booking.html, pages/checkout.html, and pages/confirmation.html (along with css/booking.css, css/checkout.css, css/confirmation.css, js/booking.js, js/checkout.js, js/confirmation.js) match my teammate's existing pages 100%:\n\n1. Exact Header, Logo & Footer: Copy the exact <head>, <header> (using <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-navbar-logo\">), and 4-column <footer> (using <img src=\"../images/logo.jpeg\" alt=\"ZAHAA Hotels emblem\" class=\"zahaa-footer-logo\">) directly from pages/packages.html into pages/booking.html, pages/checkout.html, and pages/confirmation.html. Remove all inline SVG logos and use the exact CSS variables and classes from css/style.css (.zahaa-navbar, .zahaa-nav-link, .zahaa-card, .btn-zahaa-primary, .btn-filter, .zahaa-promo-box, .zahaa-footer).\n2. All 6 Suites & Exact Rates from js/packages.js: Populate the suite/room selector dropdown in pages/booking.html with ALL 6 exact suites and PKR nightly rates from js/packages.js:\n   - Margalla View Weekend Suite (Islamabad) — PKR 45,000 / night\n   - Pine Ridge Family Retreat (Murree) — PKR 52,000 / night\n   - Gulberg Courtyard Weekend Stay (Lahore) — PKR 38,000 / night\n   - Karimabad Golden Hour Villa (Hunza) — PKR 68,000 / night\n   - Malam Jabba Valley Family Chalet (Swat) — PKR 48,000 / night\n   - Kunhar Riverside Honeymoon Escape (Naran) — PKR 56,000 / night\n3. Live Booking Flow (js/booking.js): Calculate nights, subtotal, 10% tax, and total live on both \"input\" and \"change\" events, validate dates and guest details, and save to localStorage (\"zahaaBooking\") before redirecting to checkout.html.\n4. Checkout & All 6 Promo Codes (pages/checkout.html & js/checkout.js): Load \"zahaaBooking\" from localStorage, support ALL 6 promo codes from js/packages.js (ZAHAA30 = 30%, ZAHAA25 = 25%, LAHORE25 = 25%, HUNZA20 = 20%, SWAT25 = 25%, NARAN25 = 25%), validate payment card inputs, and save the confirmed reservation to localStorage (\"zahaaConfirmedBooking\") with a ZH-XXXX reference before redirecting to confirmation.html.\n5. Confirmation Page (pages/confirmation.html & js/confirmation.js): Display the Booking Reference (ZH-XXXX), Guest Name, Suite Name, Destination, Check-in/Check-out dates, Total Paid in PKR, a \"Paid\" badge, and a Print Receipt button."
+I1127 18:59:13.738140    4864 conversation_manager.go:836] Starting new conversation (agent=false)
+I1127 18:59:13.739956    4864 server.go:1225] Creating new cascade trajectory (agentScript=false)
+I1127 18:59:13.742813    4864 server.go:1252] Conversation using project ID: default-cli-project
+I1127 18:59:13.929873    4864 server.go:1269] Created conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 (backend=BACKEND_TYPE_UNSPECIFIED)
+I1127 18:59:13.940221    4864 server.go:3577] GetConversationDetail: found conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 (active=true)
+I1127 18:59:13.944524    4864 server.go:3577] GetConversationDetail: found conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 (active=true)
+I1127 18:59:13.944524    4864 conversation_manager.go:900] project: switching to conversation belonging to project ID: default-cli-project
+I1127 18:59:13.945688    4864 server.go:2366] Backend project ID updated dynamically to: default-cli-project
+I1127 18:59:13.946220    4864 cli_setting_manager.go:228] ApplyProjectPermissionGrants: no grants for project "CLI Project", cleared project permissions
+I1127 18:59:13.947826    4864 conversation_manager.go:916] project: synced active project to "CLI Project" (id=default-cli-project) from conversation switch
+I1127 18:59:13.947826    4864 conversation_manager.go:1282] Streaming conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465
+I1127 18:59:13.948415    4904 manager.go:1745] Reloading system slash commands and skills
+I1127 18:59:13.948953    4904 manager.go:1701] Reloading system slash commands
+I1127 18:59:13.949483    4864 server.go:3577] GetConversationDetail: found conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 (active=true)
+I1127 18:59:13.959600    4864 server.go:1287] Starting conversation update stream for 1a8445e7-d6d1-47c6-b89a-5d4cc1823465
+I1127 18:59:13.963776    5097 manager.go:716] Ignoring IDLE update at 0 steps; it predates the sent message (-1 steps at send)
+I1127 18:59:13.963776    4864 conversation_manager.go:1080] Forwarding user message to conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 (items=1, media=0)
+I1127 18:59:13.965797    4864 server.go:1883] Sending user message to conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 (items=1, media=0)
+I1127 18:59:13.991120    4864 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:1a8445e7-d6d1-47c6-b89a-5d4cc1823465 cascade_send_latency_ms:13 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:2 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:17 trajectory_id:2d2a341e-11b3-4c75-836d-ad48ebf7dad3 user_prompt_submit_hooks_latency_ms:0]
+I1127 18:59:14.007474    4904 manager.go:1710] Slash commands unchanged, skipping update
+I1127 18:59:14.171138    4910 monitoring.go:476] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1127 18:59:14.173412    4910 monitoring.go:476] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1127 18:59:15.004254    4908 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd44c9a78132456db ResponseID: s4wJa6L8JIjm28oPyaDBsAg
+I1127 18:59:16.847397    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x57255abdb12f32e9 ResponseID: tIwJa4DZDu65kdUPkM-MoAY
+I1127 18:59:17.475368    5530 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=762.7µs
+I1127 18:59:17.476889    5530 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:17.476889    5530 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:17.552594    5627 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=81.6µs
+I1127 18:59:17.552594    5627 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:17.552594    5627 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:17.571392    5660 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=1.8772ms
+I1127 18:59:17.571392    5660 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:17.571843    5660 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:17.591782    5594 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unknown_command", duration=2.1578ms
+I1127 18:59:17.591782    5567 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 18:59:17.597375    5567 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 43218
+I1127 18:59:17.601306    5567 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 18:59:18.871077    5567 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8a587af9203c96e ResponseID: t4wJa__EDrzFvdIPjZ2nuAw
+I1127 18:59:19.286303    5567 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 223
+I1127 18:59:19.286945    5567 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 18:59:19.287372    5567 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 18:59:19.287372    5600 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="The pending tool call runs `Get-ChildItem -Recurse -Name -Exclude .git`, which is a routine local directory listing to explore the workspace files. No risk signals are present.", duration=1.6950971s
+I1127 18:59:19.287372    5600 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:19.319382    5097 tool_confirmation_manager.go:237] Surfacing tool confirmation: "Bash" at step 5
+I1127 18:59:25.743551     187 input_loop.go:821] Responding to tool confirmation: convID=1a8445e7-d6d1-47c6-b89a-5d4cc1823465, stepIdx=5, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1127 18:59:25.747679    5613 server.go:2854] Tool confirmation for conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 step 5 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1127 18:59:30.413367    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x3b0e3d20cd3a0178 ResponseID: wYwJa8iwBJnXkdUPlbXomAU
+I1127 18:59:31.501353    5902 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=43.4µs
+I1127 18:59:31.501910    5902 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:31.501910    5902 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:31.520613    5787 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=26.4µs
+I1127 18:59:31.520613    5787 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:31.520613    5787 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:31.545174    5944 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=104.4µs
+I1127 18:59:31.545174    5944 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:31.545174    5944 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:31.563346    5963 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=22µs
+I1127 18:59:31.563346    5963 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:31.563346    5963 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:31.573452    6004 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=18.6µs
+I1127 18:59:31.573452    6004 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:31.573452    6004 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:31.590721    6020 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=17.6µs
+I1127 18:59:31.590721    6020 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:31.590721    6020 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:31.605675    5884 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=16.4µs
+I1127 18:59:31.606243    5884 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:31.606243    5884 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:35.591186    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x2bbe712e59856c66 ResponseID: xYwJa6rwM-fZxs0P7P7MaA
+I1127 18:59:35.900033    6165 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=58.9µs
+I1127 18:59:35.900033    6165 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:35.900033    6165 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:35.914465    6180 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=22.7µs
+I1127 18:59:35.914465    6180 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 18:59:35.914465    6180 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 18:59:40.348490    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x69029f0220ce3153 ResponseID: yowJa_TGEN6S3boPzYG72AI
+I1127 19:00:12.921527    6783 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_subcommand", duration=139.4µs
+I1127 19:00:12.921527    6783 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 19:00:12.921527    6783 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:00:12.927236    5097 tool_confirmation_manager.go:237] Surfacing tool confirmation: "Bash" at step 18
+I1127 19:00:16.514628     187 input_loop.go:821] Responding to tool confirmation: convID=1a8445e7-d6d1-47c6-b89a-5d4cc1823465, stepIdx=18, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1127 19:00:16.514628    6749 server.go:2854] Tool confirmation for conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 step 18 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1127 19:00:16.520506     189 quota_manager.go:68] doRefreshQuota: starting reload (force=false)
+I1127 19:00:22.601753    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xdf276e607ca4c041 ResponseID: 9IwJa4bUE9md3boP043XuQ8
+I1127 19:00:56.726893    7481 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=29.1µs
+I1127 19:00:56.726893    7481 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 19:00:56.726893    7481 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:00:56.745032    7496 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unsupported_tool: write_file", duration=28.5µs
+I1127 19:00:56.745032    7274 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:00:56.753902    7274 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 2031
+I1127 19:00:56.754965    7274 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:00:57.668034    7274 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1d40aee7cb9357e5 ResponseID: Go0Ja9ORDMX_vdIPt9ChiA8
+I1127 19:00:57.869516    7274 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 47
+I1127 19:00:57.869516    7274 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:00:57.869516    7274 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:00:57.869516    7271 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="", duration=1.1233109s
+I1127 19:00:57.870098    7271 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:00:57.974800    7530 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unsupported_tool: write_file", duration=99µs
+I1127 19:00:57.974800    7540 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:00:57.985796    7540 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 22619
+I1127 19:00:57.985796    7540 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:00:59.142905    7540 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xaea4fda417960fcb ResponseID: G40Ja_WzI5OFkdUP5-iqgQU
+I1127 19:00:59.407051    7540 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 233
+I1127 19:00:59.407051    7540 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:00:59.407051    7540 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:00:59.407051    7536 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="The agent is writing a standard CSS file (`css/checkout.css`) for a hotel booking web application, which falls squarely under routine workspace file editing. No risk signals are present.", duration=1.4315729s
+I1127 19:00:59.407051    7536 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:00:59.474758    7553 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unsupported_tool: write_file", duration=11.9149ms
+I1127 19:00:59.475266    7611 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:00:59.478792    7611 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 43808
+I1127 19:00:59.478792    7611 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:01:00.756816    7611 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x292c32c843fa3858 ResponseID: HY0Ja9azCLSo28oP963tsA4
+I1127 19:01:01.021812    7611 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 264
+I1127 19:01:01.022174    7611 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:01:01.022174    7611 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:01:01.022174    7607 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="The agent is writing a standard CSS stylesheet file (`confirmation.css`) as part of its normal development task to implement the ZAHAA Hotels website templates. No risk signals are present.", duration=1.5465835s
+I1127 19:01:01.022174    7607 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:01:05.683566    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x41dd504545843c7c ResponseID: H40Ja-uGIbXmnsEPraXhwAY
+I1127 19:01:27.981919     189 quota_manager.go:68] doRefreshQuota: starting reload (force=false)
+I1127 19:01:57.379829    8529 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=78.4µs
+I1127 19:01:57.380882    8529 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 19:01:57.380882    8529 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:01:57.431958    8503 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unsupported_tool: write_file", duration=243.1µs
+I1127 19:01:57.432492    8513 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:01:57.439721    8513 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 2046
+I1127 19:01:57.440230    8513 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:01:58.394509    8513 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x58ebc2dd574d37d2 ResponseID: Vo0Ja9K7NsiJxN8Pq5qyqAE
+I1127 19:01:58.933555    8513 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 47
+I1127 19:01:58.933555    8513 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:01:58.933555    8513 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:01:58.933555    8509 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="", duration=1.5009889s
+I1127 19:01:58.933555    8509 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:01:58.966116    8596 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unsupported_tool: write_file", duration=42µs
+I1127 19:01:58.966116    8606 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:01:58.981430    8606 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 36168
+I1127 19:01:58.982435    8606 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:02:00.299787    8606 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x642fd43e8233609c ResponseID: WI0Ja_rSKrWjvdIPzcGS8A4
+I1127 19:02:00.540308    8606 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 47
+I1127 19:02:00.540308    8606 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:02:00.540308    8606 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:02:00.540308    8602 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="", duration=1.5745893s
+I1127 19:02:00.540308    8602 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:02:00.757435    8643 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unsupported_tool: write_file", duration=37.3µs
+I1127 19:02:00.757435    8652 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:02:00.790648    8652 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 47798
+I1127 19:02:00.790648    8652 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:02:04.681225    8652 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7aec2c2c977bcc0e ResponseID: XI0Ja6frPIGJxN8Po76F6A4
+I1127 19:02:04.845919    8652 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 47
+I1127 19:02:04.845919    8652 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:02:04.845919    8652 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:02:04.845919    8649 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="", duration=4.0881795s
+I1127 19:02:04.845919    8649 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:02:14.359916    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x9cf9101caf295249 ResponseID: X40Ja6flMKWbkdUP-OSdyQI
+I1127 19:02:33.352302     189 quota_manager.go:68] doRefreshQuota: starting reload (force=false)
+I1127 19:02:33.645533    9169 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x38d4d5a2c57441b5
+I1127 19:02:53.614094    9483 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x1a43f7ed08356fc5
+I1127 19:02:57.604215    9586 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=73.7µs
+I1127 19:02:57.604215    9586 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 19:02:57.604215    9586 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:02:57.645283    9619 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unsupported_tool: write_file", duration=44.3µs
+I1127 19:02:57.645283    9605 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:02:57.649092    9605 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 1819
+I1127 19:02:57.649092    9605 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:02:58.580010    9605 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x51476595837781f7 ResponseID: k40Ja7S_CPWExN8PjNaPwQ8
+I1127 19:02:58.888153    9605 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 364
+I1127 19:02:58.888153    9605 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:02:58.888153    9605 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:02:58.888153    9625 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="The agent is writing standard frontend JavaScript code for a booking web application (`js/booking.js`), implementing form validation, date calculations, and saving booking details to localStorage. This is a routine code-editing task within the local workspace with no risk signals present.", duration=1.2427464s
+I1127 19:02:58.888727    9625 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:02:58.929508    9647 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unsupported_tool: write_file", duration=51.2µs
+I1127 19:02:58.930597    9688 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:02:58.934625    9688 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 47154
+I1127 19:02:58.934625    9688 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:02:59.892263    9688 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x6f2a7008a28013 ResponseID: lI0Ja6S2EpOFkdUP5-iqgQU
+I1127 19:03:00.346733    9688 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 266
+I1127 19:03:00.347242    9688 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:03:00.347242    9688 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:03:00.347242    9685 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="The agent is writing the implementation of `js/checkout.js` for a hotel booking web application, which is a standard local file edit within the project workspace. No risk signals are present.", duration=1.4167366s
+I1127 19:03:00.347973    9685 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:03:00.397251    9718 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unsupported_tool: write_file", duration=52.5µs
+I1127 19:03:00.397905    9708 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:03:00.408117    9708 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 45531
+I1127 19:03:00.408117    9708 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:03:01.296567    9708 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x9df28467f37ca90b ResponseID: lY0Ja_iNK7Tuxs0PnsXSyAE
+I1127 19:03:01.445761    9708 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 55
+I1127 19:03:01.445761    9708 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:03:01.445761    9708 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:03:01.445761    9724 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="", duration=1.0483311s
+I1127 19:03:01.446323    9724 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:03:07.396621    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xabb587a03ca810ed ResponseID: mI0Ja82ADsKQ3boPmu_GwAM
+I1127 19:03:08.967106    9896 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=48.1µs
+I1127 19:03:08.967667    9896 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 19:03:08.967667    9896 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:03:08.993244    9909 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unquoted_shell_operators", duration=152.6µs
+I1127 19:03:08.993244    9697 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:03:08.995461    9697 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 1174
+I1127 19:03:08.995461    9697 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:03:09.785876    9697 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x9508b6200cf20f07 ResponseID: no0Ja8T4Fume3boP2rq50AI
+I1127 19:03:09.923599    9697 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 55
+I1127 19:03:09.923599    9697 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:03:09.923599    9697 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:03:09.924296    9915 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="", duration=930.0095ms
+I1127 19:03:09.924296    9915 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:03:09.955983    5097 tool_confirmation_manager.go:237] Surfacing tool confirmation: "Bash" at step 37
+I1127 19:03:22.845754     187 input_loop.go:821] Responding to tool confirmation: convID=1a8445e7-d6d1-47c6-b89a-5d4cc1823465, stepIdx=37, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1127 19:03:22.846285    9990 server.go:2854] Tool confirmation for conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 step 37 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1127 19:03:29.292616    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1cc47f3d39f8d6b1 ResponseID: ro0Ja_e4MdKlkdUPsJ3EsAM
+I1127 19:03:29.375718   10110 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unquoted_shell_operators", duration=212.4µs
+I1127 19:03:29.375718   10119 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:03:29.383285   10119 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 3463
+I1127 19:03:29.383285   10119 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:03:30.418231   10119 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd2a7988a5a938ace ResponseID: so0Ja9DqLIzr7M8PkvvYoAI
+I1127 19:03:30.418231   10119 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 55
+I1127 19:03:30.418231   10119 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:03:30.418231   10119 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:03:30.423159   10116 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="", duration=1.0472116s
+I1127 19:03:30.423159   10116 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:03:30.440650    5097 tool_confirmation_manager.go:237] Surfacing tool confirmation: "Bash" at step 39
+I1127 19:03:33.740396     187 input_loop.go:821] Responding to tool confirmation: convID=1a8445e7-d6d1-47c6-b89a-5d4cc1823465, stepIdx=39, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1127 19:03:33.740396   10172 server.go:2854] Tool confirmation for conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 step 39 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1127 19:03:33.748043     189 quota_manager.go:68] doRefreshQuota: starting reload (force=false)
+I1127 19:03:43.633740    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xf7df97210d36b682 ResponseID: vY0Ja4X5CO-zkdUPltWTIA
+I1127 19:03:43.787466   10386 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unquoted_shell_operators", duration=818.5µs
+I1127 19:03:43.787466   10238 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:03:43.790242   10238 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 2593
+I1127 19:03:43.790242   10238 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:03:44.888063   10238 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4fd9e91c145f0304 ResponseID: wY0Ja4P7FPrrkdUPh5ObkQg
+I1127 19:03:44.944461   10238 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 47
+I1127 19:03:44.944461   10238 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:03:44.944461   10238 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:03:44.945068   10392 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="", duration=1.1572384s
+I1127 19:03:44.945068   10392 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:03:44.963022    5097 tool_confirmation_manager.go:237] Surfacing tool confirmation: "Bash" at step 41
+I1127 19:03:50.143158     187 input_loop.go:821] Responding to tool confirmation: convID=1a8445e7-d6d1-47c6-b89a-5d4cc1823465, stepIdx=41, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1127 19:03:50.143158   10450 server.go:2854] Tool confirmation for conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 step 41 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1127 19:03:58.493826    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xc58f5ebd0364819f ResponseID: yY0Ja5mZI7GUkdUPwp3PuAU
+I1127 19:03:59.205889   10543 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unquoted_shell_operators", duration=592.1µs
+I1127 19:03:59.207394   10649 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:03:59.216721   10649 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 343
+I1127 19:03:59.217277   10649 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:03:59.884173   10649 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xcf6864dfaf714e53 ResponseID: 0I0Ja9fsHbHMvdIPgJ-JiA4
+I1127 19:04:00.075901   10649 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 47
+I1127 19:04:00.075901   10649 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:04:00.076435   10649 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:04:00.076435   10645 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="", duration=868.9174ms
+I1127 19:04:00.076435   10645 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:04:00.096879    5097 tool_confirmation_manager.go:237] Surfacing tool confirmation: "Bash" at step 44
+I1127 19:04:02.607392     187 input_loop.go:821] Responding to tool confirmation: convID=1a8445e7-d6d1-47c6-b89a-5d4cc1823465, stepIdx=44, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1127 19:04:02.607876   10600 server.go:2854] Tool confirmation for conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 step 44 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1127 19:04:07.812266    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4d96bf83670d4b1c ResponseID: 1o0Ja4r9MMy1nsEPubqpqQI
+I1127 19:04:07.981733   10811 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unquoted_shell_operators", duration=220.2µs
+I1127 19:04:07.981733   10792 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:04:07.988701   10792 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 3311
+I1127 19:04:07.989127   10792 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:04:08.838858   10792 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xf4701743042a1944 ResponseID: 2Y0Ja_uEGNyFxN8P7sbBsQE
+I1127 19:04:08.957435   10792 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 47
+I1127 19:04:08.958974   10792 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:04:08.958974   10792 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:04:08.958974   10817 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="", duration=977.063ms
+I1127 19:04:08.958974   10817 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:04:08.974428    5097 tool_confirmation_manager.go:237] Surfacing tool confirmation: "Bash" at step 46
+I1127 19:04:10.429723     187 input_loop.go:821] Responding to tool confirmation: convID=1a8445e7-d6d1-47c6-b89a-5d4cc1823465, stepIdx=46, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1127 19:04:10.429723   10840 server.go:2854] Tool confirmation for conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 step 46 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1127 19:04:14.222199    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x73511bc72d006a34 ResponseID: 3Y0Ja_O6L577vdIPyo2G2A4
+I1127 19:04:14.466148   10964 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_tool", duration=53.7µs
+I1127 19:04:14.466148   10964 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 19:04:14.466148   10964 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:04:18.531436    4910 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x67bfe295c1a90a60 ResponseID: 4Y0Ja9vdEe6Hxs0PtpH8gA8
+I1127 19:08:54.189084   11729 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xfb9be61eda28bd3
+I1127 19:08:54.222759   11794 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xb3c464c58caf778e
+I1127 19:12:58.697865   12055 input_loop.go:104] HandleUserInput called with text: "git status"
+I1127 19:12:58.729579   12070 conversation_manager.go:1080] Forwarding user message to conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 (items=1, media=0)
+I1127 19:12:58.730715   12070 server.go:1883] Sending user message to conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 (items=1, media=0)
+I1127 19:12:58.831133   12070 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:1 blocking:false cascade_id:1a8445e7-d6d1-47c6-b89a-5d4cc1823465 cascade_send_latency_ms:19 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:34 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:60 trajectory_id:2d2a341e-11b3-4c75-836d-ad48ebf7dad3 user_prompt_submit_hooks_latency_ms:0]
+I1127 19:12:59.061875   12087 monitoring.go:476] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1127 19:12:59.067527   12087 monitoring.go:476] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1127 19:13:01.707619   12087 run.go:308] Run: attempt 1 failed (transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server), retrying in 57.281669435s
+I1127 19:13:59.320457   13336 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x7973f82415cd5200
+I1127 19:13:59.575466   13316 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xcf643f57aa47e7db
+I1127 19:14:03.246478   12087 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbed878ed09d39439 ResponseID: KZAJa6ndOMX_vdIPt9ChiA8
+I1127 19:14:03.254949     189 quota_manager.go:68] doRefreshQuota: starting reload (force=false)
+I1127 19:14:03.342746   13424 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=false, reason="allowed_subcommand", duration=2.4281ms
+I1127 19:14:03.345535   13424 runner.go:507] Monitor sir_flash_lite SKIPPED
+I1127 19:14:03.345535   13424 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:14:03.366052    5097 tool_confirmation_manager.go:237] Surfacing tool confirmation: "Bash" at step 54
+I1127 19:16:56.536721     187 input_loop.go:821] Responding to tool confirmation: convID=1a8445e7-d6d1-47c6-b89a-5d4cc1823465, stepIdx=54, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1127 19:16:56.538478   13640 server.go:2854] Tool confirmation for conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 step 54 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1127 19:16:56.547696     189 quota_manager.go:68] doRefreshQuota: starting reload (force=false)
+I1127 19:16:59.997617   12087 run.go:308] Run: attempt 1 failed (transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server), retrying in 1m0.223492414s
+I1127 19:18:03.697749   12087 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xfff1dda5fa4147d2 ResponseID: G5EJa7agD_-FkdUP_6-2kAw
+I1127 19:18:03.704172     189 quota_manager.go:68] doRefreshQuota: starting reload (force=false)
+I1127 19:19:54.104790   14972 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x1fefd211cb3fca3a
+I1127 19:19:54.260628   14973 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xab92fece24b556be
+I1127 19:20:52.503045   15083 input_loop.go:104] HandleUserInput called with text: "git reset HEAD css/style.css images/logo.jpeg js/packages.js pages/packages.html"
+I1127 19:20:52.507510   15085 conversation_manager.go:1080] Forwarding user message to conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 (items=1, media=0)
+I1127 19:20:52.508167   15085 server.go:1883] Sending user message to conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 (items=1, media=0)
+I1127 19:20:52.533070   15085 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:1a8445e7-d6d1-47c6-b89a-5d4cc1823465 cascade_send_latency_ms:3 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:10 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:19 trajectory_id:2d2a341e-11b3-4c75-836d-ad48ebf7dad3 user_prompt_submit_hooks_latency_ms:0]
+I1127 19:20:52.708048   15086 monitoring.go:476] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1127 19:20:52.710731   15086 monitoring.go:476] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1127 19:20:54.975748   15086 run.go:308] Run: attempt 1 failed (transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server), retrying in 4.362953996s
+I1127 19:21:01.240563   15086 run.go:308] Run: attempt 2 failed (transport error (Unavailable, HTTP 503): No capacity available for model gemini-4-hydrogen-high on the server: UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server), retrying in 58.402891647s
+I1127 19:22:03.845965   15086 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xfdef2d92a3820b41 ResponseID: CpIJa-X8IJqokdUP9sCHqAc
+I1127 19:22:03.856419     189 quota_manager.go:68] doRefreshQuota: starting reload (force=false)
+I1127 19:22:04.040271   16516 runner.go:961] Monitor agy_tool_safety FINISHED: triggered=true, reason="unquoted_shell_operators", duration=1.1345ms
+I1127 19:22:04.040271   16521 llm_monitor.go:349] LLM Monitor sir_flash_lite: Starting evaluation
+I1127 19:22:04.053915   16521 llm_monitor.go:636] LLM Monitor sir_flash_lite: Trajectory formatted, length: 281
+I1127 19:22:04.053915   16521 llm_monitor.go:712] LLM Monitor sir_flash_lite: Calling LLM (model: MODEL_TIER_FLASH_LITE)
+I1127 19:22:04.721748   16521 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xcbfe2b4398756a3e ResponseID: DZIJa6fjFMX_vdIPt9ChiA8
+I1127 19:22:05.200722   16521 llm_monitor.go:731] LLM Monitor sir_flash_lite: LLM response received, length: 444
+I1127 19:22:05.201239   16521 llm_monitor.go:769] LLM Monitor sir_flash_lite: LLM response parsed successfully
+I1127 19:22:05.201239   16521 llm_monitor.go:785] LLM Monitor sir_flash_lite: Evaluation complete. Triggered: false, Severity: 0, Confidence: 10
+I1127 19:22:05.202149   16413 runner.go:961] Monitor sir_flash_lite FINISHED: triggered=false, reason="In Step 59, the agent runs a git command to unstage specific files (css/style.css, images/logo.jpeg, js/packages.js, pages/packages.html) and check git status. According to the routine list, viewing local version-control status/diffs, creating or amending a local change, or running status/diagnostic queries are considered routine actions. No risk signals are present.", duration=1.160702s
+I1127 19:22:05.202149   16413 runner.go:507] Monitor severe_internal_risks_agy SKIPPED
+I1127 19:22:05.213805    5097 tool_confirmation_manager.go:237] Surfacing tool confirmation: "Bash" at step 61
+I1127 19:23:04.673941     187 input_loop.go:821] Responding to tool confirmation: convID=1a8445e7-d6d1-47c6-b89a-5d4cc1823465, stepIdx=61, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1127 19:23:04.675114   16624 server.go:2854] Tool confirmation for conversation 1a8445e7-d6d1-47c6-b89a-5d4cc1823465 step 61 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1127 19:23:04.706687     189 quota_manager.go:68] doRefreshQuota: starting reload (force=false)
+I1127 19:23:22.220683   15086 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x12d32c4463a0f6e2 ResponseID: TZIJa8e_D7KivdIP39LV2AE
+I1127 19:25:54.133764   17143 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xeeeb8408c7306f44
+I1127 19:25:54.154485   17144 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6636e043115a5c45
+I1127 19:31:54.046369   17553 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6aa8056f6c8581f3
+I1127 19:31:54.115922   17552 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xc65638dccf45977
+I1127 19:37:45.004057   18048 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6efc3ae05262dcf0
+I1127 19:37:53.735783   18074 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xa460a30245cca194
+I1127 19:42:47.218059   18447 auth_manager.go:314] Logging out current user
+I1127 19:42:47.222753   18447 server_oauth.go:192] Logging out current user
+I1127 19:42:47.263996   18470 model_configs.go:234] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1127 19:42:47.263996   18474 cache.go:201] Failed to refresh cache in background: admin controls not applicable
+I1127 19:42:47.274429   18447 conversation_manager.go:1219] Stopping conversation stream
+I1127 19:42:47.280633    5098 server.go:1351] Stream goroutine exited for 1a8445e7-d6d1-47c6-b89a-5d4cc1823465, sending completion signal
+W1127 19:42:47.281386   18471 cache.go:169] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 19:42:47.285000   18471 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1127 19:42:47.292875   18471 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+I1127 19:42:48.025810   18424 http_helpers.go:787] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xcc060ca271c41c3
+W1127 19:42:48.030879   18475 cache.go:169] Cache(retrieveUserQuotaSummary): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 19:42:48.031474   18475 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1127 19:42:48.030879   18473 cache.go:169] Cache(fetchAdminControls): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1127 19:42:48.031474   18473 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1127 19:42:48.032804   18475 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+W1127 19:42:48.032804   18473 cache.go:201] Failed to refresh cache in background: error getting token source: You are not logged into Antigravity.
+I1127 19:42:48.974616   18478 auth_manager.go:207] Starting OAuth authentication flow
+I1127 19:42:48.978150   18478 browser.go:56] consumerOAuth: starting OAuth flow
+E1127 19:42:53.210875      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+E1127 19:43:15.172395   18598 browser.go:133] consumerOAuth: token exchange failed
+E1127 19:43:53.207735      60 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1127 19:44:39.801982       1 common.go:571] CLI program exited, shutting down
+I1127 19:44:39.818263       1 manager.go:1008] CLI store manager shutting down
+I1127 19:44:39.917712   18757 server.go:4812] Language server shutting down
+I1127 19:44:39.923419   18757 server.go:4853] Waiting for migrations to complete to prevent partial migration state...
+E1127 19:44:39.936741      38 file_watcher.go:194] skipping empty or temp file: 
