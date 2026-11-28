@@ -1,0 +1,83 @@
+/* ============================================================
+   destinations.css — Destinations page extras (Cream & Olive)
+   ============================================================ */
+
+/* Filter Bar */
+.filter-bar {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.8rem;
+  box-shadow: var(--shadow);
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+.filter-bar .filter-label {
+  font-weight: 700;
+  color: var(--olive-dark);
+  font-size: 0.9rem;
+  margin-right: 0.4rem;
+}
+.filter-btn {
+  background: var(--cream);
+  border: 1.5px solid var(--cream-dark);
+  color: var(--olive-dark);
+  padding: 0.4rem 1.2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--olive);
+  color: var(--white);
+  border-color: var(--olive);
+}
+
+/* Category Badge */
+.dest-category-badge {
+  display: inline-block;
+  background: rgba(90,110,58,0.1);
+  color: var(--olive);
+  border: 1px solid rgba(90,110,58,0.3);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 50px;
+  margin-bottom: 0.5rem;
+}
+
+/* Famous Places Pills */
+.dest-landmarks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.9rem;
+}
+.dest-landmark-pill {
+  background: var(--cream);
+  border: 1px solid var(--cream-dark);
+  color: var(--olive-dark);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+}
+
+/* No Results */
+#no-results-msg {
+  text-align: center;
+  padding: 3rem 1rem;
+  display: none;
+}
+#no-results-msg i {
+  font-size: 3rem;
+  color: var(--cream-dark);
+  margin-bottom: 1rem;
+}
