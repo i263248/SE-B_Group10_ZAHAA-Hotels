@@ -1,4 +1,3 @@
-
 /* ========================================
    ZAHAA HOTELS - JAVASCRIPT
 ======================================== */
@@ -36,7 +35,7 @@ if (registerForm && registerForm.tagName === "FORM") {
             localStorage.setItem("userName", name);
             localStorage.setItem("userEmail", email);
 
-            alert("Registration form submitted! This is a front-end prototype.");
+            alert("Registration form submitted! This is a front‑end prototype.");
         }
     });
 }
@@ -49,7 +48,9 @@ if (loginForm && loginForm.tagName === "FORM") {
     loginForm.addEventListener("submit", function (event) {
         event.preventDefault();
 
-        alert("Login interface tested! This is a front-end prototype, not a real authentication system.");
+        alert(
+            "Login interface tested! This is a front‑end prototype, not a real authentication system."
+        );
     });
 }
 
@@ -109,10 +110,28 @@ if (profileForm) {
 document.querySelectorAll(".remove-button").forEach(function (button) {
     button.addEventListener("click", function () {
         const card = button.closest(".wishlist-card");
-
         if (card) {
             card.remove();
             alert("Hotel removed from your wishlist!");
+        }
+    });
+});
+
+/* ---------- Hotel Card – View Details Toggle ---------- */
+
+document.querySelectorAll(".view-details").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+        // The details div is the next sibling of the button
+        const detailsDiv = btn.nextElementSibling;
+        if (!detailsDiv) return;
+
+        const isHidden = detailsDiv.classList.contains("hidden");
+        if (isHidden) {
+            detailsDiv.classList.remove("hidden");
+            btn.textContent = "Hide Details";
+        } else {
+            detailsDiv.classList.add("hidden");
+            btn.textContent = "View Details";
         }
     });
 });
