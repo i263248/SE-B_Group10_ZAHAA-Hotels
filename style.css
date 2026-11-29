@@ -990,11 +990,9 @@ footer p {
         height: 150px;
     }
 }
-/* Logo in navbar for auth/dashboard/wishlist pages */
-.navbar .navbar-brand { gap: 10px; text-decoration: none; }
 .navbar .navbar-brand .brand-logo-icon {
-    width: 42px;
-    height: 42px;
+    width: 60px;
+    height: 60px;
     object-fit: cover;
     border-radius: 8px;
     background: #FAF8F5;
