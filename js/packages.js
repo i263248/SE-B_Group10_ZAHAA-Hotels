@@ -123,6 +123,7 @@
         localStorage.setItem(STORAGE_KEY, JSON.stringify(claimed));
       }
       localStorage.setItem(LAST_CODE_KEY, deal.promoCode);
+      localStorage.setItem("zahaaSelectedSuite", deal.id);
     } catch (error) {
       // Gracefully ignore storage errors if blocked by browser privacy settings
     }
@@ -223,6 +224,7 @@
     const modalPromoCode = document.getElementById("claimModalPromoCode");
     const copyBtn = document.getElementById("copyPromoCodeBtn");
     const savedStatus = document.getElementById("claimSavedStatus");
+    const bookNowBtn = document.getElementById("claimModalBookBtn");
 
     if (modalTitle) modalTitle.textContent = deal.title;
     if (modalCity) {
@@ -233,6 +235,9 @@
     if (copyBtn) copyBtn.textContent = "Copy Code";
     if (savedStatus) {
       savedStatus.textContent = "Promo code " + deal.promoCode + " saved to your browser.";
+    }
+    if (bookNowBtn) {
+      bookNowBtn.href = "booking.html?suite=" + encodeURIComponent(deal.id);
     }
 
     // Re-render cards so the Claimed badge updates immediately

@@ -71,12 +71,10 @@
               <a class="nav-link zahaa-nav-link" href="reviews.html">Reviews</a>
             </li>
             <li class="nav-item dropdown">
-              <a class="nav-link zahaa-nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+              <a class="nav-link zahaa-nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
               <ul class="dropdown-menu dropdown-menu-end zahaa-dropdown-menu">
                 <li><a class="dropdown-item" href="calculator.html">Calculator</a></li>
                 <li><a class="dropdown-item" href="destinations.html">Destinations</a></li>
-                <li><a class="dropdown-item" href="checkout.html">Checkout</a></li>
-                <li><a class="dropdown-item active" aria-current="page" href="confirmation.html">Confirmation</a></li>
                 <li><a class="dropdown-item" href="wishlist.html">Wishlist</a></li>
                 <li><a class="dropdown-item" href="dashboard.html">Dashboard</a></li>
                 <li><a class="dropdown-item" href="contact.html">Contact</a></li>
@@ -109,15 +107,6 @@
     </section>
 
     <div class="container">
-      <!-- Horizontal Step Indicator -->
-      <nav class="step-indicator" aria-label="Booking progress">
-        <a href="booking.html" class="step-pill">1. Booking</a>
-        <span class="step-arrow" aria-hidden="true">&rarr;</span>
-        <a href="checkout.html" class="step-pill">2. Checkout</a>
-        <span class="step-arrow" aria-hidden="true">&rarr;</span>
-        <span class="step-pill active" aria-current="step">3. Confirmation</span>
-      </nav>
-
       <!-- Centered Confirmation Receipt Card -->
       <section class="zahaa-card confirmation-card mx-auto" aria-labelledby="confirmationHeading">
         <!-- Preview notice if opened without localStorage data -->
@@ -215,10 +204,11 @@
         </div>
 
         <!-- Confirmation Actions -->
-        <div class="confirmation-actions d-flex flex-column flex-sm-row gap-3 justify-content-between">
-          <button type="button" id="printReceiptBtn" class="btn btn-zahaa-primary flex-grow-1">Print Receipt</button>
-          <a href="booking.html" class="btn btn-filter text-center">Book Another Stay</a>
-          <a href="packages.html" class="btn btn-filter text-center">Explore Deals</a>
+        <div class="confirmation-actions d-flex flex-column flex-sm-row flex-wrap gap-2 justify-content-between">
+          <button type="button" id="printReceiptBtn" class="btn btn-zahaa-primary">Print Receipt</button>
+          <a href="dashboard.html" class="btn btn-filter text-center">View in Dashboard</a>
+          <a href="reviews.html" class="btn btn-filter text-center">Write a Review</a>
+          <a href="../index.html" class="btn btn-filter text-center">Back to Home</a>
         </div>
       </section>
     </div>

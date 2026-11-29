@@ -105,6 +105,89 @@ if (profileForm) {
     });
 }
 
+/* ---------- Dashboard Confirmed Bookings ---------- */
+
+const dashboardBookingsList = document.getElementById("dashboardBookingsList");
+
+if (dashboardBookingsList) {
+    const BOOKINGS_LIST_KEY = "zahaaBookingsList";
+
+    function escapeBookingText(value) {
+        const div = document.createElement("div");
+        div.textContent = value == null ? "" : String(value);
+        return div.innerHTML;
+    }
+
+    function getSavedBookings() {
+        try {
+            const raw = localStorage.getItem(BOOKINGS_LIST_KEY);
+            const parsed = raw ? JSON.parse(raw) : [];
+            return Array.isArray(parsed) ? parsed : [];
+        } catch (error) {
+            return [];
+        }
+    }
+
+    function renderDashboardBookings() {
+        const bookings = getSavedBookings();
+
+        if (bookings.length === 0) {
+            dashboardBookingsList.innerHTML =
+                '<p style="color: var(--muted); margin-bottom: 14px;">No confirmed bookings yet. Book a suite to manage your reservations here.</p>' +
+                '<a href="booking.html" class="btn-olive">Book a Stay</a>';
+            return;
+        }
+
+        dashboardBookingsList.innerHTML = bookings
+            .map(function (booking, index) {
+                const ref = booking.bookingReference || "ZH-0000";
+                const suite = booking.suite || (booking.stay && booking.stay.roomType) || "ZAHAA Suite";
+                const city = booking.city || (booking.stay && booking.stay.city) || "";
+                const checkIn = booking.checkIn || (booking.stay && booking.stay.checkIn) || "—";
+                const checkOut = booking.checkOut || (booking.stay && booking.stay.checkOut) || "—";
+                const totalPaid = Number(
+                    booking.totalPaidPKR ??
+                        (booking.payment && booking.payment.finalTotalPKR) ??
+                        0
+                );
+                const formattedTotal = "PKR " + Math.round(totalPaid).toLocaleString("en-PK");
+                const suiteLabel = city ? suite + " (" + city + ")" : suite;
+
+                return (
+                    '<div class="wishlist-card" style="margin-bottom: 14px;">' +
+                        '<div>' +
+                            '<h3>Booking ID: ' + escapeBookingText(ref) + '</h3>' +
+                            '<p><strong>Suite:</strong> ' + escapeBookingText(suiteLabel) + '</p>' +
+                            '<p><strong>Dates:</strong> ' + escapeBookingText(checkIn) + ' &rarr; ' + escapeBookingText(checkOut) + '</p>' +
+                            '<p class="price"><strong>Total Paid:</strong> ' + escapeBookingText(formattedTotal) + '</p>' +
+                        '</div>' +
+                        '<button type="button" class="remove-button cancel-booking-btn" data-booking-index="' + index + '">Cancel</button>' +
+                    '</div>'
+                );
+            })
+            .join("");
+    }
+
+    dashboardBookingsList.addEventListener("click", function (event) {
+        const cancelBtn = event.target.closest(".cancel-booking-btn");
+        if (!cancelBtn) return;
+
+        const index = Number(cancelBtn.getAttribute("data-booking-index"));
+        const bookings = getSavedBookings();
+        if (!Number.isInteger(index) || index < 0 || index >= bookings.length) return;
+
+        bookings.splice(index, 1);
+        try {
+            localStorage.setItem(BOOKINGS_LIST_KEY, JSON.stringify(bookings));
+        } catch (error) {
+            // Ignore storage errors
+        }
+        renderDashboardBookings();
+    });
+
+    renderDashboardBookings();
+}
+
 /* ---------- Wishlist Removal ---------- */
 
 document.querySelectorAll(".remove-button").forEach(function (button) {

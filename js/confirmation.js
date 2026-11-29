@@ -10,6 +10,7 @@
   "use strict";
 
   const CONFIRMED_STORAGE_KEY = "zahaaConfirmedBooking";
+  const BOOKINGS_LIST_KEY = "zahaaBookingsList";
 
   function formatPKR(amount) {
     return "PKR " + Math.round(Number(amount || 0)).toLocaleString("en-PK");
@@ -160,8 +161,56 @@
     document.getElementById("confTotalPaid").textContent = formatPKR(finalTotal);
   }
 
+  function syncBookingToDashboardList(data) {
+    if (!data || data.isPreview || data.savedToList || !data.bookingReference) {
+      return;
+    }
+
+    try {
+      const existingRaw = localStorage.getItem(BOOKINGS_LIST_KEY);
+      const parsedList = existingRaw ? JSON.parse(existingRaw) : [];
+      const bookingsList = Array.isArray(parsedList) ? parsedList : [];
+      const alreadySaved = bookingsList.some(function (item) {
+        return item && item.bookingReference === data.bookingReference;
+      });
+
+      if (!alreadySaved) {
+        const stay = data.stay || {};
+        const guest = data.guest || {};
+        const payment = data.payment || {};
+        const roomRent = Number(payment.roomRentPKR ?? stay.roomRentTotal ?? 0);
+        const addons = Number(payment.addonsPKR ?? stay.addonsTotal ?? 0);
+        const subtotal = Number(payment.subtotalPKR ?? roomRent + addons);
+        const tax = Number(payment.taxPKR ?? Math.round(subtotal * 0.1));
+        const discount = Number(payment.discountPKR ?? 0);
+        const finalTotal = Number(payment.finalTotalPKR ?? subtotal + tax - discount);
+
+        bookingsList.unshift({
+          bookingReference: data.bookingReference,
+          suite: stay.roomType || "ZAHAA Suite",
+          city: stay.city || "Pakistan",
+          checkIn: stay.checkIn || "",
+          checkOut: stay.checkOut || "",
+          nights: Number(stay.nights) || 0,
+          guests: Number(stay.guests) || 1,
+          totalPaidPKR: finalTotal,
+          paymentStatus: data.paymentStatus || "Paid",
+          confirmedAt: data.confirmedAt || new Date().toISOString(),
+          guestName: guest.name || ""
+        });
+        localStorage.setItem(BOOKINGS_LIST_KEY, JSON.stringify(bookingsList));
+      }
+
+      data.savedToList = true;
+      localStorage.setItem(CONFIRMED_STORAGE_KEY, JSON.stringify(data));
+    } catch (error) {
+      // Ignore storage errors if blocked
+    }
+  }
+
   function initConfirmationPage() {
     const confirmedData = loadConfirmedBooking();
+    syncBookingToDashboardList(confirmedData);
     renderConfirmation(confirmedData);
 
     const printBtn = document.getElementById("printReceiptBtn");

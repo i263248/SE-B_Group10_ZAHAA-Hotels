@@ -23,8 +23,6 @@
                     <ul class="nav-dropdown-menu">
                         <li><a href="calculator.html">Calculator</a></li>
                         <li><a href="destinations.html">Destinations</a></li>
-                        <li><a href="checkout.html">Checkout</a></li>
-                        <li><a href="confirmation.html">Confirmation</a></li>
                         <li><a href="wishlist.html" class="active">Wishlist</a></li>
                         <li><a href="dashboard.html">Dashboard</a></li>
                         <li><a href="contact.html">Contact</a></li>
@@ -53,7 +51,10 @@
                 <p class="price">$150/night</p>
             </div>
 
-            <button class="remove-button">Remove from Wishlist</button>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <a href="booking.html?suite=islamabad-margalla-weekend" class="btn" onclick="localStorage.setItem('zahaaSelectedSuite','islamabad-margalla-weekend')">Book Now</a>
+                <button class="remove-button">Remove from Wishlist</button>
+            </div>
         </div>
 
         <!-- City Hotel – price added -->
@@ -70,7 +71,10 @@
                 <p class="price">$120/night</p>
             </div>
 
-            <button class="remove-button">Remove from Wishlist</button>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <a href="booking.html?suite=lahore-heritage-weekend" class="btn" onclick="localStorage.setItem('zahaaSelectedSuite','lahore-heritage-weekend')">Book Now</a>
+                <button class="remove-button">Remove from Wishlist</button>
+            </div>
         </div>
 
         <!-- *** NEW *** Third hotel: ZAHAA Santorini Escape -->
@@ -87,7 +91,10 @@
                 <p class="price">$720/night</p>
             </div>
 
-            <button class="remove-button">Remove from Wishlist</button>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <a href="booking.html?suite=hunza-karimabad-honeymoon" class="btn" onclick="localStorage.setItem('zahaaSelectedSuite','hunza-karimabad-honeymoon')">Book Now</a>
+                <button class="remove-button">Remove from Wishlist</button>
+            </div>
         </div>
 
     </main>

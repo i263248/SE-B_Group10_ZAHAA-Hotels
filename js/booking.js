@@ -53,6 +53,8 @@
   const AIRPORT_PICKUP_ONE_WAY = 4000;
   const TAX_RATE = 0.1; // 10% tax
   const BOOKING_STORAGE_KEY = "zahaaBooking";
+  const SELECTED_SUITE_KEY = "zahaaSelectedSuite";
+  const BOOKING_DRAFT_KEY = "zahaaBookingDraft";
 
   function formatPKR(amount) {
     return "PKR " + Math.round(Number(amount)).toLocaleString("en-PK");
@@ -92,12 +94,52 @@
     return new Date(now.getFullYear(), now.getMonth(), now.getDate());
   }
 
-  function getTodayYMD() {
-    const today = getTodayLocal();
-    const y = today.getFullYear();
-    const m = String(today.getMonth() + 1).padStart(2, "0");
-    const d = String(today.getDate()).padStart(2, "0");
+  function formatDateYMD(dateObj) {
+    const y = dateObj.getFullYear();
+    const m = String(dateObj.getMonth() + 1).padStart(2, "0");
+    const d = String(dateObj.getDate()).padStart(2, "0");
     return y + "-" + m + "-" + d;
+  }
+
+  function getTodayYMD() {
+    return formatDateYMD(getTodayLocal());
+  }
+
+  function getNextDayYMD(dateObj) {
+    const next = new Date(dateObj.getFullYear(), dateObj.getMonth(), dateObj.getDate() + 1);
+    return formatDateYMD(next);
+  }
+
+  /**
+   * Resolve a suite ID, suite name, or city name to a valid SUITES entry ID.
+   */
+  function resolveSuiteId(rawValue) {
+    if (!rawValue || typeof rawValue !== "string") return null;
+    const normalized = rawValue.trim().toLowerCase();
+    if (!normalized) return null;
+
+    const byId = SUITES.find(function (s) {
+      return s.id.toLowerCase() === normalized;
+    });
+    if (byId) return byId.id;
+
+    const byName = SUITES.find(function (s) {
+      return s.name.toLowerCase() === normalized;
+    });
+    if (byName) return byName.id;
+
+    const byCity = SUITES.find(function (s) {
+      return s.city.toLowerCase() === normalized;
+    });
+    if (byCity) return byCity.id;
+
+    const byPartial = SUITES.find(function (s) {
+      return (
+        s.name.toLowerCase().indexOf(normalized) !== -1 ||
+        normalized.indexOf(s.city.toLowerCase()) !== -1
+      );
+    });
+    return byPartial ? byPartial.id : null;
   }
 
   /**
@@ -121,11 +163,30 @@
     });
 
     const params = new URLSearchParams(window.location.search);
-    const requestedSuite = params.get("suite");
-    if (requestedSuite && SUITES.some(function (s) { return s.id === requestedSuite; })) {
-      selectEl.value = requestedSuite;
-    } else if (previousValue && SUITES.some(function (s) { return s.id === previousValue; })) {
-      selectEl.value = previousValue;
+    let storedSuite = null;
+    let lastDest = null;
+    try {
+      storedSuite = localStorage.getItem(SELECTED_SUITE_KEY);
+      lastDest = localStorage.getItem("zahaa_last_dest");
+    } catch (error) {
+      // Ignore storage access errors
+    }
+
+    const candidates = [
+      params.get("suite"),
+      params.get("package"),
+      storedSuite,
+      params.get("city"),
+      lastDest,
+      previousValue
+    ];
+
+    for (let i = 0; i < candidates.length; i += 1) {
+      const matchedId = resolveSuiteId(candidates[i]);
+      if (matchedId) {
+        selectEl.value = matchedId;
+        break;
+      }
     }
   }
 
@@ -148,6 +209,27 @@
     if (rateEl) rateEl.textContent = formatPKR(suite.pricePerNight) + " / night";
   }
 
+  function updateCheckOutMinDate() {
+    const checkInInput = document.getElementById("checkInDate");
+    const checkOutInput = document.getElementById("checkOutDate");
+    if (!checkInInput || !checkOutInput) return;
+
+    const today = getTodayLocal();
+    const checkInDate = parseLocalDate(checkInInput.value);
+    const baseDate = checkInDate && checkInDate >= today ? checkInDate : today;
+    const minCheckOutStr = getNextDayYMD(baseDate);
+
+    checkOutInput.min = minCheckOutStr;
+
+    if (checkOutInput.value) {
+      const checkOutDate = parseLocalDate(checkOutInput.value);
+      const minCheckOutDate = parseLocalDate(minCheckOutStr);
+      if (!checkOutDate || (minCheckOutDate && checkOutDate < minCheckOutDate)) {
+        checkOutInput.value = minCheckOutStr;
+      }
+    }
+  }
+
   function setMinDates() {
     const checkInInput = document.getElementById("checkInDate");
     const checkOutInput = document.getElementById("checkOutDate");
@@ -155,7 +237,52 @@
 
     const todayStr = getTodayYMD();
     checkInInput.min = todayStr;
-    checkOutInput.min = todayStr;
+    updateCheckOutMinDate();
+  }
+
+  function prefillDraftFromQueryOrStorage() {
+    const checkInInput = document.getElementById("checkInDate");
+    const checkOutInput = document.getElementById("checkOutDate");
+    const guestsSelect = document.getElementById("guestsSelect");
+    if (!checkInInput || !checkOutInput) return;
+
+    const params = new URLSearchParams(window.location.search);
+    let draft = null;
+    try {
+      const rawDraft = localStorage.getItem(BOOKING_DRAFT_KEY);
+      if (rawDraft) draft = JSON.parse(rawDraft);
+      if (!draft) {
+        const rawSearch = localStorage.getItem("zahaa_last_search");
+        if (rawSearch) draft = JSON.parse(rawSearch);
+      }
+    } catch (error) {
+      draft = null;
+    }
+
+    const today = getTodayLocal();
+    const candidateCheckIn = params.get("checkin") || (draft && draft.checkIn) || (draft && draft.checkin) || "";
+    const candidateCheckOut = params.get("checkout") || (draft && draft.checkOut) || (draft && draft.checkout) || "";
+    const candidateGuests = params.get("guests") || (draft && draft.guests) || "";
+
+    const parsedIn = parseLocalDate(candidateCheckIn);
+    if (parsedIn && parsedIn >= today) {
+      checkInInput.value = formatDateYMD(parsedIn);
+    }
+
+    updateCheckOutMinDate();
+
+    const parsedOut = parseLocalDate(candidateCheckOut);
+    const minOut = parseLocalDate(checkOutInput.min);
+    if (parsedOut && minOut && parsedOut >= minOut) {
+      checkOutInput.value = formatDateYMD(parsedOut);
+    }
+
+    if (guestsSelect && candidateGuests) {
+      const guestsNum = Number(candidateGuests);
+      if (Number.isInteger(guestsNum) && guestsNum >= 1 && guestsNum <= 6) {
+        guestsSelect.value = String(guestsNum);
+      }
+    }
   }
 
   function calculateNights(checkInValue, checkOutValue) {
@@ -351,6 +478,8 @@
     const checkInError = document.getElementById("checkInError");
     const checkOutError = document.getElementById("checkOutError");
 
+    updateCheckOutMinDate();
+
     if (parseLocalDate(checkInInput.value)) {
       clearFieldError(checkInInput, checkInError);
     }
@@ -412,6 +541,7 @@
 
     populateSuiteDropdown();
     setMinDates();
+    prefillDraftFromQueryOrStorage();
 
     const suiteSelect = document.getElementById("roomTypeSelect");
     const checkInInput = document.getElementById("checkInDate");
@@ -426,7 +556,14 @@
 
     // Listen to both "input" and "change" events for immediate live updates
     ["input", "change"].forEach(function (evtName) {
-      suiteSelect.addEventListener(evtName, updateStaySummary);
+      suiteSelect.addEventListener(evtName, function () {
+        try {
+          localStorage.setItem(SELECTED_SUITE_KEY, suiteSelect.value);
+        } catch (error) {
+          // Ignore storage access errors
+        }
+        updateStaySummary();
+      });
       checkInInput.addEventListener(evtName, handleDateUpdate);
       checkOutInput.addEventListener(evtName, handleDateUpdate);
       guestsSelect.addEventListener(evtName, updateStaySummary);

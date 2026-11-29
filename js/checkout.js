@@ -12,6 +12,7 @@
 
   const BOOKING_STORAGE_KEY = "zahaaBooking";
   const CONFIRMED_STORAGE_KEY = "zahaaConfirmedBooking";
+  const BOOKINGS_LIST_KEY = "zahaaBookingsList";
   const TAX_RATE = 0.1; // 10% tax
 
   // All 6 promo codes from js/packages.js mapped to discount rates
@@ -398,6 +399,7 @@
       bookingReference: bookingReference,
       paymentStatus: "Paid",
       confirmedAt: new Date().toISOString(),
+      savedToList: true,
       guest: {
         name: document.getElementById("guestName").value.trim(),
         email: document.getElementById("guestEmail").value.trim(),
@@ -420,6 +422,33 @@
     };
 
     localStorage.setItem(CONFIRMED_STORAGE_KEY, JSON.stringify(confirmedBooking));
+
+    try {
+      const existingRaw = localStorage.getItem(BOOKINGS_LIST_KEY);
+      const parsedList = existingRaw ? JSON.parse(existingRaw) : [];
+      const bookingsList = Array.isArray(parsedList) ? parsedList : [];
+      const alreadySaved = bookingsList.some(function (item) {
+        return item && item.bookingReference === bookingReference;
+      });
+      if (!alreadySaved) {
+        bookingsList.unshift({
+          bookingReference: bookingReference,
+          suite: currentBooking.roomType || "ZAHAA Suite",
+          city: currentBooking.city || "Pakistan",
+          checkIn: currentBooking.checkIn || "",
+          checkOut: currentBooking.checkOut || "",
+          nights: Number(currentBooking.nights) || 0,
+          guests: Number(currentBooking.guests) || 1,
+          totalPaidPKR: amounts.finalTotal,
+          paymentStatus: "Paid",
+          confirmedAt: confirmedBooking.confirmedAt,
+          guestName: confirmedBooking.guest.name
+        });
+        localStorage.setItem(BOOKINGS_LIST_KEY, JSON.stringify(bookingsList));
+      }
+    } catch (error) {
+      // Ignore storage write errors
+    }
 
     const banner = document.getElementById("paymentSuccessBanner");
     banner.textContent =

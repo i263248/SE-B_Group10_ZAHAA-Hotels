@@ -21,6 +21,14 @@
     Skardu: 24000
   };
 
+  const DESTINATION_SUITE_MAP = {
+    Islamabad: "islamabad-margalla-weekend",
+    Lahore: "lahore-heritage-weekend",
+    Murree: "murree-pine-family",
+    Hunza: "hunza-karimabad-honeymoon",
+    Skardu: "hunza-karimabad-honeymoon"
+  };
+
   const ROOM_TIERS = {
     standard: { label: "Standard", surchargePerNight: 0 },
     deluxe: { label: "Deluxe", surchargePerNight: 5000 },
@@ -496,6 +504,36 @@
     }
 
     if (finalTotalEl) finalTotalEl.textContent = formatPKR(finalTotal);
+
+    const bookNowBtn = document.getElementById("calculatorBookNowBtn");
+    if (bookNowBtn) {
+      const mappedSuite = DESTINATION_SUITE_MAP[stay.destination] || "islamabad-margalla-weekend";
+      const checkInStr = toInputDateString(stay.checkInDate);
+      const checkOutStr = toInputDateString(stay.checkOutDate);
+      const params = new URLSearchParams({
+        suite: mappedSuite,
+        checkin: checkInStr,
+        checkout: checkOutStr,
+        guests: String(stay.guests)
+      });
+      bookNowBtn.href = "booking.html?" + params.toString();
+      bookNowBtn.onclick = function () {
+        try {
+          localStorage.setItem("zahaaSelectedSuite", mappedSuite);
+          localStorage.setItem(
+            "zahaaBookingDraft",
+            JSON.stringify({
+              suite: mappedSuite,
+              checkIn: checkInStr,
+              checkOut: checkOutStr,
+              guests: stay.guests
+            })
+          );
+        } catch (error) {
+          // Ignore storage access errors
+        }
+      };
+    }
 
     if (breakdownCard) {
       breakdownCard.classList.remove("d-none");

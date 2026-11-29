@@ -171,10 +171,35 @@ function filterDests(btn, filter) {
   renderDestGrid(filter);
 }
 
+const CITY_SUITE_MAP = {
+  islamabad: 'islamabad-margalla-weekend',
+  lahore: 'lahore-heritage-weekend',
+  murree: 'murree-pine-family',
+  hunza: 'hunza-karimabad-honeymoon',
+  swat: 'swat-malam-family',
+  naran: 'naran-kunhar-honeymoon'
+};
+
 /* ---- NAVIGATE ---- */
 function goToDestination(cityId) {
   localStorage.setItem('zahaa_last_dest', cityId);
-  showToast(`📍 Saved ${cityId.charAt(0).toUpperCase() + cityId.slice(1)} to your recent destinations!`);
+  const suiteId = CITY_SUITE_MAP[cityId];
+  const query = new URLSearchParams();
+
+  if (suiteId) {
+    localStorage.setItem('zahaaSelectedSuite', suiteId);
+    query.set('suite', suiteId);
+  } else {
+    query.set('city', cityId);
+  }
+
+  const currentParams = new URLSearchParams(window.location.search);
+  const checkin = currentParams.get('checkin');
+  const checkout = currentParams.get('checkout');
+  if (checkin) query.set('checkin', checkin);
+  if (checkout) query.set('checkout', checkout);
+
+  window.location.href = `booking.html?${query.toString()}`;
 }
 
 /* ---- TOAST ---- */
