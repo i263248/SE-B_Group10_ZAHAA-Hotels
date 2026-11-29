@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZAHAA Hotels | My Dashboard</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">ZAHAA Hotels</h1>
+
+            <div class="nav-links">
+                <a href="auth.html">Login</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="wishlist.html">Wishlist</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h2>My Dashboard</h2>
+            <p>Welcome to your personal hotel account.</p>
+        </section>
+
+        <!-- Profile Information -->
+        <section class="profile-card">
+            <h2>My Profile</h2>
+
+            <div class="profile-info">
+                <div class="profile-avatar"><span>U</span></div>
+                <div>
+                    <h3 id="profileName">Guest User</h3>
+                    <p id="profileEmail">guest@example.com</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <h3>Personal Information</h3>
+
+            <form id="profileForm">
+                <label for="userName">Full Name</label>
+                <input type="text" id="userName" placeholder="Enter your full name">
+
+                <label for="userEmail">Email Address</label>
+                <input type="email" id="userEmail" placeholder="Enter your email">
+
+                <label for="userPhone">Phone Number</label>
+                <input type="tel" id="userPhone" placeholder="Enter your phone number">
+
+                <label for="userAddress">Address</label>
+                <textarea id="userAddress" placeholder="Enter your address"></textarea>
+
+                <button type="submit">Save Profile</button>
+            </form>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="dashboard-links">
+            <h2>My Account</h2>
+
+            <div class="dashboard-card">
+                <h3>My Wishlist</h3>
+                <p>View the hotels you have saved.</p>
+                <a href="wishlist.html">View Wishlist</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Account Access</h3>
+                <p>Manage your account and login details.</p>
+                <a href="auth.html">Login / Register</a>
+            </div>
+        </section>
+
+        <!-- ==== NEW – Featured Hotels ==== -->
+        <section class="hotel-section">
+            <h2>Featured Hotels</h2>
+            <div class="hotel-grid">
+
+                <!-- Hotel Card 1 -->
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6aa8506099945?w=500"
+                         alt="Luxury Hotel"
+                         class="hotel-image" />
+                    <div class="hotel-info">
+                        <h3>Luxury Hotel</h3>
+                        <p class="location">Location: Kyoto, Japan</p>
+                        <p class="price">$150/night</p>
+                        <p class="rating">Rating: ★★★★☆ (4/5)</p>
+                        <ul class="facility-list">
+                            <li>Free Wi‑Fi</li>
+                            <li>Swimming Pool</li>
+                            <li>Restaurant</li>
+                            <li>Parking</li>
+                            <li>Air Conditioning</li>
+                        </ul>
+                        <button class="view-details btn">View Details</button>
+                        <div class="details hidden">
+                            <p>Luxury Hotel offers spacious rooms with garden views, a spa, and concierge services.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel Card 2 -->
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500"
+                         alt="City Hotel"
+                         class="hotel-image" />
+                    <div class="hotel-info">
+                        <h3>City Hotel</h3>
+                        <p class="location">Location: Barcelona, Spain</p>
+                        <p class="price">$120/night</p>
+                        <p class="rating">Rating: ★★★★☆ (4/5)</p>
+                        <ul class="facility-list">
+                            <li>Free Wi‑Fi</li>
+                            <li>Swimming Pool</li>
+                            <li>Restaurant</li>
+                            <li>Parking</li>
+                            <li>Air Conditioning</li>
+                        </ul>
+                        <button class="view-details btn">View Details</button>
+                        <div class="details hidden">
+                            <p>City Hotel is centrally located, close to major attractions, with a modern business center.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel Card 3 -->
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500"
+                         alt="ZAHAA Santorini Escape"
+                         class="hotel-image" />
+                    <div class="hotel-info">
+                        <h3>ZAHAA Santorini Escape</h3>
+                        <p class="location">Location: Santorini, Greece</p>
+                        <p class="price">$720/night</p>
+                        <p class="rating">Rating: ★★★★★ (5/5)</p>
+                        <ul class="facility-list">
+                            <li>Free Wi‑Fi</li>
+                            <li>Swimming Pool</li>
+                            <li>Restaurant</li>
+                            <li>Parking</li>
+                            <li>Air Conditioning</li>
+                        </ul>
+                        <button class="view-details btn">View Details</button>
+                        <div class="details hidden">
+                            <p>Enjoy breathtaking sunsets over the caldera, private balconies, and authentic Greek cuisine.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- ==== END of Featured Hotels ==== -->
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ZAHAA Hotels. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
