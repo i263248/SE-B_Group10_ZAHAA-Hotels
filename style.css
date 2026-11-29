@@ -1,4 +1,3 @@
-
 /* ========================================
    ZAHAA HOTELS - MAIN STYLESHEET
    Colour Theme: Muted Olive & Green
@@ -62,6 +61,21 @@ button {
 nav {
     background-color: var(--dark-green);
     color: var(--white);
+}
+
+/* ---- Logo block (used by auth.html, dashboard.html, wishlist.html) ---- */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;               /* space between logo image and site name */
+}
+.site-logo {
+    width: 48px;            /* adjust if you need a different size */
+    height: auto;
+}
+.logo-text {
+    font-size: 22px;
+    margin: 0;
 }
 
 .navbar {
