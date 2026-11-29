@@ -350,8 +350,52 @@
   }
 
   /* ------------------------------------------------------------------------
-     Mobile Navigation Menu
+     Mobile Navigation Menu & More Dropdown
      ------------------------------------------------------------------------ */
+  function closeAllDropdowns() {
+    document.querySelectorAll(".zahaa-dropdown.open").forEach(function (dropdown) {
+      dropdown.classList.remove("open");
+      const toggle = dropdown.querySelector(".zahaa-dropdown-toggle");
+      if (toggle) toggle.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  function initDropdownMenus() {
+    const dropdowns = document.querySelectorAll(".zahaa-dropdown");
+    if (!dropdowns.length) return;
+
+    dropdowns.forEach(function (dropdown) {
+      const toggle = dropdown.querySelector(".zahaa-dropdown-toggle");
+      if (!toggle) return;
+
+      toggle.addEventListener("click", function (event) {
+        event.stopPropagation();
+        const willOpen = !dropdown.classList.contains("open");
+        closeAllDropdowns();
+        if (willOpen) {
+          dropdown.classList.add("open");
+          toggle.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+
+    document.addEventListener("click", function (event) {
+      dropdowns.forEach(function (dropdown) {
+        if (!dropdown.contains(event.target)) {
+          dropdown.classList.remove("open");
+          const toggle = dropdown.querySelector(".zahaa-dropdown-toggle");
+          if (toggle) toggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        closeAllDropdowns();
+      }
+    });
+  }
+
   function initMobileMenu() {
     const toggleBtn = document.getElementById("menuToggle");
     const navMenu = document.getElementById("mainNav");
@@ -360,12 +404,16 @@
     toggleBtn.addEventListener("click", function () {
       const isOpen = navMenu.classList.toggle("open");
       toggleBtn.setAttribute("aria-expanded", String(isOpen));
+      if (!isOpen) {
+        closeAllDropdowns();
+      }
     });
 
     navMenu.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
         navMenu.classList.remove("open");
         toggleBtn.setAttribute("aria-expanded", "false");
+        closeAllDropdowns();
       });
     });
   }
@@ -912,6 +960,7 @@
   document.addEventListener("DOMContentLoaded", function () {
     updateCompareBadges();
     initMobileMenu();
+    initDropdownMenus();
     initHotelsPage();
     initHotelDetailsPage();
     initComparePage();

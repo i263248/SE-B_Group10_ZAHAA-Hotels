@@ -205,7 +205,6 @@ textarea {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-.zahaa-nav-link {
   color: var(--zahaa-text) !important;
   font-weight: 500;
   font-size: 0.95rem;
@@ -304,12 +303,6 @@ textarea {
 
 .btn:hover {
   transform: translateY(-1px);
-}
-
-  border: 1px solid var(--zahaa-border);
-  padding: 0.4rem 0.6rem;
-  border-radius: var(--zahaa-radius-sm);
-  color: var(--zahaa-text);
 }
 
 .navbar-toggler.zahaa-toggler:focus {
@@ -996,7 +989,7 @@ textarea {
   border-color: var(--zahaa-border);
 }
 
-.hotel-card-media {
+.hotel-card-media,
 .deal-card-img-wrap {
   position: relative;
   aspect-ratio: 16 / 10;
@@ -1004,7 +997,7 @@ textarea {
   background-color: var(--zahaa-border-soft);
 }
 
-.hotel-card-media img {
+.hotel-card-media img,
 .deal-card-img-wrap img {
   width: 100%;
   height: 100%;
@@ -1012,15 +1005,12 @@ textarea {
   transition: transform 0.35s ease;
 }
 
-.hotel-card:hover .hotel-card-media img {
-  transform: scale(1.04);
-}
-
-.hotel-city-badge {
+.hotel-card:hover .hotel-card-media img,
 .deal-card:hover .deal-card-img-wrap img {
   transform: scale(1.04);
 }
 
+.hotel-city-badge,
 .deal-discount-pill {
   position: absolute;
   top: 0.85rem;
@@ -1752,14 +1742,7 @@ textarea {
 
 /* ==========================================================================
    Shared Footer (Matches Video & Team Footer Screenshot)
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  padding: 0.35rem 0.75rem;
-  border-radius: 999px;
-  box-shadow: 0 4px 12px rgba(44, 48, 34, 0.25);
-}
+   ========================================================================== */
 
 .deal-claimed-pill {
   position: absolute;
@@ -2244,6 +2227,8 @@ textarea {
   .countdown-value {
     font-size: 1.1rem;
   }
+}
+
 /* ============================================================
    ZAHAA HOTELS — Global Stylesheet
    Theme: Cream & Olive
