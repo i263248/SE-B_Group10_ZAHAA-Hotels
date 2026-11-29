@@ -1,3 +1,4 @@
+
 /* ========================================
    ZAHAA HOTELS - MAIN STYLESHEET
    Colour Theme: Muted Olive & Green
@@ -15,6 +16,10 @@
     --muted: #777D70;
     --border: #DDE0D4;
     --danger: #B94A48;
+
+    /* Additional theme variables used by the newer homepage */
+    --olive-light: #A3AD8B;
+    --olive-pale: #F4F2E9;
 }
 
 /* ---------- Global Reset ---------- */
@@ -30,7 +35,7 @@ html {
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
     background-color: var(--cream);
     color: var(--text);
     line-height: 1.6;
@@ -42,7 +47,9 @@ a {
 }
 
 button,
-input {
+input,
+textarea,
+select {
     font: inherit;
 }
 
@@ -55,28 +62,66 @@ button {
 nav {
     background-color: var(--dark-green);
     color: var(--white);
-    padding: 18px 7%;
+}
+
+.navbar {
+    padding: 18px 0;
+}
+
+.navbar-brand {
     display: flex;
-    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-logo-icon {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-name {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--white);
+}
+
+.brand-tagline {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--sage);
+}
+
+.nav-links {
+    display: flex;
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
 }
 
-nav h1,
-nav .logo {
-    font-size: 25px;
-    font-weight: bold;
-    letter-spacing: 1px;
-}
-
 nav a {
     color: var(--white);
-    margin-left: 22px;
     transition: color 0.3s ease;
 }
 
 nav a:hover {
+    color: var(--sage);
+}
+
+.navbar .nav-link {
+    color: var(--white);
+    padding: 8px 14px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
     color: var(--sage);
 }
 
@@ -95,6 +140,37 @@ button,
 button:hover,
 .btn:hover {
     background-color: var(--dark-green);
+    color: var(--white);
+}
+
+.btn-olive {
+    display: inline-block;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-olive:hover {
+    background-color: var(--dark-green);
+    color: var(--white);
+}
+
+.btn-outline-cream {
+    display: inline-block;
+    color: var(--cream);
+    border: 1px solid var(--cream);
+    padding: 11px 24px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-cream:hover {
+    background-color: var(--cream);
+    color: var(--dark-green);
 }
 
 /* ---------- Headings ---------- */
@@ -281,6 +357,71 @@ footer p {
     margin: 0;
 }
 
+.site-footer {
+    background-color: var(--dark-green);
+    color: var(--cream);
+    padding: 50px 0 20px;
+}
+
+.site-footer .brand-name {
+    color: var(--olive-pale);
+}
+
+.footer-desc {
+    color: var(--sage);
+    font-size: 0.9rem;
+}
+
+.footer-heading {
+    color: var(--olive-pale);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+    color: var(--cream);
+    font-size: 0.9rem;
+}
+
+.footer-links a {
+    color: var(--cream);
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--sage);
+}
+
+.footer-social {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social a {
+    color: var(--cream);
+    font-size: 1.2rem;
+}
+
+.footer-social a:hover {
+    color: var(--sage);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(244, 242, 233, 0.2);
+    margin-top: 30px;
+    padding-top: 20px;
+    text-align: center;
+    color: var(--sage);
+    font-size: 0.85rem;
+}
+
 /* ---------- Responsive Design ---------- */
 
 @media (max-width: 768px) {
@@ -409,20 +550,18 @@ footer p {
     }
 }
 
-/* ---------- Hotel Card Styles (new) ---------- */
+/* ---------- Hotel Card Styles ---------- */
 
 .hotel-section {
     margin-top: 40px;
 }
 
-/* Grid layout – three cards per row on desktop, two on tablet, one on mobile */
 .hotel-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 20px;
 }
 
-/* Individual card */
 .hotel-card {
     background-color: var(--white);
     border-radius: 10px;
@@ -432,14 +571,12 @@ footer p {
     flex-direction: column;
 }
 
-/* Image – keep the fixed size you already had */
 .hotel-image {
     width: 100%;
     height: 180px;
     object-fit: cover;
 }
 
-/* Textual info */
 .hotel-info {
     padding: 15px 18px;
     flex: 1;
@@ -453,7 +590,6 @@ footer p {
     color: var(--dark-green);
 }
 
-/* Small meta lines */
 .hotel-info .location,
 .hotel-info .price,
 .hotel-info .rating {
@@ -461,7 +597,6 @@ footer p {
     margin-bottom: 4px;
 }
 
-/* Facility list */
 .facility-list {
     list-style: none;
     margin: 8px 0 12px;
@@ -479,26 +614,280 @@ footer p {
     color: var(--primary);
 }
 
-/* View‑details button – reuse existing .btn styling */
 .view-details {
     align-self: flex-start;
     margin-top: auto;
 }
 
-/* Hidden details block */
 .details {
     margin-top: 10px;
     font-size: 0.9rem;
     line-height: 1.4;
 }
 
-/* Utility class to hide elements */
 .hidden {
     display: none !important;
 }
 
-/* Responsive tweak – make the cards a bit taller on short viewports */
+/* ---------- New Homepage: Hero Carousel ---------- */
+
+.hero-carousel {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-slide {
+    min-height: 560px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: var(--cream);
+}
+
+.hero-slide::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(25, 39, 27, 0.85),
+        rgba(25, 39, 27, 0.35)
+    );
+}
+
+.hero-slide .container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-slide .hero-content {
+    max-width: 700px;
+    margin: 0;
+    padding: 80px 0;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(244, 242, 233, 0.15);
+    color: var(--cream);
+    padding: 8px 15px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+}
+
+.hero-title {
+    color: var(--cream);
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-title span {
+    color: var(--sage);
+}
+
+.hero-subtitle {
+    color: var(--cream);
+    font-size: 1.05rem;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+/* ---------- Search Section ---------- */
+
+.search-section {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(53, 75, 56, 0.12);
+}
+
+.search-section h5 {
+    color: var(--dark-green);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.search-row {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr auto;
+    gap: 12px;
+    align-items: center;
+}
+
+.search-row input,
+.search-row select {
+    margin: 0;
+    min-width: 0;
+}
+
+.search-btn {
+    white-space: nowrap;
+    border-radius: 8px;
+}
+
+/* ---------- Night Calculator ---------- */
+
+.calculator-card {
+    background: var(--white);
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(53, 75, 56, 0.10);
+}
+
+.calc-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.calc-icon {
+    font-size: 2rem;
+    background: var(--cream);
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.calc-info h6 {
+    color: var(--dark-green);
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+.calc-info p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.calc-fields {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.calc-fields input {
+    width: auto;
+    flex: 1 1 150px;
+    margin: 0;
+}
+
+#calc-result {
+    margin-top: 15px;
+    color: var(--dark-green);
+    font-weight: 600;
+}
+
+/* ---------- Destinations Section ---------- */
+
+.destinations-section {
+    padding: 90px 0 70px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--dark-green);
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 35px;
+}
+
+/* ---------- Perks Section ---------- */
+
+.perks-section {
+    background: #E8EBDD;
+    padding: 70px 0;
+}
+
+.perk-item {
+    background: var(--white);
+    padding: 25px 18px;
+    border-radius: 12px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(53, 75, 56, 0.05);
+}
+
+.perk-icon {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.perk-title {
+    color: var(--dark-green);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.perk-desc {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+/* ---------- Toast Container ---------- */
+
+#toast-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+/* ---------- Responsive Homepage ---------- */
+
+@media (max-width: 768px) {
+    .hero-slide {
+        min-height: 480px;
+    }
+
+    .hero-slide .hero-content {
+        padding: 60px 0;
+    }
+
+    .search-row {
+        grid-template-columns: 1fr;
+    }
+
+    .calc-fields {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .calc-fields input {
+        width: 100% !important;
+    }
+
+    .destinations-section {
+        padding: 70px 0 50px;
+    }
+}
+
 @media (max-width: 480px) {
+    .hero-slide {
+        min-height: 420px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .search-section,
+    .calculator-card {
+        padding: 18px;
+    }
+
     .hotel-image {
         height: 150px;
     }

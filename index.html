@@ -2,83 +2,262 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZAHAA Hotels | Welcome</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZAHAA Hotels — Book. Manage. Travel Better.</title>
+  <meta name="description" content="ZAHAA Hotels — Luxury hotel bookings across Pakistan's most beautiful cities." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-
 <body>
 
-    <header>
-        <nav class="navbar">
-            <h2>ZAHAA Hotels</h2>
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.jpg" alt="ZAHAA Hotels Logo" class="brand-logo-icon" />
+        <span class="brand-text ms-2">
+          <span class="brand-name">ZAHAA</span>
+          <span class="brand-tagline">Hotels</span>
+        </span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/destinations.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/contact.html">Contact</a></li>
+          <li class="nav-item ms-2">
+            <a class="btn-olive px-3 py-2" href="pages/auth.html" style="border-radius:50px;font-size:0.88rem;">
+              <i class="bi bi-person-circle"></i> Sign In
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="pages/dashboard.html">Dashboard</a>
-                <a href="pages/wishlist.html">Wishlist</a>
-                <a href="pages/auth.html">Login / Register</a>
-            </div>
-        </nav>
-    </header>
+  <!-- ===== HERO CAROUSEL ===== -->
+  <section id="heroCarousel" class="carousel slide hero-carousel"
+           data-bs-ride="carousel" data-bs-interval="5000" aria-label="Featured destinations">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0"
+              class="active" aria-current="true" aria-label="Slide 1 – Islamabad"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2 – Lahore"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3 – Murree"></button>
+    </div>
+    <div class="carousel-inner">
 
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <h1>Welcome to ZAHAA Hotels</h1>
+      <!-- Slide 1 — Faisal Mosque, Islamabad -->
+      <div class="carousel-item active hero-slide"
+           style="background-image:url('images/islamabad.jpg')">
+        <div class="container">
+          <div class="hero-content col-lg-7">
+            <span class="hero-badge"><i class="bi bi-geo-alt-fill"></i> Islamabad · Faisal Mosque</span>
+            <h1 class="hero-title">Welcome to <span>ZAHAA</span> Hotels</h1>
+            <p class="hero-subtitle">Book. Manage. Travel Better — across Pakistan's most iconic cities.</p>
+            <a href="pages/destinations.html" class="btn-olive me-3">
+              Explore Destinations <i class="bi bi-arrow-right"></i>
+            </a>
+            <a href="pages/contact.html" class="btn-outline-cream">Contact Us</a>
+          </div>
+        </div>
+      </div>
 
-                <p>
-                    Discover comfortable stays, explore beautiful
-                    destinations, and make your hotel experience special.
-                </p>
+      <!-- Slide 2 — Badshahi Mosque, Lahore -->
+      <div class="carousel-item hero-slide"
+           style="background-image:url('images/lahore.jpg')">
+        <div class="container">
+          <div class="hero-content col-lg-7">
+            <span class="hero-badge"><i class="bi bi-geo-alt-fill"></i> Lahore · Badshahi Mosque</span>
+            <h1 class="hero-title">Heart of <span>Mughal</span> Heritage</h1>
+            <p class="hero-subtitle">Stay in the cultural capital — forts, mosques and world-class food streets await.</p>
+            <a href="pages/destinations.html" class="btn-olive">View Destinations <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
 
-                <a href="pages/auth.html" class="btn">
-                    Get Started
-                </a>
-            </div>
-        </section>
+      <!-- Slide 3 — Murree Hills -->
+      <div class="carousel-item hero-slide"
+           style="background-image:url('images/murree.jpg')">
+        <div class="container">
+          <div class="hero-content col-lg-7">
+            <span class="hero-badge"><i class="bi bi-snow"></i> Murree · Mall Road &amp; Pine Hills</span>
+            <h1 class="hero-title">Escape to the <span>Hills</span></h1>
+            <p class="hero-subtitle">Cosy mountain retreats with pine-scented air — just an hour from Islamabad.</p>
+            <a href="pages/destinations.html" class="btn-olive">View Destinations <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
 
-        <section class="features">
-            <h2>Explore Our Features</h2>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous slide">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next slide">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+  </section>
 
-            <div class="feature-container">
+  <!-- ===== SEARCH + CALCULATOR ===== -->
+  <div class="container" style="margin-top:-60px;position:relative;z-index:10;">
 
-                <div class="feature-card">
-                    <h3>Easy Access</h3>
-                    <p>
-                        Access your account through our login
-                        and registration pages.
-                    </p>
-                    <a href="pages/auth.html">Login / Register</a>
-                </div>
+    <!-- Search Bar -->
+    <div class="search-section">
+      <h5><i class="bi bi-search me-2" style="color:var(--olive-light)"></i>Search Destinations</h5>
+      <div class="search-row">
+        <select class="form-select" id="searchCity" aria-label="Select city">
+          <option value="">📍 Select City</option>
+          <option value="islamabad">Islamabad</option>
+          <option value="lahore">Lahore</option>
+          <option value="karachi">Karachi</option>
+          <option value="murree">Murree</option>
+          <option value="peshawar">Peshawar</option>
+          <option value="quetta">Quetta</option>
+          <option value="hunza">Hunza</option>
+          <option value="swat">Swat</option>
+        </select>
+        <input type="date" class="form-control" id="searchCheckin" aria-label="Check-in date" />
+        <input type="date" class="form-control" id="searchCheckout" aria-label="Check-out date" />
+        <button class="search-btn" onclick="handleSearch()">
+          <i class="bi bi-search me-1"></i> Search
+        </button>
+      </div>
+      <p id="search-error" style="color:#c0392b;font-size:0.82rem;margin-top:0.5rem;display:none;"></p>
+    </div>
 
-                <div class="feature-card">
-                    <h3>User Dashboard</h3>
-                    <p>
-                        Visit your dashboard to explore
-                        your user account.
-                    </p>
-                    <a href="pages/dashboard.html">View Dashboard</a>
-                </div>
+    <!-- Night Calculator -->
+    <div class="calculator-card mt-3">
+      <div class="calc-left">
+        <div class="calc-icon">🧮</div>
+        <div class="calc-info">
+          <h6>Night Calculator</h6>
+          <p>Calculate your stay cost easily!</p>
+        </div>
+      </div>
+      <div class="calc-fields">
+        <input type="date" id="calcCheckin" aria-label="Calculator check-in" />
+        <input type="date" id="calcCheckout" aria-label="Calculator check-out" />
+        <input type="number" id="calcPrice" placeholder="Price/night (PKR)" min="0"
+               aria-label="Price per night" style="width:170px;" />
+        <button class="btn-olive" onclick="calculateNights()">
+          Calculate <i class="bi bi-arrow-right"></i>
+        </button>
+      </div>
+      <div id="calc-result" role="status" aria-live="polite"></div>
+    </div>
+  </div>
 
-                <div class="feature-card">
-                    <h3>My Wishlist</h3>
-                    <p>
-                        Keep track of your favourite hotel
-                        selections in one place.
-                    </p>
-                    <a href="pages/wishlist.html">View Wishlist</a>
-                </div>
+  <!-- ===== TOP DESTINATIONS ===== -->
+  <section class="destinations-section" id="destinations">
+    <div class="container">
+      <h2 class="section-title">Top Destinations</h2>
+      <p class="section-subtitle">Explore Pakistan's most beloved cities and their famous landmarks</p>
+      <div class="row g-4" id="dest-cards-container">
+        <!-- Rendered by home.js -->
+      </div>
+      <div class="text-center mt-4">
+        <a href="pages/destinations.html" class="btn-olive">
+          View All Destinations <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
 
-            </div>
-        </section>
-    </main>
+  <!-- ===== PERKS ===== -->
+  <section class="perks-section">
+    <div class="container">
+      <h2 class="section-title">Why Choose ZAHAA?</h2>
+      <p class="section-subtitle">Every stay is crafted with care and comfort</p>
+      <div class="row g-3 mt-2">
+        <div class="col-6 col-md-3">
+          <div class="perk-item">
+            <div class="perk-icon">🛏️</div>
+            <div class="perk-title">Premium Comfort</div>
+            <div class="perk-desc">Handpicked luxury properties</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="perk-item">
+            <div class="perk-icon">🔒</div>
+            <div class="perk-title">Secure Booking</div>
+            <div class="perk-desc">Safe &amp; encrypted transactions</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="perk-item">
+            <div class="perk-icon">🎧</div>
+            <div class="perk-title">24/7 Support</div>
+            <div class="perk-desc">Always here when you need us</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="perk-item">
+            <div class="perk-icon">⭐</div>
+            <div class="perk-title">Best Prices</div>
+            <div class="perk-desc">Price match guaranteed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <footer>
-        <p>&copy; 2026 ZAHAA Hotels. All rights reserved.</p>
-    </footer>
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <img src="images/logo.jpg" alt="ZAHAA Hotels Logo" style="width:40px;height:40px;object-fit:cover;border-radius:8px;background:var(--cream);padding:2px;" />
+            <span class="brand-name" style="font-size:1.2rem;color:var(--olive-pale);font-weight:800;letter-spacing:2px;">ZAHAA HOTELS</span>
+          </div>
+          <p class="footer-desc">Book. Manage. Travel Better — luxury hotel stays across Pakistan's most iconic cities.</p>
+          <div class="footer-social mt-3">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Quick Links</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/destinations.html">Destinations</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Cities</p>
+          <ul class="footer-links">
+            <li><a href="pages/destinations.html">Islamabad</a></li>
+            <li><a href="pages/destinations.html">Lahore</a></li>
+            <li><a href="pages/destinations.html">Karachi</a></li>
+            <li><a href="pages/destinations.html">Murree</a></li>
+            <li><a href="pages/destinations.html">Hunza</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <p class="footer-heading">Get in Touch</p>
+          <ul class="footer-links">
+            <li><i class="bi bi-telephone me-2" style="color:var(--olive-pale)"></i>+92 300 1234567</li>
+            <li><i class="bi bi-envelope me-2" style="color:var(--olive-pale)"></i>info@zahaahotels.com</li>
+            <li><i class="bi bi-geo-alt me-2" style="color:var(--olive-pale)"></i>Islamabad, Pakistan</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ZAHAA Hotels. All rights reserved. | Images on this website were generated using <strong>Google Imagen</strong>.</p>
+      </div>
+    </div>
+  </footer>
 
+  <div id="toast-container"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>
