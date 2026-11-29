@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read verified guest reviews and experiences across ZAHAA Hotels in Islamabad, Lahore, Murree, Hunza, and Skardu, or share your own stay story.">
+  <title>Guest Reviews &amp; Experiences | ZAHAA Hotels</title>
+
+  <!-- Google Fonts (with graceful serif/sans system fallbacks in css/style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- ZAHAA Hotels Custom Stylesheet -->
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- Page-Specific Styles for Reviews & Experiences -->
+  <style>
+    .reviews-hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background-color: rgba(74, 83, 53, 0.1);
+      color: var(--zahaa-olive);
+      border: 1px solid rgba(74, 83, 53, 0.22);
+      border-radius: 999px;
+      padding: 0.35rem 0.95rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.9rem;
+    }
+
+    /* Overall Rating Summary Banner */
+    .rating-summary-banner {
+      background-color: var(--zahaa-card);
+      border: 1px solid var(--zahaa-border);
+      border-radius: var(--zahaa-radius-lg);
+      box-shadow: var(--zahaa-shadow-md);
+      overflow: hidden;
+    }
+
+    .rating-score-panel {
+      background-color: var(--zahaa-olive);
+      color: var(--zahaa-card);
+      padding: 2.25rem 2rem;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      position: relative;
+    }
+
+    .rating-score-kicker {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(250, 248, 245, 0.8);
+      margin-bottom: 0.5rem;
+    }
+
+    .rating-score-display {
+      display: flex;
+      align-items: baseline;
+      gap: 0.45rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .rating-score-number {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(2.6rem, 4.5vw, 3.4rem);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--zahaa-card);
+    }
+
+    .rating-score-max {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: rgba(250, 248, 245, 0.75);
+    }
+
+    .summary-stars {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      color: #E3B352;
+      margin-bottom: 0.85rem;
+    }
+
+    .rating-guest-count-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background-color: rgba(250, 248, 245, 0.14);
+      border: 1px solid rgba(250, 248, 245, 0.25);
+      color: var(--zahaa-card);
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .rating-breakdown-panel {
+      padding: 2.25rem 2.25rem;
+    }
+
+    .breakdown-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .breakdown-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 0.15rem;
+    }
+
+    .breakdown-subtitle {
+      font-size: 0.9rem;
+      color: var(--zahaa-text-muted);
+      margin-bottom: 0;
+    }
+
+    .breakdown-item + .breakdown-item {
+      margin-top: 1rem;
+    }
+
+    .breakdown-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 0.38rem;
+      color: var(--zahaa-text);
+    }
+
+    .breakdown-score-val {
+      color: var(--zahaa-olive);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .zahaa-progress {
+      height: 9px;
+      background-color: var(--zahaa-bg);
+      border: 1px solid var(--zahaa-border-soft);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .zahaa-progress-bar {
+      background-color: var(--zahaa-olive);
+      border-radius: 999px;
+      transition: width 0.45s ease;
+    }
+
+    /* Interactive Filter Bar */
+    .reviews-filter-bar {
+      background-color: var(--zahaa-card);
+      border: 1px solid var(--zahaa-border-soft);
+      border-radius: var(--zahaa-radius-md);
+      box-shadow: var(--zahaa-shadow-sm);
+      padding: 1.35rem 1.5rem;
+    }
+
+    .filter-label-title {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--zahaa-text-muted);
+      margin-bottom: 0.55rem;
+    }
+
+    .zahaa-filter-select {
+      background-color: #FFFFFF;
+      border: 1px solid var(--zahaa-border);
+      border-radius: 999px;
+      color: var(--zahaa-text);
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 0.52rem 2.25rem 0.52rem 1rem;
+      transition: var(--zahaa-transition);
+    }
+
+    .zahaa-filter-select:focus {
+      border-color: var(--zahaa-olive);
+      box-shadow: 0 0 0 0.2rem rgba(74, 83, 53, 0.16);
+    }
+
+    .reviews-count-status {
+      font-size: 0.9rem;
+      color: var(--zahaa-text-muted);
+      font-weight: 500;
+    }
+
+    /* Review Cards */
+    .review-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.85rem;
+    }
+
+    .review-card .review-stars {
+      margin-bottom: 0;
+    }
+
+    .review-star-empty {
+      color: var(--zahaa-border);
+    }
+
+    .verified-stay-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background-color: rgba(74, 83, 53, 0.1);
+      color: var(--zahaa-olive);
+      border: 1px solid rgba(74, 83, 53, 0.22);
+      border-radius: 999px;
+      padding: 0.22rem 0.68rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .review-card-title {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--zahaa-text);
+      margin-bottom: 0.55rem;
+    }
+
+    .review-date-badge {
+      font-size: 0.78rem;
+      color: var(--zahaa-text-muted);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .review-property-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--zahaa-olive);
+      margin-top: 0.15rem;
+    }
+
+    .review-card-new {
+      animation: reviewFadeSlideIn 0.4s ease;
+    }
+
+    @keyframes reviewFadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Write a Review Form Card */
+    .write-review-section {
+      padding-top: 1.5rem;
+      padding-bottom: 4.5rem;
+    }
+
+    .write-review-card {
+      background-color: var(--zahaa-card);
+      border: 1px solid var(--zahaa-border);
+      border-radius: var(--zahaa-radius-lg);
+      box-shadow: var(--zahaa-shadow-md);
+      padding: 2.4rem;
+    }
+
+    .zahaa-form-label {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--zahaa-text);
+      margin-bottom: 0.42rem;
+    }
+
+    .zahaa-input,
+    .zahaa-select,
+    .zahaa-textarea {
+      background-color: #FFFFFF;
+      border: 1px solid var(--zahaa-border);
+      border-radius: var(--zahaa-radius-sm);
+      color: var(--zahaa-text);
+      padding: 0.68rem 0.95rem;
+      font-size: 0.95rem;
+      transition: var(--zahaa-transition);
+    }
+
+    .zahaa-input:focus,
+    .zahaa-select:focus,
+    .zahaa-textarea:focus {
+      border-color: var(--zahaa-olive);
+      box-shadow: 0 0 0 0.2rem rgba(74, 83, 53, 0.16);
+      background-color: #FFFFFF;
+      color: var(--zahaa-text);
+    }
+
+    .zahaa-input.is-invalid,
+    .zahaa-select.is-invalid,
+    .zahaa-textarea.is-invalid {
+      border-color: #B43C2E;
+      box-shadow: none;
+    }
+
+    .zahaa-error-text {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: #B43C2E;
+      margin-top: 0.35rem;
+      display: none;
+    }
+
+    .zahaa-error-text.visible {
+      display: block;
+    }
+
+    /* Interactive 1-5 Star Selector */
+    .star-selector-box {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background-color: #FFFFFF;
+      border: 1px solid var(--zahaa-border);
+      border-radius: var(--zahaa-radius-sm);
+      padding: 0.5rem 0.9rem;
+    }
+
+    .star-selector-box.is-invalid {
+      border-color: #B43C2E;
+    }
+
+    .star-selector-buttons {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .star-rate-btn {
+      background: transparent;
+      border: none;
+      padding: 0.18rem;
+      cursor: pointer;
+      color: #D5CEBC;
+      transition: transform 0.15s ease, color 0.15s ease;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .star-rate-btn:hover,
+    .star-rate-btn:focus-visible {
+      transform: scale(1.14);
+      outline: none;
+    }
+
+    .star-rate-btn.is-active,
+    .star-rate-btn.is-hovered {
+      color: var(--zahaa-star);
+    }
+
+    .star-rating-caption {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--zahaa-olive);
+    }
+
+    .review-submit-alert {
+      background-color: rgba(74, 83, 53, 0.1);
+      border: 1px solid rgba(74, 83, 53, 0.3);
+      color: var(--zahaa-text);
+      border-radius: var(--zahaa-radius-sm);
+      padding: 0.9rem 1.15rem;
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 767.98px) {
+      .rating-breakdown-panel,
+      .write-review-card {
+        padding: 1.5rem;
+      }
+
+      .rating-score-panel {
+        padding: 1.75rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =====================================================================
+       Top Navigation Bar
+       ===================================================================== -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg zahaa-navbar" aria-label="Primary Navigation">
+      <div class="container">
+        <!-- Brand Logo -->
+        <a class="zahaa-brand" href="../index.html" aria-label="ZAHAA Hotels Home">
+          <img src="../images/logo.jpeg" alt="ZAHAA Hotels emblem" class="zahaa-navbar-logo">
+          <span class="zahaa-brand-text">
+            <span class="zahaa-brand-title">ZAHAA</span>
+            <span class="zahaa-brand-sub">HOTELS</span>
+          </span>
+        </a>
+
+        <!-- Mobile Profile & Hamburger Controls -->
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+          <a href="#guest-profile" class="zahaa-profile-btn" aria-label="Guest Profile" title="Guest Profile">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </a>
+          <button class="navbar-toggler zahaa-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#zahaaMainNav" aria-controls="zahaaMainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Collapsible Navigation Links -->
+        <div class="collapse navbar-collapse" id="zahaaMainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="hotels.html">Stays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="packages.html">Deals</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="booking.html">Booking</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link active" aria-current="page" href="reviews.html">Reviews</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link zahaa-nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+              <ul class="dropdown-menu dropdown-menu-end zahaa-dropdown-menu">
+                <li><a class="dropdown-item" href="calculator.html">Calculator</a></li>
+                <li><a class="dropdown-item" href="destinations.html">Destinations</a></li>
+                <li><a class="dropdown-item" href="wishlist.html">Wishlist</a></li>
+                <li><a class="dropdown-item" href="dashboard.html">Dashboard</a></li>
+                <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+                <li><a class="dropdown-item" href="auth.html">Login</a></li>
+              </ul>
+            </li>
+          </ul>
+
+          <!-- Desktop User Profile Icon -->
+          <div class="d-none d-lg-flex align-items-center">
+            <a href="#guest-profile" class="zahaa-profile-btn" aria-label="Guest Profile" title="Guest Profile">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         Page Header
+         =================================================================== -->
+    <section class="page-hero-header text-center">
+      <div class="container">
+        <span class="reviews-hero-eyebrow">Verified Guest Stories</span>
+        <h1 class="page-hero-title">Guest Reviews &amp; Experiences</h1>
+        <p class="page-hero-subtitle">Authentic impressions from travelers who stayed with ZAHAA Hotels across Pakistan.</p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         (1) Overall Rating Summary Banner
+         =================================================================== -->
+    <section class="pb-4" aria-label="Overall Rating Summary">
+      <div class="container">
+        <div class="rating-summary-banner">
+          <div class="row g-0">
+            <!-- Left Olive Summary Score Panel -->
+            <div class="col-12 col-lg-4">
+              <div class="rating-score-panel">
+                <span class="rating-score-kicker">ZAHAA Guest Score</span>
+                <div class="rating-score-display">
+                  <span class="rating-score-number" id="overall-rating-score">4.8</span>
+                  <span class="rating-score-max">/ 5.0</span>
+                </div>
+                <div class="summary-stars" id="overall-rating-stars" aria-label="4.8 out of 5 stars"></div>
+                <div class="rating-guest-count-pill">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                  </svg>
+                  <span id="total-verified-count">6 Verified Guests</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Rating Breakdown Progress Bars -->
+            <div class="col-12 col-lg-8">
+              <div class="rating-breakdown-panel">
+                <div class="breakdown-header">
+                  <div>
+                    <h2 class="breakdown-title">Guest Satisfaction Breakdown</h2>
+                    <p class="breakdown-subtitle">Consistent standards across our city residences and mountain retreats.</p>
+                  </div>
+                  <a href="#write-review-section" class="btn btn-zahaa-primary btn-sm">Write a Review</a>
+                </div>
+
+                <div class="row g-3 g-md-4">
+                  <div class="col-12 col-sm-6">
+                    <div class="breakdown-item">
+                      <div class="breakdown-label-row">
+                        <span>Cleanliness</span>
+                        <span class="breakdown-score-val" id="score-cleanliness">4.9 / 5.0</span>
+                      </div>
+                      <div class="progress zahaa-progress" role="progressbar" aria-label="Cleanliness rating" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar zahaa-progress-bar" id="bar-cleanliness" style="width: 98%;"></div>
+                      </div>
+                    </div>
+
+                    <div class="breakdown-item">
+                      <div class="breakdown-label-row">
+                        <span>Hospitality</span>
+                        <span class="breakdown-score-val" id="score-hospitality">4.9 / 5.0</span>
+                      </div>
+                      <div class="progress zahaa-progress" role="progressbar" aria-label="Hospitality rating" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar zahaa-progress-bar" id="bar-hospitality" style="width: 98%;"></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 col-sm-6">
+                    <div class="breakdown-item">
+                      <div class="breakdown-label-row">
+                        <span>Location</span>
+                        <span class="breakdown-score-val" id="score-location">4.8 / 5.0</span>
+                      </div>
+                      <div class="progress zahaa-progress" role="progressbar" aria-label="Location rating" aria-valuenow="96" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar zahaa-progress-bar" id="bar-location" style="width: 96%;"></div>
+                      </div>
+                    </div>
+
+                    <div class="breakdown-item">
+                      <div class="breakdown-label-row">
+                        <span>Value</span>
+                        <span class="breakdown-score-val" id="score-value">4.7 / 5.0</span>
+                      </div>
+                      <div class="progress zahaa-progress" role="progressbar" aria-label="Value rating" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar zahaa-progress-bar" id="bar-value" style="width: 94%;"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         (2) Interactive Filter Bar & (3) Verified Guest Review Cards Grid
+         =================================================================== -->
+    <section class="py-4" aria-label="Filter and Browse Guest Reviews">
+      <div class="container">
+        <!-- Filter Bar -->
+        <div class="reviews-filter-bar mb-4">
+          <div class="row g-3 align-items-end">
+            <!-- City Filter Pills -->
+            <div class="col-12 col-xl-6">
+              <div class="filter-label-title">Filter by Destination</div>
+              <div class="filter-btn-group" role="group" aria-label="Filter reviews by city">
+                <button type="button" class="btn btn-filter active" data-city-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="btn btn-filter" data-city-filter="Islamabad" aria-pressed="false">Islamabad</button>
+                <button type="button" class="btn btn-filter" data-city-filter="Lahore" aria-pressed="false">Lahore</button>
+                <button type="button" class="btn btn-filter" data-city-filter="Murree" aria-pressed="false">Murree</button>
+                <button type="button" class="btn btn-filter" data-city-filter="Hunza" aria-pressed="false">Hunza</button>
+                <button type="button" class="btn btn-filter" data-city-filter="Skardu" aria-pressed="false">Skardu</button>
+              </div>
+            </div>
+
+            <!-- Star Rating Filter -->
+            <div class="col-12 col-md-7 col-xl-4">
+              <div class="filter-label-title">Star Rating</div>
+              <div class="filter-btn-group" role="group" aria-label="Filter reviews by star rating">
+                <button type="button" class="btn btn-filter active" data-rating-filter="all" aria-pressed="true">All Ratings</button>
+                <button type="button" class="btn btn-filter" data-rating-filter="5" aria-pressed="false">5 Stars</button>
+                <button type="button" class="btn btn-filter" data-rating-filter="4" aria-pressed="false">4 Stars &amp; Above</button>
+              </div>
+            </div>
+
+            <!-- Sort Dropdown -->
+            <div class="col-12 col-md-5 col-xl-2">
+              <label for="reviewsSortSelect" class="filter-label-title d-block">Sort By</label>
+              <select id="reviewsSortSelect" class="form-select zahaa-filter-select" aria-label="Sort guest reviews">
+                <option value="newest">Newest First</option>
+                <option value="highest">Highest Rated</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-3 pt-3 border-top border-light-subtle">
+            <span class="reviews-count-status" id="reviews-results-status">Showing 6 of 6 verified reviews</span>
+            <button type="button" class="btn btn-link btn-sm p-0 text-decoration-none d-none" id="resetFiltersBtn">Reset Filters</button>
+          </div>
+        </div>
+
+        <!-- Reviews Grid (populated dynamically by js/reviews.js) -->
+        <div id="reviews-grid" class="row g-4" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         (4) 'Write a Review' Interactive Form
+         =================================================================== -->
+    <section id="write-review-section" class="write-review-section" aria-label="Write a Guest Review">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-10 col-xl-9">
+            <div class="write-review-card">
+              <div class="mb-4 pb-3 border-bottom border-light-subtle">
+                <h2 class="section-heading">Write a Review</h2>
+                <p class="section-subtitle">Share your stay experience with future ZAHAA Hotels guests. Your feedback updates our verified guest score immediately.</p>
+              </div>
+
+              <!-- Submission Confirmation Alert -->
+              <div id="reviewSubmitSuccess" class="review-submit-alert d-none mb-4" role="status">
+                <strong>Thank you for sharing your experience.</strong> Your verified review has been saved and added to the reviews grid above.
+              </div>
+
+              <form id="writeReviewForm" novalidate>
+                <div class="row g-3 g-md-4">
+                  <!-- Guest Name -->
+                  <div class="col-12 col-md-6">
+                    <label for="reviewGuestName" class="form-label zahaa-form-label">Your Name <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control zahaa-input" id="reviewGuestName" placeholder="e.g., Bilal Siddiqui" maxlength="60" required>
+                    <div class="zahaa-error-text" id="errorGuestName">Please enter your full name (at least 2 characters).</div>
+                  </div>
+
+                  <!-- City / Property Visited -->
+                  <div class="col-12 col-md-6">
+                    <label for="reviewProperty" class="form-label zahaa-form-label">City / Property Visited <span class="text-danger">*</span></label>
+                    <select class="form-select zahaa-select" id="reviewProperty" required>
+                      <option value="">Select a ZAHAA property...</option>
+                      <option value="Islamabad|Margalla View Suite">Islamabad — Margalla View Suite</option>
+                      <option value="Lahore|Gulberg Courtyard">Lahore — Gulberg Courtyard</option>
+                      <option value="Murree|Pine Ridge Retreat">Murree — Pine Ridge Retreat</option>
+                      <option value="Hunza|Karimabad Golden Hour Villa">Hunza — Karimabad Golden Hour Villa</option>
+                      <option value="Skardu|Shangrila Ridge Sanctuary">Skardu — Shangrila Ridge Sanctuary</option>
+                    </select>
+                    <div class="zahaa-error-text" id="errorProperty">Please select the city and property you visited.</div>
+                  </div>
+
+                  <!-- Clickable 1-5 Star Rating Selector -->
+                  <div class="col-12 col-md-5">
+                    <label class="form-label zahaa-form-label d-block">Overall Rating <span class="text-danger">*</span></label>
+                    <div class="star-selector-box w-100 justify-content-between" id="starSelectorBox" role="radiogroup" aria-label="Select star rating from 1 to 5">
+                      <div class="star-selector-buttons" id="starSelectorButtons">
+                        <button type="button" class="star-rate-btn" data-rating="1" role="radio" aria-checked="false" aria-label="1 star">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </button>
+                        <button type="button" class="star-rate-btn" data-rating="2" role="radio" aria-checked="false" aria-label="2 stars">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </button>
+                        <button type="button" class="star-rate-btn" data-rating="3" role="radio" aria-checked="false" aria-label="3 stars">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </button>
+                        <button type="button" class="star-rate-btn" data-rating="4" role="radio" aria-checked="false" aria-label="4 stars">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </button>
+                        <button type="button" class="star-rate-btn" data-rating="5" role="radio" aria-checked="false" aria-label="5 stars">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </button>
+                      </div>
+                      <span class="star-rating-caption" id="starRatingCaption">Select stars</span>
+                    </div>
+                    <input type="hidden" id="reviewRatingValue" value="0">
+                    <div class="zahaa-error-text" id="errorRating">Please select a rating between 1 and 5 stars.</div>
+                  </div>
+
+                  <!-- Review Title -->
+                  <div class="col-12 col-md-7">
+                    <label for="reviewTitle" class="form-label zahaa-form-label">Review Title <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control zahaa-input" id="reviewTitle" placeholder="e.g., Peaceful terrace mornings and attentive service" maxlength="90" required>
+                    <div class="zahaa-error-text" id="errorTitle">Please add a short review title (at least 4 characters).</div>
+                  </div>
+
+                  <!-- Feedback Text -->
+                  <div class="col-12">
+                    <label for="reviewFeedback" class="form-label zahaa-form-label">Your Experience <span class="text-danger">*</span></label>
+                    <textarea class="form-control zahaa-textarea" id="reviewFeedback" rows="4" placeholder="Tell us about your room, dining, location, and hospitality..." maxlength="500" required></textarea>
+                    <div class="d-flex justify-content-between align-items-center mt-1">
+                      <div class="zahaa-error-text mt-0" id="errorFeedback">Please share at least 15 characters about your stay.</div>
+                      <span class="small text-muted ms-auto" id="feedbackCharCount">0 / 500</span>
+                    </div>
+                  </div>
+
+                  <!-- Submit Button -->
+                  <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2">
+                    <span class="small text-muted">Reviews are stored locally in your browser and reflected immediately.</span>
+                    <button type="submit" class="btn btn-zahaa-primary">Post Verified Review</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       Consistent Footer
+       ===================================================================== -->
+  <footer class="zahaa-footer">
+    <div class="container">
+      <div class="row g-4 justify-content-between">
+        <div class="col-12 col-lg-4">
+          <a href="../index.html" class="zahaa-footer-brand mb-3" aria-label="ZAHAA Hotels Home">
+            <img src="../images/logo.jpeg" alt="ZAHAA Hotels emblem" class="zahaa-footer-logo">
+            <span class="zahaa-brand-text">
+              <span class="zahaa-brand-title">ZAHAA</span>
+              <span class="zahaa-brand-sub">HOTELS</span>
+            </span>
+          </a>
+          <p class="zahaa-footer-desc mb-0">Thoughtfully curated stays across Pakistan blending warm hospitality, serene interiors, and transparent seasonal value.</p>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="zahaa-footer-heading">Explore</h4>
+          <ul class="zahaa-footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="hotels.html">Stays</a></li>
+            <li><a href="packages.html">Deals</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="calculator.html">Calculator</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h4 class="zahaa-footer-heading">Destinations</h4>
+          <ul class="zahaa-footer-links">
+            <li><a href="hotels.html">Islamabad &amp; Margalla</a></li>
+            <li><a href="hotels.html">Lahore Heritage District</a></li>
+            <li><a href="hotels.html">Murree Pine Ridge</a></li>
+            <li><a href="hotels.html">Karachi Clifton Coast</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-4 col-lg-3">
+          <h4 class="zahaa-footer-heading">Guest Support</h4>
+          <ul class="zahaa-footer-links">
+            <li>reservations@zahaahotels.pk</li>
+            <li>+92 (51) 111-924-22</li>
+            <li>24/7 Concierge &amp; Booking Desk</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="zahaa-footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <span>&copy; 2026 ZAHAA Hotels. All rights reserved.</span>
+        <span>Save more. Stay better.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- ZAHAA Hotels Guest Reviews Script -->
+  <script src="../js/reviews.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Destinations — ZAHAA Hotels</title>
+  <meta name="description" content="Explore Pakistan's most beautiful cities and famous landmarks with ZAHAA Hotels." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/destinations.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">
+        <img src="../images/logo.jpg" alt="ZAHAA Hotels Logo" class="brand-logo-icon" />
+        <span class="brand-text ms-2">
+          <span class="brand-name">ZAHAA</span>
+          <span class="brand-tagline">Hotels</span>
+        </span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="hotels.html">Stays</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html">Deals</a></li>
+          <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+            <ul class="dropdown-menu dropdown-menu-end zahaa-dropdown-menu">
+              <li><a class="dropdown-item" href="calculator.html">Calculator</a></li>
+              <li><a class="dropdown-item active" aria-current="page" href="destinations.html">Destinations</a></li>
+              <li><a class="dropdown-item" href="wishlist.html">Wishlist</a></li>
+              <li><a class="dropdown-item" href="dashboard.html">Dashboard</a></li>
+              <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+              <li><a class="dropdown-item" href="auth.html">Login</a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-2">
+            <a class="btn-olive px-3 py-2" href="auth.html" style="border-radius:50px;font-size:0.88rem;">
+              <i class="bi bi-person-circle"></i> Sign In
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero" aria-label="Destinations page hero">
+    <div class="container">
+      <h1>Our Destinations</h1>
+      <p>Explore Pakistan's most beautiful cities and their famous places with ZAHAA Hotels</p>
+    </div>
+  </section>
+
+  <!-- ===== DESTINATION GRID ===== -->
+  <section class="dest-grid-section">
+    <div class="container">
+
+      <!-- Filter Bar -->
+      <div class="filter-bar" role="group" aria-label="Filter destinations">
+        <span class="filter-label"><i class="bi bi-funnel me-1"></i>Filter:</span>
+        <button class="filter-btn active" onclick="filterDests(this,'all')">All</button>
+        <button class="filter-btn" onclick="filterDests(this,'plains')">Plains</button>
+        <button class="filter-btn" onclick="filterDests(this,'coastal')">Coastal</button>
+        <button class="filter-btn" onclick="filterDests(this,'mountains')">Mountains</button>
+        <button class="filter-btn" onclick="filterDests(this,'heritage')">Heritage</button>
+      </div>
+
+      <div class="row g-4" id="dest-grid" aria-live="polite"></div>
+
+      <div id="no-results-msg" role="alert">
+        <i class="bi bi-search d-block"></i>
+        <h5 style="color:var(--olive-dark)">No destinations found</h5>
+        <p style="color:var(--text-muted)">Try a different filter</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DISCOVER BANNER ===== -->
+  <section class="container mb-5">
+    <div class="discover-banner">
+      <div>
+        <h3>Discover More Dream Destinations</h3>
+        <p>Your next journey awaits — plan with ZAHAA Hotels today</p>
+      </div>
+      <a href="contact.html" class="btn-outline-cream" style="flex-shrink:0;">
+        Contact Us <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <img src="../images/logo.jpg" alt="ZAHAA Hotels Logo" style="width:40px;height:40px;object-fit:cover;border-radius:8px;background:var(--cream);padding:2px;" />
+            <span class="brand-name" style="font-size:1.2rem;color:var(--olive-pale);font-weight:800;letter-spacing:2px;">ZAHAA HOTELS</span>
+          </div>
+          <p class="footer-desc">Book. Manage. Travel Better — luxury hotel stays across Pakistan's most iconic cities.</p>
+          <div class="footer-social mt-3">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Quick Links</p>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Cities</p>
+          <ul class="footer-links">
+            <li><a href="destinations.html">Islamabad</a></li>
+            <li><a href="destinations.html">Lahore</a></li>
+            <li><a href="destinations.html">Karachi</a></li>
+            <li><a href="destinations.html">Murree</a></li>
+            <li><a href="destinations.html">Hunza</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <p class="footer-heading">Get in Touch</p>
+          <ul class="footer-links">
+            <li><i class="bi bi-telephone me-2" style="color:var(--olive-pale)"></i>+92 300 1234567</li>
+            <li><i class="bi bi-envelope me-2" style="color:var(--olive-pale)"></i>info@zahaahotels.com</li>
+            <li><i class="bi bi-geo-alt me-2" style="color:var(--olive-pale)"></i>Islamabad, Pakistan</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ZAHAA Hotels. All rights reserved. | Images on this website were generated using <strong>Google Imagen</strong>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-container"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/destinations.js"></script>
+</body>
+</html>

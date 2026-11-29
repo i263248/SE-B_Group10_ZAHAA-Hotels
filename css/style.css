@@ -5,6 +5,12 @@
      Soft Cream (Cards & Navbar):       #FAF8F5
      Olive Green (Primary Accent):      #4A5335
      Dark Charcoal Olive (Text/Footer): #2C3022
+   ZAHAA Hotels — Global Stylesheet
+   Palette:
+     Background (Warm Beige / Off-White): #F5F2EB
+     Card Surface (Soft Cream):           #FAF8F5
+     Primary Accent / Banners (Olive):    #4A5335
+     Primary Text (Dark Charcoal-Olive):  #2C3022
    ========================================================================== */
 
 :root {
@@ -50,6 +56,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  margin: 0;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -109,6 +116,8 @@ textarea {
 
 /* ==========================================================================
    Shared Navigation Bar (Matches Video & Team Style)
+/* ==========================================================================
+   Navigation Bar
    ========================================================================== */
 .zahaa-navbar {
   background-color: var(--zahaa-card);
@@ -130,6 +139,13 @@ textarea {
 
 .zahaa-brand {
   display: inline-flex;
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
+  box-shadow: 0 2px 12px rgba(44, 48, 34, 0.03);
+}
+
+.zahaa-brand {
+  display: flex;
   align-items: center;
   gap: 10px;
   text-decoration: none;
@@ -189,6 +205,7 @@ textarea {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+.zahaa-nav-link {
   color: var(--zahaa-text) !important;
   font-weight: 500;
   font-size: 0.95rem;
@@ -289,10 +306,58 @@ textarea {
   transform: translateY(-1px);
 }
 
+  border: 1px solid var(--zahaa-border);
+  padding: 0.4rem 0.6rem;
+  border-radius: var(--zahaa-radius-sm);
+  color: var(--zahaa-text);
+}
+
+.navbar-toggler.zahaa-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(74, 83, 53, 0.2);
+}
+
+.zahaa-dropdown-menu {
+  background-color: var(--zahaa-card);
+  border: 1px solid var(--zahaa-border);
+  border-radius: var(--zahaa-radius-md);
+  box-shadow: var(--zahaa-shadow-md);
+  padding: 0.45rem;
+  min-width: 12.5rem;
+}
+
+.zahaa-dropdown-menu .dropdown-item {
+  color: var(--zahaa-text);
+  font-weight: 500;
+  font-size: 0.92rem;
+  border-radius: var(--zahaa-radius-sm);
+  padding: 0.45rem 0.85rem;
+  transition: var(--zahaa-transition);
+}
+
+.zahaa-dropdown-menu .dropdown-item:hover,
+.zahaa-dropdown-menu .dropdown-item:focus {
+  background-color: rgba(74, 83, 53, 0.1);
+  color: var(--zahaa-olive);
+}
+
+.zahaa-dropdown-menu .dropdown-item.active,
+.zahaa-dropdown-menu .dropdown-item:active {
+  background-color: var(--zahaa-olive);
+  color: var(--zahaa-card);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
 .btn-zahaa-primary {
   background-color: var(--zahaa-olive);
   border-color: var(--zahaa-olive);
   color: var(--zahaa-card);
+  font-weight: 600;
+  padding: 0.65rem 1.45rem;
+  border-radius: 999px;
+  transition: var(--zahaa-transition);
 }
 
 .btn-zahaa-primary:hover,
@@ -319,6 +384,8 @@ textarea {
   background-color: var(--zahaa-text);
   border-color: var(--zahaa-text);
   color: var(--zahaa-card);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(74, 83, 53, 0.22);
 }
 
 .btn-zahaa-cream {
@@ -356,12 +423,32 @@ textarea {
 .page-hero-header {
   padding: 2.75rem 0 1.85rem;
   text-align: center;
+  font-weight: 600;
+  padding: 0.65rem 1.45rem;
+  border-radius: 999px;
+  transition: var(--zahaa-transition);
+}
+
+.btn-zahaa-cream:hover,
+.btn-zahaa-cream:focus {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: var(--zahaa-olive);
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   Page Header (Deals & Reviews)
+   ========================================================================== */
+.page-hero-header {
+  padding: 3rem 0 2rem;
 }
 
 .page-hero-title {
   font-size: clamp(2rem, 4vw, 2.85rem);
   font-weight: 700;
   margin-bottom: 0.45rem;
+  margin-bottom: 0.5rem;
 }
 
 .page-hero-subtitle {
@@ -663,12 +750,254 @@ textarea {
 }
 
 .hotel-card:hover {
+  font-size: 1.1rem;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   Featured Olive-Green Carousel Banner
+   ========================================================================== */
+.featured-deals-carousel {
+  background-color: var(--zahaa-olive);
+  color: var(--zahaa-card);
+  border-radius: var(--zahaa-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--zahaa-shadow-md);
+  position: relative;
+}
+
+.featured-deals-carousel .carousel-inner {
+  border-radius: var(--zahaa-radius-lg);
+}
+
+.carousel-slide-body {
+  padding: 2.5rem 3.75rem 3.25rem;
+}
+
+.deal-percent-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgba(250, 248, 245, 0.14);
+  border: 1px solid rgba(250, 248, 245, 0.28);
+  color: var(--zahaa-card);
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 1.15rem;
+}
+
+.deal-percent-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: var(--zahaa-card);
+  color: var(--zahaa-olive);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.banner-deal-title {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--zahaa-card);
+  font-size: clamp(1.5rem, 2.8vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 0.85rem;
+}
+
+.banner-deal-desc {
+  color: rgba(250, 248, 245, 0.88);
+  font-size: 0.98rem;
+  margin-bottom: 1.5rem;
+  max-width: 34rem;
+}
+
+/* Flash Deal Countdown Timer */
+.countdown-wrapper {
+  margin-bottom: 1.65rem;
+}
+
+.countdown-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(250, 248, 245, 0.82);
+  margin-bottom: 0.55rem;
+}
+
+.countdown-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.countdown-box {
+  background-color: rgba(44, 48, 34, 0.38);
+  border: 1px solid rgba(250, 248, 245, 0.22);
+  border-radius: var(--zahaa-radius-sm);
+  min-width: 62px;
+  padding: 0.55rem 0.65rem;
+  text-align: center;
+}
+
+.countdown-value {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--zahaa-card);
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-unit {
+  display: block;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(250, 248, 245, 0.78);
+  margin-top: 0.2rem;
+}
+
+.countdown-sep {
+  color: rgba(250, 248, 245, 0.6);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+/* Banner Right Photo */
+.banner-image-frame {
+  border-radius: var(--zahaa-radius-md);
+  overflow: hidden;
+  border: 3px solid rgba(250, 248, 245, 0.22);
+  box-shadow: 0 12px 28px rgba(24, 27, 18, 0.28);
+  background-color: rgba(44, 48, 34, 0.25);
+  aspect-ratio: 16 / 10;
+}
+
+.banner-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Carousel Arrows & Dots */
+.featured-deals-carousel .carousel-control-prev,
+.featured-deals-carousel .carousel-control-next {
+  width: 3rem;
+  opacity: 0.9;
+}
+
+.featured-deals-carousel .carousel-control-prev-icon,
+.featured-deals-carousel .carousel-control-next-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background-color: rgba(44, 48, 34, 0.55);
+  background-size: 52% 52%;
+  border: 1px solid rgba(250, 248, 245, 0.35);
+  transition: var(--zahaa-transition);
+}
+
+.featured-deals-carousel .carousel-control-prev:hover .carousel-control-prev-icon,
+.featured-deals-carousel .carousel-control-next:hover .carousel-control-next-icon {
+  background-color: rgba(44, 48, 34, 0.85);
+}
+
+.featured-deals-carousel .carousel-indicators {
+  margin-bottom: 0.9rem;
+}
+
+.featured-deals-carousel .carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(250, 248, 245, 0.45);
+  border: none;
+  margin: 0 5px;
+  transition: var(--zahaa-transition);
+}
+
+.featured-deals-carousel .carousel-indicators .active {
+  width: 26px;
+  border-radius: 999px;
+  background-color: var(--zahaa-card);
+}
+
+/* ==========================================================================
+   Filter Bar & Deals Grid
+   ========================================================================== */
+.deals-filter-section {
+  padding-top: 2.75rem;
+  padding-bottom: 1.5rem;
+}
+
+.filter-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.btn-filter {
+  background-color: var(--zahaa-card);
+  color: var(--zahaa-text);
+  border: 1px solid var(--zahaa-border);
+  border-radius: 999px;
+  padding: 0.55rem 1.25rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: var(--zahaa-transition);
+}
+
+.btn-filter:hover {
+  border-color: var(--zahaa-olive);
+  color: var(--zahaa-olive);
+  background-color: #ffffff;
+}
+
+.btn-filter.active,
+.btn-filter[aria-pressed="true"] {
+  background-color: var(--zahaa-olive);
+  border-color: var(--zahaa-olive);
+  color: var(--zahaa-card);
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(74, 83, 53, 0.2);
+}
+
+/* Shared Card Styling for JS-rendered Package Cards & Static Cards */
+.zahaa-card,
+.deal-card {
+  background-color: var(--zahaa-card);
+  border: 1px solid var(--zahaa-border-soft);
+  border-radius: var(--zahaa-radius-md);
+  box-shadow: var(--zahaa-shadow-sm);
+  transition: var(--zahaa-transition);
+  height: 100%;
+  overflow: hidden;
+}
+
+.zahaa-card:hover,
+.deal-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--zahaa-shadow-md);
   border-color: var(--zahaa-border);
 }
 
 .hotel-card-media {
+.deal-card-img-wrap {
   position: relative;
   aspect-ratio: 16 / 10;
   overflow: hidden;
@@ -676,6 +1005,7 @@ textarea {
 }
 
 .hotel-card-media img {
+.deal-card-img-wrap img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -687,6 +1017,11 @@ textarea {
 }
 
 .hotel-city-badge {
+.deal-card:hover .deal-card-img-wrap img {
+  transform: scale(1.04);
+}
+
+.deal-discount-pill {
   position: absolute;
   top: 0.85rem;
   left: 0.85rem;
@@ -1417,6 +1752,264 @@ textarea {
 
 /* ==========================================================================
    Shared Footer (Matches Video & Team Footer Screenshot)
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(44, 48, 34, 0.25);
+}
+
+.deal-claimed-pill {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+  background-color: var(--zahaa-card);
+  color: var(--zahaa-olive);
+  border: 1px solid var(--zahaa-olive);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+}
+
+.deal-card-body {
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+
+.deal-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.deal-city-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--zahaa-olive);
+}
+
+.deal-category-tag {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--zahaa-text-muted);
+  background-color: var(--zahaa-bg);
+  border: 1px solid var(--zahaa-border);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  text-transform: capitalize;
+}
+
+.deal-card-title {
+  font-size: 1.18rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+}
+
+.deal-card-desc {
+  color: var(--zahaa-text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1.15rem;
+}
+
+.deal-price-row {
+  margin-top: auto;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--zahaa-border-soft);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.deal-price-original {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--zahaa-text-muted);
+  text-decoration: line-through;
+}
+
+.deal-price-discounted {
+  display: block;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--zahaa-text);
+  line-height: 1.2;
+}
+
+.deal-price-unit {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--zahaa-text-muted);
+}
+
+.deals-empty-state {
+  background-color: var(--zahaa-card);
+  border: 1px dashed var(--zahaa-border);
+  border-radius: var(--zahaa-radius-md);
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: var(--zahaa-text-muted);
+}
+
+/* ==========================================================================
+   Claim Deal Bootstrap Modal
+   ========================================================================== */
+.zahaa-modal-content {
+  background-color: var(--zahaa-card);
+  color: var(--zahaa-text);
+  border: 1px solid var(--zahaa-border);
+  border-radius: var(--zahaa-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--zahaa-shadow-md);
+}
+
+.zahaa-modal-header {
+  background-color: var(--zahaa-olive);
+  color: var(--zahaa-card);
+  border-bottom: none;
+  padding: 1.25rem 1.5rem;
+}
+
+.zahaa-modal-header .modal-title {
+  color: var(--zahaa-card);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.zahaa-promo-box {
+  background-color: var(--zahaa-bg);
+  border: 1.5px dashed var(--zahaa-olive);
+  border-radius: var(--zahaa-radius-md);
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.zahaa-promo-code {
+  font-family: "Plus Jakarta Sans", monospace;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--zahaa-olive);
+}
+
+/* ==========================================================================
+   Guest Reviews Preview Section
+   ========================================================================== */
+.reviews-preview-section {
+  padding-top: 2.5rem;
+  padding-bottom: 4rem;
+}
+
+.section-heading {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.section-subtitle {
+  color: var(--zahaa-text-muted);
+  font-size: 1rem;
+  margin-bottom: 0;
+}
+
+.view-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+  font-size: 0.96rem;
+  color: var(--zahaa-olive);
+  text-decoration: none;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--zahaa-border);
+  background-color: var(--zahaa-card);
+  transition: var(--zahaa-transition);
+}
+
+.view-all-link:hover {
+  background-color: var(--zahaa-olive);
+  border-color: var(--zahaa-olive);
+  color: var(--zahaa-card);
+}
+
+.review-card {
+  background-color: var(--zahaa-card);
+  border: 1px solid var(--zahaa-border-soft);
+  border-radius: var(--zahaa-radius-md);
+  padding: 1.65rem;
+  box-shadow: var(--zahaa-shadow-sm);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: var(--zahaa-transition);
+}
+
+.review-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--zahaa-shadow-md);
+  border-color: var(--zahaa-border);
+}
+
+.review-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: rgba(74, 83, 53, 0.12);
+  color: var(--zahaa-olive);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid rgba(74, 83, 53, 0.2);
+}
+
+.review-guest-name {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.08rem;
+  color: var(--zahaa-text);
+  margin-bottom: 0.1rem;
+}
+
+.review-guest-meta {
+  font-size: 0.82rem;
+  color: var(--zahaa-text-muted);
+}
+
+.review-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  color: var(--zahaa-star);
+  margin-bottom: 0.85rem;
+}
+
+.review-quote {
+  color: var(--zahaa-text);
+  font-size: 0.96rem;
+  line-height: 1.65;
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   Footer
    ========================================================================== */
 .zahaa-footer {
   background-color: var(--zahaa-text);
@@ -1437,11 +2030,18 @@ textarea {
 
 .zahaa-footer-brand {
   display: inline-flex;
+  padding: 3rem 0 1.75rem;
+  margin-top: auto;
+}
+
+.zahaa-footer-brand {
+  display: flex;
   align-items: center;
   gap: 10px;
   width: fit-content;
   background-color: var(--zahaa-card);
   padding: 0.5rem 0.95rem 0.5rem 0.65rem;
+  padding: 0.5rem 0.9rem 0.5rem 0.65rem;
   border-radius: var(--zahaa-radius-md);
   border: 1px solid rgba(250, 248, 245, 0.25);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
@@ -1456,6 +2056,7 @@ textarea {
 
 .zahaa-footer-logo {
   height: 56px;
+  height: 58px;
   width: auto;
   display: block;
   object-fit: contain;
@@ -1466,12 +2067,14 @@ textarea {
   color: rgba(245, 242, 235, 0.75);
   font-size: 0.9rem;
   line-height: 1.65;
+  font-size: 0.92rem;
   max-width: 22rem;
 }
 
 .zahaa-footer-heading {
   font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
   font-size: 0.8rem;
+  font-size: 0.82rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -1495,6 +2098,7 @@ textarea {
   color: rgba(245, 242, 235, 0.78);
   text-decoration: none;
   font-size: 0.9rem;
+  font-size: 0.92rem;
   transition: var(--zahaa-transition);
 }
 
@@ -1612,4 +2216,456 @@ textarea {
     width: 100%;
     justify-content: space-between;
   }
+  .carousel-slide-body {
+    padding: 2rem 2.75rem 3rem;
+  }
+
+  .zahaa-nav-link {
+    border-radius: var(--zahaa-radius-sm);
+    margin-top: 0.25rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .carousel-slide-body {
+    padding: 1.6rem 1.35rem 2.85rem;
+  }
+
+  .featured-deals-carousel .carousel-control-prev,
+  .featured-deals-carousel .carousel-control-next {
+    width: 2.2rem;
+  }
+
+  .countdown-box {
+    min-width: 54px;
+    padding: 0.45rem 0.5rem;
+  }
+
+  .countdown-value {
+    font-size: 1.1rem;
+  }
+/* ============================================================
+   ZAHAA HOTELS — Global Stylesheet
+   Theme: Cream & Olive
+   Member 1: Core & Home Pages (index, destinations, contact)
+   ============================================================ */
+
+/* ---- CSS Variables: Cream & Olive ---- */
+:root {
+  --olive:        #5a6e3a;
+  --olive-dark:   #3d4e26;
+  --olive-light:  #7a9450;
+  --olive-pale:   #d6e4be;
+  --cream:        #faf6ee;
+  --cream-dark:   #ede4d0;
+  --cream-mid:    #f0e8d5;
+  --white:        #ffffff;
+  --text-dark:    #2c3a1a;
+  --text-muted:   #6b7555;
+  --shadow:       0 4px 20px rgba(58, 78, 38, 0.13);
+  --shadow-hover: 0 8px 32px rgba(58, 78, 38, 0.24);
+  --radius:       12px;
+  --transition:   0.3s ease;
+}
+
+/* ---- Reset & Base ---- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  background-color: var(--cream);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+/* ---- Section headings ---- */
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--olive-dark);
+  text-align: center;
+  margin-bottom: 0.4rem;
+}
+.section-subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--olive-light);
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+/* ---- Buttons ---- */
+.btn-olive {
+  background: var(--olive);
+  color: var(--white);
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.btn-olive:hover {
+  background: var(--olive-light);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(90, 110, 58, 0.4);
+}
+
+.btn-outline-cream {
+  background: transparent;
+  color: var(--white);
+  border: 2px solid rgba(255,255,255,0.65);
+  padding: 0.65rem 1.6rem;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.btn-outline-cream:hover {
+  background: rgba(255,255,255,0.18);
+  color: var(--white);
+  border-color: var(--white);
+}
+
+/* ================================================================
+   NAVBAR — Olive
+   ================================================================ */
+.navbar {
+  background: var(--olive-dark) !important;
+  padding: 0.9rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.22);
+}
+.navbar-brand { display: flex; align-items: center; gap: 0.6rem; }
+.brand-logo-icon { width: 44px; height: 44px; object-fit: cover; border-radius: 8px; background: var(--cream); padding: 2px; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.brand-name { font-size: 1.1rem; font-weight: 800; color: var(--cream-dark); letter-spacing: 2px; }
+.brand-tagline { font-size: 0.6rem; color: rgba(255,255,255,0.55); letter-spacing: 1px; text-transform: uppercase; }
+
+.navbar-nav .nav-link {
+  color: rgba(255,255,255,0.82) !important;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem !important;
+  border-radius: 8px;
+  transition: all var(--transition);
+}
+.navbar-nav .nav-link:hover { color: var(--white) !important; background: rgba(255,255,255,0.1); }
+.navbar-nav .nav-link.active {
+  background: var(--olive-light) !important;
+  color: var(--white) !important;
+  border-radius: 50px;
+}
+.navbar-toggler { border-color: rgba(255,255,255,0.4) !important; }
+.navbar-toggler-icon { filter: invert(1); }
+
+/* ================================================================
+   FOOTER — Olive Dark
+   ================================================================ */
+.site-footer {
+  background: var(--olive-dark);
+  color: rgba(255,255,255,0.8);
+  padding: 3rem 0 1.5rem;
+}
+.footer-desc { font-size: 0.88rem; margin-top: 0.6rem; color: rgba(255,255,255,0.6); line-height: 1.6; }
+.footer-heading { color: var(--olive-pale); font-weight: 700; font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 1rem; }
+.footer-links { list-style: none; padding: 0; }
+.footer-links li + li { margin-top: 0.5rem; }
+.footer-links a { color: rgba(255,255,255,0.68); font-size: 0.9rem; transition: color var(--transition); }
+.footer-links a:hover { color: var(--olive-pale); }
+.footer-social a {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border-radius: 50%;
+  background: rgba(255,255,255,0.1); color: var(--white);
+  font-size: 0.95rem; margin-right: 0.5rem; transition: all var(--transition);
+}
+.footer-social a:hover { background: var(--olive-light); transform: translateY(-2px); }
+.footer-bottom {
+  margin-top: 2rem; padding-top: 1.2rem;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  text-align: center; font-size: 0.82rem; color: rgba(255,255,255,0.45);
+}
+
+/* ================================================================
+   HOME PAGE — index.html
+   ================================================================ */
+
+/* Hero Carousel (only active/transitioning slide gets display:flex) */
+.hero-carousel { position: relative; }
+.hero-slide {
+  position: relative;
+  height: 85vh;
+  min-height: 520px;
+  background-size: cover;
+  background-position: center;
+}
+.carousel-item.active.hero-slide,
+.carousel-item-next.hero-slide,
+.carousel-item-prev.hero-slide {
+  display: flex;
+  align-items: center;
+}
+.hero-slide::before {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(to right, rgba(42,55,22,0.8) 45%, rgba(42,55,22,0.22));
+}
+.hero-content { position: relative; z-index: 2; color: var(--white); }
+.hero-badge {
+  display: inline-block; background: var(--olive-light);
+  color: var(--white); font-size: 0.75rem; font-weight: 700;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  padding: 0.3rem 0.9rem; border-radius: 50px; margin-bottom: 1rem;
+}
+.hero-title {
+  font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 800;
+  line-height: 1.15; margin-bottom: 0.8rem;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.35);
+}
+.hero-title span { color: var(--olive-pale); }
+.hero-subtitle { font-size: 1.1rem; opacity: 0.92; margin-bottom: 2rem; max-width: 480px; }
+
+.carousel-control-prev, .carousel-control-next {
+  width: 48px; height: 48px;
+  background: rgba(255,255,255,0.14); border: 2px solid rgba(255,255,255,0.4);
+  border-radius: 50%; top: 50%; transform: translateY(-50%);
+  opacity: 1; backdrop-filter: blur(4px);
+}
+.carousel-control-prev { left: 20px; }
+.carousel-control-next { right: 20px; }
+.carousel-indicators [data-bs-target] { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.5); border: none; }
+.carousel-indicators .active { background: var(--olive-pale); }
+
+/* Search */
+.search-section {
+  background: var(--white); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 1.6rem 2rem;
+  margin-top: -60px; position: relative; z-index: 10;
+}
+.search-section h5 { font-weight: 700; color: var(--olive-dark); margin-bottom: 1rem; font-size: 1.1rem; }
+.search-row { display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: flex-end; }
+.search-row .form-select, .search-row .form-control {
+  border: 1.5px solid var(--cream-dark); border-radius: 8px;
+  padding: 0.65rem 1rem; color: var(--text-dark);
+  font-size: 0.9rem; background: var(--cream); flex: 1; min-width: 150px;
+}
+.search-row .form-select:focus, .search-row .form-control:focus {
+  outline: none; border-color: var(--olive-light);
+  box-shadow: 0 0 0 3px rgba(90,110,58,0.15);
+}
+.search-btn {
+  background: var(--olive); color: var(--white); border: none;
+  padding: 0.7rem 1.8rem; border-radius: 8px;
+  font-weight: 600; cursor: pointer; transition: background var(--transition); white-space: nowrap;
+}
+.search-btn:hover { background: var(--olive-light); }
+
+/* Night Calculator */
+.calculator-card {
+  background: linear-gradient(135deg, var(--olive-dark), var(--olive));
+  color: var(--white); border-radius: var(--radius);
+  padding: 1.5rem 2rem; display: flex;
+  align-items: center; justify-content: space-between;
+  gap: 1rem; box-shadow: var(--shadow); margin-top: 1rem; flex-wrap: wrap;
+}
+.calc-left { display: flex; align-items: center; gap: 1rem; }
+.calc-icon { font-size: 2rem; background: rgba(255,255,255,0.1); padding: 0.7rem; border-radius: 10px; }
+.calc-info h6 { font-weight: 700; font-size: 1rem; margin-bottom: 0.1rem; }
+.calc-info p { font-size: 0.82rem; opacity: 0.75; margin: 0; }
+.calc-fields { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center; }
+.calc-fields input {
+  background: rgba(255,255,255,0.12); border: 1.5px solid rgba(255,255,255,0.3);
+  color: var(--white); border-radius: 8px; padding: 0.5rem 0.8rem;
+  font-size: 0.88rem; width: 145px;
+}
+.calc-fields input::placeholder { color: rgba(255,255,255,0.55); }
+.calc-fields input:focus { outline: none; border-color: var(--olive-pale); }
+#calc-result {
+  background: rgba(214,228,190,0.2); border: 1px solid var(--olive-pale);
+  border-radius: 8px; padding: 0.4rem 1rem;
+  font-weight: 700; font-size: 0.9rem; min-width: 140px;
+  text-align: center; color: var(--olive-pale); display: none;
+}
+
+/* Destinations Strip */
+.destinations-section { padding: 4rem 0; }
+.dest-card {
+  background: var(--white); border-radius: var(--radius);
+  overflow: hidden; box-shadow: var(--shadow);
+  transition: transform var(--transition), box-shadow var(--transition); cursor: pointer;
+}
+.dest-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
+.dest-card-img { width: 100%; height: 165px; object-fit: cover; transition: transform 0.4s ease; }
+.dest-card:hover .dest-card-img { transform: scale(1.06); }
+.dest-card-body { padding: 0.95rem 1.1rem; }
+.dest-city { font-weight: 700; font-size: 1rem; color: var(--olive-dark); }
+.dest-landmark { font-size: 0.76rem; color: var(--olive); font-weight: 600; margin-bottom: 0.25rem; }
+.dest-rating { color: var(--olive-light); font-size: 0.85rem; }
+.dest-hotels { font-size: 0.8rem; color: var(--text-muted); }
+
+/* Perks */
+.perks-section { background: var(--white); padding: 3rem 0; }
+.perk-item { text-align: center; padding: 1.5rem 1rem; }
+.perk-icon { font-size: 2.4rem; color: var(--olive-light); margin-bottom: 0.8rem; }
+.perk-title { font-weight: 700; color: var(--olive-dark); font-size: 0.95rem; }
+.perk-desc { font-size: 0.82rem; color: var(--text-muted); }
+
+/* ================================================================
+   DESTINATIONS PAGE
+   ================================================================ */
+.page-hero {
+  background: linear-gradient(135deg, var(--olive-dark) 55%, var(--olive));
+  color: var(--white); padding: 4rem 0 3rem;
+  text-align: center; position: relative; overflow: hidden;
+}
+.page-hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: url('../images/islamabad.jpg') center/cover no-repeat;
+  opacity: 0.14;
+}
+.page-hero h1 { font-size: 2.8rem; font-weight: 800; position: relative; z-index: 1; }
+.page-hero p { font-size: 1.1rem; opacity: 0.85; position: relative; z-index: 1; max-width: 540px; margin: 0.5rem auto 0; }
+
+.dest-grid-section { padding: 4rem 0; }
+.dest-grid-card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: transform var(--transition), box-shadow var(--transition); height: 100%; }
+.dest-grid-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
+.dest-grid-img { width: 100%; height: 220px; object-fit: cover; }
+.dest-grid-body { padding: 1.2rem 1.4rem 1.5rem; }
+.dest-grid-city { font-size: 1.2rem; font-weight: 700; color: var(--olive-dark); margin-bottom: 0.2rem; }
+.dest-grid-stars { color: var(--olive-light); font-size: 0.95rem; }
+.dest-grid-rating-num { font-size: 0.82rem; color: var(--text-muted); margin-left: 0.3rem; }
+.dest-grid-desc { font-size: 0.88rem; color: var(--text-muted); margin: 0.6rem 0 1rem; line-height: 1.55; }
+.dest-grid-meta { display: flex; gap: 0.75rem; flex-wrap: wrap; font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1.2rem; }
+.dest-grid-meta span { display: flex; align-items: center; gap: 0.3rem; }
+
+.btn-view-hotels {
+  background: var(--olive); color: var(--white); border: none;
+  padding: 0.6rem 1.5rem; border-radius: 50px; font-weight: 600;
+  font-size: 0.88rem; cursor: pointer; transition: background var(--transition);
+  display: inline-flex; align-items: center; gap: 0.4rem; width: 100%; justify-content: center;
+}
+.btn-view-hotels:hover { background: var(--olive-light); }
+
+.discover-banner {
+  background: linear-gradient(135deg, var(--olive-dark), var(--olive));
+  border-radius: var(--radius); padding: 3rem 2.5rem;
+  color: var(--white); display: flex; align-items: center;
+  justify-content: space-between; gap: 2rem; flex-wrap: wrap; margin-bottom: 4rem;
+}
+.discover-banner h3 { font-size: 1.8rem; font-weight: 800; margin-bottom: 0.4rem; }
+.discover-banner p { opacity: 0.8; font-size: 0.95rem; }
+
+/* ================================================================
+   CONTACT PAGE
+   ================================================================ */
+.contact-info-card {
+  background: var(--white); border-radius: var(--radius); padding: 1.8rem;
+  box-shadow: var(--shadow); display: flex; align-items: flex-start;
+  gap: 1.2rem; transition: transform var(--transition);
+}
+.contact-info-card:hover { transform: translateY(-3px); }
+.contact-info-icon {
+  font-size: 1.5rem; color: var(--olive-light);
+  background: rgba(90,110,58,0.1); padding: 0.8rem;
+  border-radius: 10px; flex-shrink: 0;
+}
+.contact-info-title { font-weight: 700; color: var(--olive-dark); margin-bottom: 0.2rem; }
+.contact-info-text { font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; }
+
+.contact-form-card { background: var(--white); border-radius: var(--radius); padding: 2.5rem; box-shadow: var(--shadow); }
+.contact-form-card h3 { font-weight: 700; color: var(--olive-dark); margin-bottom: 1.6rem; display: flex; align-items: center; gap: 0.6rem; }
+
+.form-label { font-weight: 600; font-size: 0.88rem; color: var(--olive-dark); }
+.form-control, .form-select {
+  border: 1.5px solid var(--cream-dark); border-radius: 8px;
+  padding: 0.7rem 1rem; color: var(--text-dark);
+  background: var(--cream); font-size: 0.9rem;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--olive-light);
+  box-shadow: 0 0 0 3px rgba(90,110,58,0.15);
+  background: var(--white);
+}
+.form-control.is-invalid { border-color: #dc3545; }
+.invalid-feedback { font-size: 0.8rem; }
+
+.social-follow-card { background: var(--white); border-radius: var(--radius); padding: 1.8rem; box-shadow: var(--shadow); }
+.social-follow-card h5 { font-weight: 700; color: var(--olive-dark); margin-bottom: 1rem; }
+.social-btn {
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.7rem 1.2rem; border-radius: 8px; font-weight: 600;
+  font-size: 0.9rem; cursor: pointer; border: none; margin-bottom: 0.6rem;
+  width: 100%; transition: opacity var(--transition), transform var(--transition); color: var(--white);
+}
+.social-btn:hover { opacity: 0.9; transform: translateX(3px); }
+.social-fb  { background: #1877f2; }
+.social-ig  { background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); }
+.social-yt  { background: #ff0000; }
+
+/* FAQ */
+.faq-section { padding: 4rem 0; }
+.accordion-item { border: 1.5px solid var(--cream-dark); border-radius: var(--radius) !important; margin-bottom: 0.8rem; overflow: hidden; }
+.accordion-button { font-weight: 600; color: var(--olive-dark); background: var(--white); font-size: 0.95rem; }
+.accordion-button:not(.collapsed) { background: var(--cream-mid); color: var(--olive-dark); box-shadow: none; }
+.accordion-button:focus { box-shadow: 0 0 0 3px rgba(90,110,58,0.15); }
+
+/* Toast */
+#toast-container { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 9999; }
+.toast-msg {
+  background: var(--olive-dark); color: var(--white);
+  padding: 1rem 1.5rem; border-radius: 10px; box-shadow: var(--shadow-hover);
+  font-weight: 600; animation: slideInUp 0.3s ease;
+  display: flex; align-items: center; gap: 0.6rem; font-size: 0.95rem;
+  margin-top: 0.6rem;
+}
+@keyframes slideInUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* ================================================================
+   RESPONSIVE
+   ================================================================ */
+@media (max-width: 991px) {
+  .hero-slide { height: 70vh; }
+  .search-section { margin-top: 1rem; border-radius: var(--radius); }
+  .calculator-card { flex-direction: column; }
+}
+@media (max-width: 767px) {
+  .hero-slide { height: 60vh; min-height: 400px; }
+  .hero-title { font-size: 2rem; }
+  .search-row .form-select, .search-row .form-control { min-width: 100%; }
+  .search-btn { width: 100%; justify-content: center; }
+  .section-title { font-size: 1.6rem; }
+  .discover-banner { text-align: center; justify-content: center; }
+  .page-hero h1 { font-size: 2rem; }
+  .contact-form-card { padding: 1.5rem; }
+}
+@media (max-width: 575px) {
+  .hero-slide { height: 55vh; }
+  .navbar-brand .brand-tagline { display: none; }
+  .calculator-card { padding: 1.2rem; }
+  .calc-fields input { width: 100%; }
 }

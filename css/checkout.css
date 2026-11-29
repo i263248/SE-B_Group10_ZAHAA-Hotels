@@ -1,0 +1,287 @@
+/* ==========================================================================
+   ZAHAA Hotels — Checkout Page Stylesheet (css/checkout.css)
+   Loaded after ../css/style.css; uses global CSS variables & shared classes
+   from css/style.css (.zahaa-card, .btn-zahaa-primary, .btn-filter,
+   .zahaa-promo-box, etc.).
+   ========================================================================== */
+
+:root {
+  --zahaa-error: #B43838;
+  --zahaa-success: #2F6B3B;
+}
+
+/* ==========================================================================
+   Step Progress Indicator
+   ========================================================================== */
+.step-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.step-pill {
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.45rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid var(--zahaa-border);
+  background-color: var(--zahaa-card);
+  color: var(--zahaa-text-muted);
+  white-space: nowrap;
+  text-decoration: none;
+  transition: var(--zahaa-transition);
+}
+
+a.step-pill:hover {
+  color: var(--zahaa-olive);
+  border-color: var(--zahaa-olive);
+}
+
+.step-pill.active {
+  background-color: var(--zahaa-olive);
+  border-color: var(--zahaa-olive);
+  color: var(--zahaa-card);
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(74, 83, 53, 0.2);
+}
+
+.step-arrow {
+  color: var(--zahaa-text-muted);
+  font-size: 0.9rem;
+  user-select: none;
+}
+
+/* ==========================================================================
+   Checkout Cards, Form Controls & Validation States (extends .zahaa-card)
+   ========================================================================== */
+.checkout-card {
+  padding: 1.65rem 1.4rem;
+  height: auto;
+}
+
+.checkout-card:hover {
+  transform: none;
+}
+
+@media (min-width: 768px) {
+  .checkout-card {
+    padding: 2rem 2.15rem;
+  }
+}
+
+.checkout-section-title {
+  font-weight: 700;
+  font-size: 1.32rem;
+  color: var(--zahaa-text);
+}
+
+.checkout-divider {
+  border-top: 1px solid var(--zahaa-border-soft);
+  margin: 1.5rem 0;
+}
+
+.zahaa-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--zahaa-text);
+  margin-bottom: 0.35rem;
+}
+
+.zahaa-input {
+  background-color: var(--zahaa-card);
+  color: var(--zahaa-text);
+  border: 1px solid var(--zahaa-border);
+  border-radius: var(--zahaa-radius-sm);
+  padding: 0.62rem 0.88rem;
+  font-size: 0.95rem;
+  transition: var(--zahaa-transition);
+}
+
+.zahaa-input:focus {
+  background-color: #ffffff;
+  color: var(--zahaa-text);
+  border-color: var(--zahaa-olive);
+  box-shadow: 0 0 0 0.2rem rgba(74, 83, 53, 0.18);
+}
+
+.zahaa-input.is-invalid {
+  border-color: var(--zahaa-error);
+  background-color: rgba(180, 56, 56, 0.03);
+}
+
+.zahaa-input.is-invalid:focus {
+  box-shadow: 0 0 0 0.2rem rgba(180, 56, 56, 0.2);
+}
+
+.error-message {
+  color: var(--zahaa-error);
+  font-size: 0.81rem;
+  font-weight: 500;
+  margin-top: 0.3rem;
+  min-height: 1.15em;
+}
+
+/* Live Visual Card Validation Badge */
+.card-status-badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--zahaa-border);
+  background-color: var(--zahaa-bg);
+  color: var(--zahaa-text-muted);
+  white-space: nowrap;
+}
+
+.card-status-badge.valid {
+  background-color: rgba(47, 107, 59, 0.12);
+  border-color: var(--zahaa-success);
+  color: var(--zahaa-success);
+}
+
+.card-status-badge.invalid {
+  background-color: rgba(180, 56, 56, 0.1);
+  border-color: var(--zahaa-error);
+  color: var(--zahaa-error);
+}
+
+/* Error State Alert Box with Retry Button */
+.card-error-alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  background-color: rgba(180, 56, 56, 0.09);
+  border: 1px solid var(--zahaa-error);
+  border-left: 4px solid var(--zahaa-error);
+  border-radius: var(--zahaa-radius-md);
+  padding: 0.85rem 1rem;
+  color: var(--zahaa-error);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.btn-retry-card {
+  background-color: var(--zahaa-error);
+  border: none;
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: var(--zahaa-transition);
+}
+
+.btn-retry-card:hover,
+.btn-retry-card:focus {
+  background-color: #932B2B;
+  color: #ffffff;
+}
+
+/* Success State Confirmation Banner */
+.payment-success-banner {
+  background-color: rgba(47, 107, 59, 0.12);
+  border: 1px solid var(--zahaa-success);
+  border-left: 4px solid var(--zahaa-success);
+  border-radius: var(--zahaa-radius-md);
+  padding: 0.95rem 1.1rem;
+  color: var(--zahaa-success);
+  font-weight: 600;
+  font-size: 0.94rem;
+}
+
+/* Right Column: Stay Meta & Fare Breakdown */
+.stay-meta-box {
+  background-color: var(--zahaa-bg);
+  border: 1px solid var(--zahaa-border);
+  border-radius: var(--zahaa-radius-md);
+  padding: 1rem 1.1rem;
+}
+
+.stay-meta-suite {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.08rem;
+  color: var(--zahaa-text);
+  margin-bottom: 0.35rem;
+}
+
+.stay-meta-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.86rem;
+  color: var(--zahaa-text-muted);
+  padding: 0.18rem 0;
+}
+
+.fare-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.92rem;
+  color: var(--zahaa-text);
+  padding: 0.28rem 0;
+}
+
+.fare-row.discount {
+  color: var(--zahaa-success);
+  font-weight: 600;
+}
+
+.fare-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+  margin-top: 0.5rem;
+  border-top: 1px solid var(--zahaa-border);
+}
+
+.fare-total-label {
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--zahaa-text);
+}
+
+.fare-total-amount {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.45rem;
+  color: var(--zahaa-olive);
+}
+
+/* Promo Code Box (extends .zahaa-promo-box from css/style.css) */
+.checkout-promo-box {
+  display: block;
+  padding: 0.95rem 1.05rem;
+}
+
+.promo-feedback {
+  font-size: 0.82rem;
+  font-weight: 500;
+  margin-top: 0.45rem;
+  min-height: 1.15em;
+}
+
+.promo-feedback.success {
+  color: var(--zahaa-success);
+}
+
+.promo-feedback.error {
+  color: var(--zahaa-error);
+}
+
+.btn-zahaa-primary:disabled {
+  background-color: var(--zahaa-text-muted);
+  border-color: var(--zahaa-text-muted);
+  transform: none;
+  box-shadow: none;
+}

@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore ZAHAA Hotels seasonal deals, weekend packages, family stays, honeymoon escapes, and verified guest reviews.">
+  <title>Deals &amp; Reviews | ZAHAA Hotels</title>
+
+  <!-- Google Fonts (with graceful serif/sans system fallbacks in css/style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- ZAHAA Hotels Custom Stylesheet -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       Top Navigation Bar
+       ===================================================================== -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg zahaa-navbar" aria-label="Primary Navigation">
+      <div class="container">
+        <!-- Brand Logo -->
+        <a class="zahaa-brand" href="../index.html" aria-label="ZAHAA Hotels Home">
+          <img src="../images/logo.jpeg" alt="ZAHAA Hotels emblem" class="zahaa-navbar-logo">
+          <span class="zahaa-brand-text">
+            <span class="zahaa-brand-title">ZAHAA</span>
+            <span class="zahaa-brand-sub">HOTELS</span>
+          </span>
+        </a>
+
+        <!-- Mobile Profile & Hamburger Controls -->
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+          <a href="#guest-profile" class="zahaa-profile-btn" aria-label="Guest Profile" title="Guest Profile">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </a>
+          <button class="navbar-toggler zahaa-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#zahaaMainNav" aria-controls="zahaaMainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Collapsible Navigation Links -->
+        <div class="collapse navbar-collapse" id="zahaaMainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="hotels.html">Stays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link active" aria-current="page" href="packages.html">Deals</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="booking.html">Booking</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link zahaa-nav-link" href="reviews.html">Reviews</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link zahaa-nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+              <ul class="dropdown-menu dropdown-menu-end zahaa-dropdown-menu">
+                <li><a class="dropdown-item" href="calculator.html">Calculator</a></li>
+                <li><a class="dropdown-item" href="destinations.html">Destinations</a></li>
+                <li><a class="dropdown-item" href="wishlist.html">Wishlist</a></li>
+                <li><a class="dropdown-item" href="dashboard.html">Dashboard</a></li>
+                <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+                <li><a class="dropdown-item" href="auth.html">Login</a></li>
+              </ul>
+            </li>
+          </ul>
+
+          <!-- Desktop User Profile Icon -->
+          <div class="d-none d-lg-flex align-items-center">
+            <a href="#guest-profile" class="zahaa-profile-btn" aria-label="Guest Profile" title="Guest Profile">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         (1) Centered Page Header
+         =================================================================== -->
+    <section class="page-hero-header text-center">
+      <div class="container">
+        <h1 class="page-hero-title">Deals &amp; Reviews</h1>
+        <p class="page-hero-subtitle">Save more. Stay better.</p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         (2) Olive-Green Featured Carousel Banner
+         =================================================================== -->
+    <section class="pb-2" aria-label="Featured Hotel Deals">
+      <div class="container">
+        <div id="featuredDealsCarousel" class="carousel slide featured-deals-carousel" data-bs-ride="carousel" data-bs-interval="6500">
+          <!-- Indicator Dots -->
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#featuredDealsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1: Weekend Deals in Islamabad &amp; Lahore"></button>
+            <button type="button" data-bs-target="#featuredDealsCarousel" data-bs-slide-to="1" aria-label="Slide 2: Murree &amp; Swat Weekend Stays"></button>
+            <button type="button" data-bs-target="#featuredDealsCarousel" data-bs-slide-to="2" aria-label="Slide 3: Hunza &amp; Naran Weekend Escapes"></button>
+          </div>
+
+          <div class="carousel-inner">
+            <!-- Slide 1: Featured Weekend Deal -->
+            <div class="carousel-item active">
+              <div class="carousel-slide-body">
+                <div class="row align-items-center g-4">
+                  <div class="col-12 col-lg-7">
+                    <div class="deal-percent-badge">
+                      <span class="deal-percent-icon" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                          <line x1="19" y1="5" x2="5" y2="19"></line>
+                          <circle cx="6.5" cy="6.5" r="2.5"></circle>
+                          <circle cx="17.5" cy="17.5" r="2.5"></circle>
+                        </svg>
+                      </span>
+                      <span>Flash Offer &bull; Up to 30% Off</span>
+                    </div>
+
+                    <h2 class="banner-deal-title">Weekend Deals — Save up to 30% on stays this weekend!</h2>
+                    <p class="banner-deal-desc">Unwind across our signature properties in Islamabad, Lahore, and Murree with complimentary breakfast and late Sunday checkout.</p>
+
+                    <!-- Live Flash-Deal Countdown Timer -->
+                    <div class="countdown-wrapper" aria-live="polite">
+                      <div class="countdown-label">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <circle cx="12" cy="12" r="10"></circle>
+                          <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                        <span>Flash Deal Ends In</span>
+                      </div>
+                      <div class="countdown-grid" id="flash-countdown">
+                        <div class="countdown-box">
+                          <span class="countdown-value" id="cd-hours">14</span>
+                          <span class="countdown-unit">Hours</span>
+                        </div>
+                        <span class="countdown-sep" aria-hidden="true">:</span>
+                        <div class="countdown-box">
+                          <span class="countdown-value" id="cd-minutes">38</span>
+                          <span class="countdown-unit">Mins</span>
+                        </div>
+                        <span class="countdown-sep" aria-hidden="true">:</span>
+                        <div class="countdown-box">
+                          <span class="countdown-value" id="cd-seconds">45</span>
+                          <span class="countdown-unit">Secs</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <a href="#deals-section" class="btn btn-zahaa-cream">Explore Weekend Deals</a>
+                  </div>
+
+                  <div class="col-12 col-lg-5">
+                    <div class="banner-image-frame">
+                      <img src="../images/weekend-suite.jpg" alt="Sunlit ZAHAA Hotels luxury king suite with warm beige linen and olive wood accents">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2: Murree & Swat Weekend Escape -->
+            <div class="carousel-item">
+              <div class="carousel-slide-body">
+                <div class="row align-items-center g-4">
+                  <div class="col-12 col-lg-7">
+                    <div class="deal-percent-badge">
+                      <span class="deal-percent-icon" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                          <line x1="19" y1="5" x2="5" y2="19"></line>
+                          <circle cx="6.5" cy="6.5" r="2.5"></circle>
+                          <circle cx="17.5" cy="17.5" r="2.5"></circle>
+                        </svg>
+                      </span>
+                      <span>Weekend Hill Escape &bull; 25% Off</span>
+                    </div>
+
+                    <h2 class="banner-deal-title">Murree &amp; Swat Weekend Stays — Complimentary breakfast &amp; valley views</h2>
+                    <p class="banner-deal-desc">Trade city noise for pine-scented mornings with spacious weekend suites, heated lounges, and evening chai service.</p>
+
+                    <div class="countdown-wrapper">
+                      <div class="countdown-label">
+                        <span>Featured Weekend Offer &bull; Friday to Sunday</span>
+                      </div>
+                    </div>
+
+                    <a href="#deals-section" class="btn btn-zahaa-cream">View Weekend Packages</a>
+                  </div>
+
+                  <div class="col-12 col-lg-5">
+                    <div class="banner-image-frame">
+                      <img src="../images/family-suite.jpg" alt="Spacious ZAHAA Hotels suite with two plush beds and forest view">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3: Hunza & Naran Weekend Retreat -->
+            <div class="carousel-item">
+              <div class="carousel-slide-body">
+                <div class="row align-items-center g-4">
+                  <div class="col-12 col-lg-7">
+                    <div class="deal-percent-badge">
+                      <span class="deal-percent-icon" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                          <line x1="19" y1="5" x2="5" y2="19"></line>
+                          <circle cx="6.5" cy="6.5" r="2.5"></circle>
+                          <circle cx="17.5" cy="17.5" r="2.5"></circle>
+                        </svg>
+                      </span>
+                      <span>Northern Weekend Retreat &bull; 20% Off</span>
+                    </div>
+
+                    <h2 class="banner-deal-title">Hunza &amp; Naran Weekend Suites — Golden-hour terrace dining included</h2>
+                    <p class="banner-deal-desc">Book a Friday-to-Sunday mountain retreat and enjoy private terrace dinners overlooking snow-capped peaks.</p>
+
+                    <div class="countdown-wrapper">
+                      <div class="countdown-label">
+                        <span>Limited Weekend Availability &bull; Instant Confirmation</span>
+                      </div>
+                    </div>
+
+                    <a href="#deals-section" class="btn btn-zahaa-cream">Browse All Deals</a>
+                  </div>
+
+                  <div class="col-12 col-lg-5">
+                    <div class="banner-image-frame">
+                      <img src="../images/honeymoon-suite.jpg" alt="ZAHAA Hotels luxury northern suite with canopy drapes at golden hour">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel Navigation Arrows -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#featuredDealsCarousel" data-bs-slide="prev" aria-label="Previous featured deal">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#featuredDealsCarousel" data-bs-slide="next" aria-label="Next featured deal">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         (3) Filter Buttons & Dynamic Deals Grid Container
+         =================================================================== -->
+    <section id="deals-section" class="deals-filter-section" aria-label="Filter Hotel Packages">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mb-4">
+          <div>
+            <h2 class="section-heading">Curated Stay Packages</h2>
+            <p class="section-subtitle">Select a category to browse seasonal offers tailored to your trip.</p>
+          </div>
+
+          <div class="filter-btn-group" role="group" aria-label="Deal category filters">
+            <button type="button" class="btn btn-filter active" data-filter="all" aria-pressed="true">All Deals</button>
+            <button type="button" class="btn btn-filter" data-filter="weekend" aria-pressed="false">Weekend Stays</button>
+            <button type="button" class="btn btn-filter" data-filter="family" aria-pressed="false">Family Packages</button>
+            <button type="button" class="btn btn-filter" data-filter="honeymoon" aria-pressed="false">Honeymoon</button>
+          </div>
+        </div>
+
+        <!-- Empty container populated dynamically by JavaScript -->
+        <div id="deals-grid" class="row g-4"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         (4) Guest Reviews Preview Section
+         =================================================================== -->
+    <section class="reviews-preview-section" aria-label="Guest Reviews Preview">
+      <div class="container">
+        <div class="d-flex flex-column flex-sm-row align-items-sm-end justify-content-between gap-3 mb-4">
+          <div>
+            <h2 class="section-heading">Guest Reviews</h2>
+            <p class="section-subtitle">See what our guests have to say!</p>
+          </div>
+          <div>
+            <a href="reviews.html" class="view-all-link">View All &rarr;</a>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Review Card 1: Ayesha Khan -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="review-card">
+              <div>
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <p class="review-quote">"We booked the Islamabad weekend suite at 30% off and every detail felt effortless—spotless linen, quiet Margalla views, and freshly brewed Kashmiri chai at breakfast."</p>
+              </div>
+              <div class="d-flex align-items-center gap-3 mt-4 pt-3 border-top border-light-subtle">
+                <span class="review-avatar" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="review-guest-name">Ayesha Khan</h3>
+                  <div class="review-guest-meta">Islamabad &bull; Weekend Stay</div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Review Card 2: Ali Raza -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="review-card">
+              <div>
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <p class="review-quote">"The Family Package in Lahore was brilliant value. Having connecting rooms and complimentary kids' meals saved us hours of planning and kept everyone comfortable."</p>
+              </div>
+              <div class="d-flex align-items-center gap-3 mt-4 pt-3 border-top border-light-subtle">
+                <span class="review-avatar" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="review-guest-name">Ali Raza</h3>
+                  <div class="review-guest-meta">Lahore &bull; Family Package</div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Review Card 3: Sara Ahmed -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="review-card">
+              <div>
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <p class="review-quote">"Our honeymoon retreat at ZAHAA Murree exceeded every expectation. Warm hospitality, serene hillside views, and transparent pricing with zero hidden charges."</p>
+              </div>
+              <div class="d-flex align-items-center gap-3 mt-4 pt-3 border-top border-light-subtle">
+                <span class="review-avatar" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="review-guest-name">Sara Ahmed</h3>
+                  <div class="review-guest-meta">Murree Hills &bull; Honeymoon Suite</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       Consistent Footer
+       ===================================================================== -->
+  <footer class="zahaa-footer">
+    <div class="container">
+      <div class="row g-4 justify-content-between">
+        <div class="col-12 col-lg-4">
+          <a href="../index.html" class="zahaa-footer-brand mb-3" aria-label="ZAHAA Hotels Home">
+            <img src="../images/logo.jpeg" alt="ZAHAA Hotels emblem" class="zahaa-footer-logo">
+            <span class="zahaa-brand-text">
+              <span class="zahaa-brand-title">ZAHAA</span>
+              <span class="zahaa-brand-sub">HOTELS</span>
+            </span>
+          </a>
+          <p class="zahaa-footer-desc mb-0">Thoughtfully curated stays across Pakistan blending warm hospitality, serene interiors, and transparent seasonal value.</p>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="zahaa-footer-heading">Explore</h4>
+          <ul class="zahaa-footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="hotels.html">Stays</a></li>
+            <li><a href="packages.html">Deals</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="calculator.html">Calculator</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h4 class="zahaa-footer-heading">Destinations</h4>
+          <ul class="zahaa-footer-links">
+            <li><a href="hotels.html">Islamabad &amp; Margalla</a></li>
+            <li><a href="hotels.html">Lahore Heritage District</a></li>
+            <li><a href="hotels.html">Murree Pine Ridge</a></li>
+            <li><a href="hotels.html">Karachi Clifton Coast</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-4 col-lg-3">
+          <h4 class="zahaa-footer-heading">Guest Support</h4>
+          <ul class="zahaa-footer-links">
+            <li>reservations@zahaahotels.pk</li>
+            <li>+92 (51) 111-924-22</li>
+            <li>24/7 Concierge &amp; Booking Desk</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="zahaa-footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <span>&copy; 2026 ZAHAA Hotels. All rights reserved.</span>
+        <span>Save more. Stay better.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       Claim Deal Promo Code Modal
+       ===================================================================== -->
+  <div class="modal fade" id="claimDealModal" tabindex="-1" aria-labelledby="claimModalDealTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content zahaa-modal-content">
+        <div class="modal-header zahaa-modal-header">
+          <div>
+            <p class="small text-uppercase mb-1 opacity-75">ZAHAA Exclusive Offer</p>
+            <h2 class="modal-title" id="claimModalDealTitle">Deal Claimed</h2>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="mb-3 fw-medium" id="claimModalDealMeta"></p>
+          <div class="zahaa-promo-box mb-3">
+            <div>
+              <span class="d-block small text-uppercase text-muted">Promo Code</span>
+              <span class="zahaa-promo-code" id="claimModalPromoCode">ZAHAA30</span>
+            </div>
+            <button type="button" class="btn btn-zahaa-primary btn-sm" id="copyPromoCodeBtn">Copy Code</button>
+          </div>
+          <p class="small text-muted mb-0" id="claimSavedStatus">Apply this code at checkout or in the Stay Cost Calculator.</p>
+        </div>
+        <div class="modal-footer border-0 pt-0 px-4 pb-4">
+          <button type="button" class="btn btn-filter" data-bs-dismiss="modal">Close</button>
+          <a href="calculator.html" class="btn btn-filter">Estimate Stay Cost</a>
+          <a href="booking.html" id="claimModalBookBtn" class="btn btn-zahaa-primary">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- ZAHAA Hotels Deals & Packages Script -->
+  <script src="../js/packages.js"></script>
+</body>
+</html>

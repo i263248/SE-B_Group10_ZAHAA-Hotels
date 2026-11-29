@@ -1,0 +1,245 @@
+/* ==========================================================================
+   ZAHAA Hotels — Confirmation Page Stylesheet (css/confirmation.css)
+   Loaded after ../css/style.css; uses global CSS variables & shared classes
+   from css/style.css (.zahaa-card, .btn-zahaa-primary, .btn-filter,
+   .zahaa-promo-box, .zahaa-promo-code, etc.).
+   ========================================================================== */
+
+:root {
+  --zahaa-success: #2F6B3B;
+}
+
+/* ==========================================================================
+   Step Progress Indicator
+   ========================================================================== */
+.step-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.step-pill {
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.45rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid var(--zahaa-border);
+  background-color: var(--zahaa-card);
+  color: var(--zahaa-text-muted);
+  white-space: nowrap;
+  text-decoration: none;
+  transition: var(--zahaa-transition);
+}
+
+a.step-pill:hover {
+  color: var(--zahaa-olive);
+  border-color: var(--zahaa-olive);
+}
+
+.step-pill.active {
+  background-color: var(--zahaa-olive);
+  border-color: var(--zahaa-olive);
+  color: var(--zahaa-card);
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(74, 83, 53, 0.2);
+}
+
+.step-arrow {
+  color: var(--zahaa-text-muted);
+  font-size: 0.9rem;
+  user-select: none;
+}
+
+/* ==========================================================================
+   Confirmation Receipt Card (extends .zahaa-card)
+   ========================================================================== */
+.confirmation-card {
+  max-width: 780px;
+  width: 100%;
+  padding: 1.85rem 1.4rem;
+  height: auto;
+}
+
+.confirmation-card:hover {
+  transform: none;
+}
+
+@media (min-width: 768px) {
+  .confirmation-card {
+    padding: 2.4rem 2.65rem;
+  }
+}
+
+.confirmation-icon-circle {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: rgba(47, 107, 59, 0.12);
+  border: 1.5px solid var(--zahaa-success);
+  color: var(--zahaa-success);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.9rem;
+}
+
+.confirmation-title {
+  font-size: clamp(1.5rem, 2.5vw, 1.95rem);
+  font-weight: 700;
+  color: var(--zahaa-text);
+  margin-bottom: 0.35rem;
+}
+
+.confirmation-subtitle {
+  color: var(--zahaa-text-muted);
+  font-size: 0.96rem;
+}
+
+/* Paid Status Badge */
+.badge-paid {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: rgba(47, 107, 59, 0.12);
+  border: 1px solid var(--zahaa-success);
+  color: var(--zahaa-success);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.42rem 1rem;
+  border-radius: 999px;
+}
+
+/* Preview Notice when opened directly without localStorage */
+.confirmation-preview-notice {
+  background-color: var(--zahaa-bg);
+  border: 1px solid var(--zahaa-border);
+  border-left: 4px solid var(--zahaa-olive);
+  border-radius: var(--zahaa-radius-sm);
+  padding: 0.75rem 1rem;
+  font-size: 0.88rem;
+  color: var(--zahaa-text-muted);
+}
+
+/* Reservation Summary Details Grid */
+.confirmation-details-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+@media (min-width: 576px) {
+  .confirmation-details-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.confirmation-detail-box {
+  background-color: var(--zahaa-bg);
+  border: 1px solid var(--zahaa-border);
+  border-radius: var(--zahaa-radius-sm);
+  padding: 0.85rem 1rem;
+}
+
+.confirmation-detail-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--zahaa-text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.confirmation-detail-value {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--zahaa-text);
+}
+
+/* Itemized Receipt Breakdown */
+.receipt-breakdown-box {
+  background-color: var(--zahaa-bg);
+  border: 1px solid var(--zahaa-border);
+  border-left: 4px solid var(--zahaa-olive);
+  border-radius: var(--zahaa-radius-md);
+  padding: 1.15rem 1.25rem;
+}
+
+.receipt-breakdown-heading {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--zahaa-text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.93rem;
+  color: var(--zahaa-text);
+  padding: 0.24rem 0;
+}
+
+.receipt-row.discount {
+  color: var(--zahaa-success);
+  font-weight: 600;
+}
+
+.receipt-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+  margin-top: 0.55rem;
+  border-top: 1px solid var(--zahaa-border);
+}
+
+.receipt-total-label {
+  font-weight: 700;
+  font-size: 1.04rem;
+  color: var(--zahaa-text);
+}
+
+.receipt-total-value {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--zahaa-olive);
+}
+
+/* Print Receipt Styles */
+@media print {
+  header,
+  footer,
+  .step-indicator,
+  .confirmation-actions,
+  .confirmation-preview-notice {
+    display: none !important;
+  }
+
+  body {
+    background-color: #ffffff !important;
+  }
+
+  .page-hero-header {
+    padding: 0.5rem 0 1rem !important;
+  }
+
+  .confirmation-card {
+    box-shadow: none !important;
+    border: 1px solid #cccccc !important;
+    padding: 1.25rem !important;
+    max-width: 100% !important;
+  }
+}

@@ -1,0 +1,992 @@
+
+/* ========================================
+   ZAHAA HOTELS - MAIN STYLESHEET
+   Colour Theme: Muted Olive & Green
+======================================== */
+
+/* ---------- Colour Variables ---------- */
+
+:root {
+    --primary: #697653;
+    --dark-green: #354B38;
+    --sage: #A3AD8B;
+    --cream: #F4F2E9;
+    --white: #FFFFFF;
+    --text: #333A32;
+    --muted: #777D70;
+    --border: #DDE0D4;
+    --danger: #B94A48;
+
+    /* Additional theme variables used by the newer homepage */
+    --olive-light: #A3AD8B;
+    --olive-pale: #F4F2E9;
+}
+
+/* ---------- Global Reset ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    background-color: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* ---------- Navigation ---------- */
+
+nav {
+    background-color: var(--dark-green);
+    color: var(--white);
+}
+
+.navbar {
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.navbar .logo {
+    color: var(--white);
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.brand-logo-icon {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-name {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--white);
+}
+
+.brand-tagline {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--sage);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: var(--white);
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--sage);
+}
+
+.navbar .nav-link {
+    color: var(--white);
+    padding: 8px 14px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--sage);
+}
+
+.nav-links a.active {
+    color: var(--sage);
+    font-weight: 600;
+}
+
+.nav-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.nav-dropdown-toggle {
+    background: transparent;
+    color: var(--white);
+    border: none;
+    padding: 6px 10px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    border-radius: 6px;
+}
+
+.nav-dropdown-toggle:hover,
+.nav-dropdown-toggle.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--sage);
+}
+
+.nav-dropdown-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: calc(100% + 6px);
+    min-width: 195px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(53, 75, 56, 0.16);
+    padding: 6px;
+    list-style: none;
+    z-index: 1000;
+}
+
+.nav-dropdown.open .nav-dropdown-menu {
+    display: block;
+}
+
+.nav-dropdown-menu li a {
+    display: block;
+    padding: 8px 14px;
+    color: var(--text);
+    border-radius: 6px;
+    font-size: 0.92rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-dropdown-menu li a:hover {
+    background-color: var(--cream);
+    color: var(--dark-green);
+}
+
+.nav-dropdown-menu li a.active {
+    background-color: var(--primary);
+    color: var(--white);
+    font-weight: 600;
+}
+
+/* ---------- Buttons ---------- */
+
+button,
+.btn {
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover,
+.btn:hover {
+    background-color: var(--dark-green);
+    color: var(--white);
+}
+
+.btn-olive {
+    display: inline-block;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-olive:hover {
+    background-color: var(--dark-green);
+    color: var(--white);
+}
+
+.btn-outline-cream {
+    display: inline-block;
+    color: var(--cream);
+    border: 1px solid var(--cream);
+    padding: 11px 24px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-cream:hover {
+    background-color: var(--cream);
+    color: var(--dark-green);
+}
+
+/* ---------- Headings ---------- */
+
+h1,
+h2,
+h3 {
+    color: var(--dark-green);
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+/* ---------- Forms ---------- */
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 8px 0 16px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background-color: var(--white);
+    color: var(--text);
+    outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(105, 118, 83, 0.12);
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    color: var(--dark-green);
+}
+
+/* ---------- Authentication Page ---------- */
+
+.auth-container {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(53, 75, 56, 0.10);
+}
+
+.auth-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.auth-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.auth-tabs button {
+    flex: 1;
+    background-color: var(--cream);
+    color: var(--dark-green);
+}
+
+.auth-tabs button.active,
+.auth-tabs button:hover {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+/* ---------- Dashboard Page ---------- */
+
+.dashboard-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.profile-card {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(53, 75, 56, 0.08);
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.profile-avatar {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background-color: var(--sage);
+    color: var(--dark-green);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.dashboard-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.dashboard-card {
+    background-color: var(--white);
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(53, 75, 56, 0.07);
+}
+
+/* ---------- Wishlist Page ---------- */
+
+.wishlist-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.wishlist-container h2 {
+    margin-bottom: 25px;
+}
+
+.wishlist-card {
+    background-color: var(--white);
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 15px rgba(53, 75, 56, 0.07);
+}
+
+.wishlist-card h3 {
+    margin-bottom: 5px;
+}
+
+.remove-button {
+    background-color: var(--danger);
+}
+
+.remove-button:hover {
+    background-color: #913A38;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+    background-color: var(--dark-green);
+    color: var(--white);
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 0;
+}
+
+.footer-nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 12px;
+}
+
+.footer-nav-links a {
+    color: var(--cream);
+    font-size: 0.92rem;
+    transition: color 0.2s ease;
+}
+
+.footer-nav-links a:hover {
+    color: var(--sage);
+}
+
+.site-footer {
+    background-color: var(--dark-green);
+    color: var(--cream);
+    padding: 50px 0 20px;
+}
+
+.site-footer .brand-name {
+    color: var(--olive-pale);
+}
+
+.footer-desc {
+    color: var(--sage);
+    font-size: 0.9rem;
+}
+
+.footer-heading {
+    color: var(--olive-pale);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+    color: var(--cream);
+    font-size: 0.9rem;
+}
+
+.footer-links a {
+    color: var(--cream);
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--sage);
+}
+
+.footer-social {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social a {
+    color: var(--cream);
+    font-size: 1.2rem;
+}
+
+.footer-social a:hover {
+    color: var(--sage);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(244, 242, 233, 0.2);
+    margin-top: 30px;
+    padding-top: 20px;
+    text-align: center;
+    color: var(--sage);
+    font-size: 0.85rem;
+}
+
+/* ---------- Responsive Design ---------- */
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 5px 8px;
+        display: inline-block;
+    }
+
+    .auth-box {
+        padding: 25px 20px;
+    }
+
+    .dashboard-container,
+    .wishlist-container {
+        padding: 15px;
+    }
+
+    .profile-card {
+        padding: 20px;
+    }
+
+    .wishlist-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    nav h1,
+    nav .logo {
+        font-size: 21px;
+    }
+
+    .auth-box {
+        padding: 20px 15px;
+    }
+
+    .dashboard-links {
+        flex-direction: column;
+    }
+
+    .dashboard-links .btn {
+        text-align: center;
+    }
+}
+
+/* ---------- Homepage Styling ---------- */
+
+.hero {
+    background: #354B38;
+    color: #F4F2E9;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #A3AD8B;
+    color: #354B38;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.features {
+    padding: 50px 20px;
+    text-align: center;
+    background: #F4F2E9;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 280px;
+    flex: 1 1 220px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card a {
+    color: #697653;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ----- Mobile adjustments for hero & features ----- */
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .feature-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* ---------- Hotel Card Styles ---------- */
+
+.hotel-section {
+    margin-top: 40px;
+}
+
+.hotel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.hotel-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(53, 75, 56, 0.07);
+    display: flex;
+    flex-direction: column;
+}
+
+.hotel-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.hotel-info {
+    padding: 15px 18px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.hotel-info h3 {
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+    color: var(--dark-green);
+}
+
+.hotel-info .location,
+.hotel-info .price,
+.hotel-info .rating {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+.facility-list {
+    list-style: none;
+    margin: 8px 0 12px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.facility-list li::before {
+    content: "✔︎";
+    margin-right: 4px;
+    color: var(--primary);
+}
+
+.view-details {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+.details {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ---------- New Homepage: Hero Carousel ---------- */
+
+.hero-carousel {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-slide {
+    min-height: 560px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: var(--cream);
+}
+
+.hero-slide::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(25, 39, 27, 0.85),
+        rgba(25, 39, 27, 0.35)
+    );
+}
+
+.hero-slide .container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-slide .hero-content {
+    max-width: 700px;
+    margin: 0;
+    padding: 80px 0;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(244, 242, 233, 0.15);
+    color: var(--cream);
+    padding: 8px 15px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+}
+
+.hero-title {
+    color: var(--cream);
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-title span {
+    color: var(--sage);
+}
+
+.hero-subtitle {
+    color: var(--cream);
+    font-size: 1.05rem;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+/* ---------- Search Section ---------- */
+
+.search-section {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(53, 75, 56, 0.12);
+}
+
+.search-section h5 {
+    color: var(--dark-green);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.search-row {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr auto;
+    gap: 12px;
+    align-items: center;
+}
+
+.search-row input,
+.search-row select {
+    margin: 0;
+    min-width: 0;
+}
+
+.search-btn {
+    white-space: nowrap;
+    border-radius: 8px;
+}
+
+/* ---------- Night Calculator ---------- */
+
+.calculator-card {
+    background: var(--white);
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(53, 75, 56, 0.10);
+}
+
+.calc-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.calc-icon {
+    font-size: 2rem;
+    background: var(--cream);
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.calc-info h6 {
+    color: var(--dark-green);
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+.calc-info p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.calc-fields {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.calc-fields input {
+    width: auto;
+    flex: 1 1 150px;
+    margin: 0;
+}
+
+#calc-result {
+    margin-top: 15px;
+    color: var(--dark-green);
+    font-weight: 600;
+}
+
+/* ---------- Destinations Section ---------- */
+
+.destinations-section {
+    padding: 90px 0 70px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--dark-green);
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 35px;
+}
+
+/* ---------- Perks Section ---------- */
+
+.perks-section {
+    background: #E8EBDD;
+    padding: 70px 0;
+}
+
+.perk-item {
+    background: var(--white);
+    padding: 25px 18px;
+    border-radius: 12px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(53, 75, 56, 0.05);
+}
+
+.perk-icon {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.perk-title {
+    color: var(--dark-green);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.perk-desc {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+/* ---------- Toast Container ---------- */
+
+#toast-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+/* ---------- Responsive Homepage ---------- */
+
+@media (max-width: 768px) {
+    .hero-slide {
+        min-height: 480px;
+    }
+
+    .hero-slide .hero-content {
+        padding: 60px 0;
+    }
+
+    .search-row {
+        grid-template-columns: 1fr;
+    }
+
+    .calc-fields {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .calc-fields input {
+        width: 100% !important;
+    }
+
+    .destinations-section {
+        padding: 70px 0 50px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-slide {
+        min-height: 420px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .search-section,
+    .calculator-card {
+        padding: 18px;
+    }
+
+    .hotel-image {
+        height: 150px;
+    }
+}
