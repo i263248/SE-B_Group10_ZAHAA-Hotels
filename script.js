@@ -135,3 +135,36 @@ document.querySelectorAll(".view-details").forEach(function (btn) {
         }
     });
 });
+
+/* ---------- Navbar "More" Dropdown Toggle ---------- */
+
+document.querySelectorAll(".nav-dropdown").forEach(function (dropdown) {
+    const toggle = dropdown.querySelector(".nav-dropdown-toggle");
+    if (!toggle) return;
+
+    toggle.addEventListener("click", function (event) {
+        event.stopPropagation();
+        const isOpen = dropdown.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", String(isOpen));
+    });
+});
+
+document.addEventListener("click", function (event) {
+    document.querySelectorAll(".nav-dropdown.open").forEach(function (dropdown) {
+        if (!dropdown.contains(event.target)) {
+            dropdown.classList.remove("open");
+            const toggle = dropdown.querySelector(".nav-dropdown-toggle");
+            if (toggle) toggle.setAttribute("aria-expanded", "false");
+        }
+    });
+});
+
+document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+        document.querySelectorAll(".nav-dropdown.open").forEach(function (dropdown) {
+            dropdown.classList.remove("open");
+            const toggle = dropdown.querySelector(".nav-dropdown-toggle");
+            if (toggle) toggle.setAttribute("aria-expanded", "false");
+        });
+    }
+});

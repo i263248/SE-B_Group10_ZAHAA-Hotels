@@ -184,6 +184,37 @@ a:hover {
   box-shadow: 0 0 0 0.2rem rgba(74, 83, 53, 0.2);
 }
 
+.zahaa-dropdown-menu {
+  background-color: var(--zahaa-card);
+  border: 1px solid var(--zahaa-border);
+  border-radius: var(--zahaa-radius-md);
+  box-shadow: var(--zahaa-shadow-md);
+  padding: 0.45rem;
+  min-width: 12.5rem;
+}
+
+.zahaa-dropdown-menu .dropdown-item {
+  color: var(--zahaa-text);
+  font-weight: 500;
+  font-size: 0.92rem;
+  border-radius: var(--zahaa-radius-sm);
+  padding: 0.45rem 0.85rem;
+  transition: var(--zahaa-transition);
+}
+
+.zahaa-dropdown-menu .dropdown-item:hover,
+.zahaa-dropdown-menu .dropdown-item:focus {
+  background-color: rgba(74, 83, 53, 0.1);
+  color: var(--zahaa-olive);
+}
+
+.zahaa-dropdown-menu .dropdown-item.active,
+.zahaa-dropdown-menu .dropdown-item:active {
+  background-color: var(--zahaa-olive);
+  color: var(--zahaa-card);
+  font-weight: 600;
+}
+
 /* ==========================================================================
    Buttons
    ========================================================================== */
