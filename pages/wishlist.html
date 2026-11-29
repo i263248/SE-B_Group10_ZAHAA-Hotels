@@ -4,18 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ZAHAA Hotels - Wishlist</title>
+
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
-    <h1>My Wishlist</h1>
+    <!-- ==== HEADER WITH LOGO ==== -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <!-- LOGO image – keep it in pages/assets/logo.png -->
+                <img src="../assets/logo.png"
+                     alt="ZAHAA Hotels logo"
+                     class="site-logo" />
+                <h1 class="logo-text">ZAHAA Hotels</h1>
+            </div>
 
-    <nav>
-        <a href="auth.html">Login</a> |
-        <a href="dashboard.html">Dashboard</a> |
-        <a href="wishlist.html">Wishlist</a> |
-        <a href="../index.html">Home</a>
-    </nav>
+            <div class="nav-links">
+                <a href="auth.html">Login</a> |
+                <a href="dashboard.html">Dashboard</a> |
+                <a href="wishlist.html">Wishlist</a> |
+                <a href="../index.html">Home</a>
+            </div>
+        </nav>
+    </header>
+
+    <h1>My Wishlist</h1>
 
     <h2>Saved Hotels</h2>
 
@@ -23,11 +37,9 @@
 
         <!-- Luxury Hotel – price added -->
         <div class="wishlist-card">
-            <img
-                src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500"
-                alt="Luxury Hotel"
-                class="hotel-image"
-            >
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500"
+                 alt="Luxury Hotel"
+                 class="hotel-image" />
 
             <div>
                 <h3>Luxury Hotel</h3>
@@ -40,11 +52,9 @@
 
         <!-- City Hotel – price added -->
         <div class="wishlist-card">
-            <img
-                src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500"
-                alt="City Hotel"
-                class="hotel-image"
-            >
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500"
+                 alt="City Hotel"
+                 class="hotel-image" />
 
             <div>
                 <h3>City Hotel</h3>
@@ -55,13 +65,11 @@
             <button class="remove-button">Remove from Wishlist</button>
         </div>
 
-        <!-- *** NEW *** Third hotel: ZAHAA Santorini Escape -->
+        <!-- Third hotel: ZAHAA Santorini Escape -->
         <div class="wishlist-card">
-            <img
-                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500"
-                alt="ZAHAA Santorini Escape"
-                class="hotel-image"
-            >
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500"
+                 alt="ZAHAA Santorini Escape"
+                 class="hotel-image" />
 
             <div>
                 <h3>ZAHAA Santorini Escape</h3>
@@ -75,6 +83,5 @@
     </div>
 
     <script src="../script.js" defer></script>
-
 </body>
 </html>
